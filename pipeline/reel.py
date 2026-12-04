@@ -24,7 +24,7 @@ for k, it in enumerate(items, 1):
     if not it.get("visual") or k >= total_n - 1: continue
     p, cr, pid = pexels.fetch(it["visual"], os.path.join(tmp, f"m{k}"), used)
     if not p:  # repli : Wikimedia Commons (sans clé)
-        time.sleep(2); p, cr, pid = commons.fetch(it["visual"], os.path.join(tmp, f"m{k}"), used)
+        time.sleep(8); p, cr, pid = commons.fetch(it["visual"], os.path.join(tmp, f"m{k}"), used)
     if p:
         used.add(pid); ov = os.path.join(tmp, f"ov{k}.png"); render.render_video_slide(it, k, total_n, cr, ov)
         media[k] = (p, ov); credits.append(cr)
