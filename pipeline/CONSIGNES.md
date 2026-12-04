@@ -14,7 +14,9 @@ Compte Instagram d'actualité générale en français, publié via Metricool (br
 4. Commit + push sur main (dossier `<AAAA-MM-JJ-format>/` avec les PNG et le JSON). Vérifier que https://raw.githubusercontent.com/Sephylol/worldcut-daily-visuels/main/<dossier>/01.png répond 200.
 5. Légende (modèle : pipeline/exemple-legende.txt) : accroche, liste des infos, "Sources :" avec les liens complets, annonce du prochain rendez-vous, 6-10 hashtags.
 6. Metricool `createScheduledPost` : blogId 8562142, providers instagram, instagramData {"type":"POST","isAiGenerated":false}, draft false, autoPublish true, media = URLs raw dans l'ordre, publicationDate à l'heure du format (Europe/Paris). Si l'heure est déjà passée, programmer 10 min plus tard.
-7. Avant de programmer, `getScheduledPosts` du jour : ne pas créer de doublon.
+7. Version vidéo avec musique (TikTok + YouTube Shorts) : `python3 -I pipeline/reel.py <dossier> <dossier>/reel.mp4 <seed>` (seed = numéro du jour dans l'année, pour varier la musique, piste originale générée par pipeline/music.py, libre de droits). Commit + push du mp4, vérifier l'URL raw (200). Puis un 2e `createScheduledPost` à la même heure : providers [{"network":"tiktok"},{"network":"youtube"}], media = URL raw du mp4, text = légende courte (accroche + "Sources : <médias>" + 3-5 hashtags, ≤ 300 caractères, pas de longs liens), tiktokData {"privacyOption":"PUBLIC_TO_EVERYONE","title":"<titre court>","autoAddMusic":false,"isAigc":false}, youtubeData {"title":"<titre ≤ 90 car.> #shorts","type":"short","privacy":"public","tags":["actualité","info","news"],"category":"NEWS_POLITICS","madeForKids":false,"isAiGeneratedContent":false}.
+8. Instagram reste en carrousel sans musique (décision de Yohann, 4/12/2026).
+9. Avant de programmer, `getScheduledPosts` du jour : ne pas créer de doublon (ni Instagram, ni TikTok/YouTube).
 
 ## Interdits
 - Jamais d'info non vérifiée ni inventée. Si moins de sujets fiables que prévu, en publier moins plutôt qu'inventer.
