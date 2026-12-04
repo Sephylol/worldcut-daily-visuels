@@ -88,3 +88,26 @@ def render(b, out):
     return paths
 if __name__ == "__main__":
     print("\n".join(render(json.load(open(sys.argv[1])), sys.argv[2])))
+
+
+def render_video_slide(it, i, total, credit, out):
+    """Calque 1080x1920 (PNG transparent en haut) posé sur une vidéo/photo d'illustration (zone 0-960)."""
+    im = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    # dégradé du média vers le fond noir
+    for y in range(560, 960):
+        a = int(255 * ((y - 560) / 400) ** 1.4); d.line([(0, y), (1080, y)], fill=(10, 10, 10, a))
+    d.rectangle([0, 960, 1080, 1920], fill=BG)
+    d.rectangle([0, 0, 1080, 190], fill=(10, 10, 10, 150))
+    logo(d, 300, 72, 44)
+    d.text((M, 760), f"{i:02d}", font=font("bi", 170), fill=RED)
+    tagbox(d, M, 975, it["tag"].upper())
+    y = para(d, (M, 1055), it["headline"], font("eb", 62), TXT, 1080 - 2 * M, 72)
+    para(d, (M, y + 36), it["body"], font("r", 37), SUB, 1080 - 2 * M, 54)
+    d.line([(M, 1790), (1080 - M, 1790)], fill="#262626", width=2)
+    d.text((M, 1812), "SOURCE", font=font("sb", 24), fill=RED)
+    d.text((M + 118, 1810), it["source"], font=font("m", 28), fill=SUB)
+    t = f"{i + 1}/{total}"; d.text((1080 - M - d.textlength(t, font=font("m", 28)), 1810), t, font=font("m", 28), fill=MUTE)
+    if credit:
+        c = f"Image : {credit}"; f = font("r", 22)
+        d.text((1080 - M - d.textlength(c, font=f), 925), c, font=f, fill=(220, 220, 220, 200))
+    im.save(out)
