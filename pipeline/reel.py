@@ -1,11 +1,11 @@
-"""Vidéo verticale 1080x1920 (TikTok / YouTube Shorts) : slides + images Pexels libres de droits + musique originale.
+"""Vidéo verticale 1080x1920 (TikTok / YouTube Shorts) : slides + images libres de droits (Pexels si clé, sinon Wikimedia Commons) + musique originale.
 Usage: python3 reel.py <dossier> <sortie.mp4> [seed]
 Le dossier contient les slides NN.png et brief.json. Si un item du JSON a un champ "visual" (mots-clés en anglais)
 et que Pexels répond, la brève est montée avec une vidéo/photo d'illustration ; sinon, slide classique animée."""
 import sys, os, glob, json, subprocess, tempfile, wave
 from PIL import Image, ImageDraw
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
-import music, render, pexels
+import music, render, pexels, commons, time
 d, out = sys.argv[1], sys.argv[2]; seed = int(sys.argv[3]) if len(sys.argv) > 3 else 0
 slides = sorted(glob.glob(os.path.join(d, "[0-9][0-9].png")))
 items = json.load(open(os.path.join(d, "brief.json")))["items"] if os.path.exists(os.path.join(d, "brief.json")) else []
@@ -23,6 +23,8 @@ media = {}; used = set(); credits = []
 for k, it in enumerate(items, 1):
     if not it.get("visual") or k >= total_n - 1: continue
     p, cr, pid = pexels.fetch(it["visual"], os.path.join(tmp, f"m{k}"), used)
+    if not p:  # repli : Wikimedia Commons (sans clé)
+        time.sleep(2); p, cr, pid = commons.fetch(it["visual"], os.path.join(tmp, f"m{k}"), used)
     if p:
         used.add(pid); ov = os.path.join(tmp, f"ov{k}.png"); render.render_video_slide(it, k, total_n, cr, ov)
         media[k] = (p, ov); credits.append(cr)
@@ -51,4 +53,4 @@ fc.append(f"color=c=#E50914:s=1080x8:r=30:d={total:.2f}[bar];{prev}[bar]overlay=
 cmd = ["ffmpeg", "-y", "-loglevel", "error"] + inp + ["-i", wav, "-filter_complex", ";".join(fc), "-map", "[vout]", "-map", f"{idx}:a",
        "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-t", f"{total:.2f}", "-movflags", "+faststart", out]
 subprocess.run(cmd, check=True)
-print(out, f"{total:.1f}s", f"{len(media)} média(s) Pexels", "; ".join(credits))
+print(out, f"{total:.1f}s", f"{len(media)} image(s)", "; ".join(credits))
