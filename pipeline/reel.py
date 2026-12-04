@@ -38,12 +38,12 @@ for i, (p, du) in enumerate(zip(slides, durs)):
         if mp.endswith(".mp4"): inp += ["-stream_loop", "-1", "-t", f"{du}", "-i", mp]
         else: inp += ["-loop", "1", "-framerate", "30", "-t", f"{du}", "-i", mp]
         inp += ["-loop", "1", "-framerate", "30", "-t", f"{du}", "-i", ov]
-        zoom = "" if mp.endswith(".mp4") else f",scale=w=-2:h='trunc(1066*(1+0.06*t/{du})/2)*2':eval=frame"
+        zoom = ""  # pas de zoom : image fixe, plus lisible (demande de Yohann)
         fc.append(f"[{idx}:v]scale=1200:1066:force_original_aspect_ratio=increase{zoom},crop=1080:960,setsar=1,fps=30,trim=duration={du},setpts=PTS-STARTPTS,pad=1080:1920:0:0:color=#0A0A0A[m{i}]")
         fc.append(f"[m{i}][{idx+1}:v]overlay=0:0:shortest=1,format=yuv420p[c{i}]"); idx += 2
     else:
         inp += ["-loop", "1", "-framerate", "30", "-t", f"{du}", "-i", p]
-        fc.append(f"[{idx}:v]scale=w='trunc(1080*(1+0.03*t/{du})/2)*2':h=-2:eval=frame,crop=1080:1350,setsar=1,fps=30,format=yuva420p[s{i}]")
+        fc.append(f"[{idx}:v]scale=1080:1350,setsar=1,fps=30,format=yuva420p[s{i}]")
         fc.append(f"[0:v]trim=duration={du},setpts=PTS-STARTPTS,fps=30[b{i}];[b{i}][s{i}]overlay=0:285:shortest=1,format=yuv420p[c{i}]"); idx += 1
 prev = "[c0]"; off = 0
 for i in range(1, total_n):
