@@ -58,7 +58,10 @@ def render(b, out):
     # Couverture
     im, d = base(1, total, deco=True)
     tagbox(d, M, 270, b["kicker"].upper(), 30)
-    y = para(d, (M, 350), b["title"].upper(), font("bi", 92), TXT, W - 2 * M, 98)
+    # titre-choc (champ "hook") en couverture s'il existe, sinon le titre ; taille réduite si plus de 3 lignes
+    head = (b.get("hook") or b["title"]).upper(); fs = 92
+    while fs > 66 and len(wrap(d, head, font("bi", fs), W - 2 * M)) > 3: fs -= 6
+    y = para(d, (M, 350), head, font("bi", fs), TXT, W - 2 * M, int(fs * 1.07))
     d.rectangle([M, y + 36, M + 140, y + 46], fill=RED)
     y = para(d, (M, y + 80), b["date"], font("m", 38), SUB, W - 2 * M, 50) + 30
     for i, it in enumerate(items, 1):
@@ -110,4 +113,27 @@ def render_video_slide(it, i, total, credit, out):
     if credit:
         c = f"Image : {credit}"; f = font("r", 22)
         d.text((1080 - M - d.textlength(c, font=f), 925), c, font=f, fill=(220, 220, 220, 200))
+    im.save(out)
+
+
+def render_hook_card(b, out):
+    """Écran d'accroche 1080x1920 (1re seconde du Reel / TikTok / Short) : le titre-choc en très gros, lisible sans le son."""
+    im = Image.new("RGB", (1080, 1920), BG); d = ImageDraw.Draw(im)
+    d.polygon([(1080 - 360, 0), (1080 - 200, 0), (1080 - 620, 1920), (1080 - 780, 1920)], fill=DRED)
+    logo(d, 300, 120, 44)
+    hook = (b.get("hook") or b["title"]).upper()
+    size = 150
+    while size > 80:
+        f = font("bi", size); lines = wrap(d, hook, f, 1080 - 2 * M)
+        if len(lines) <= 5 and max(d.textlength(l, font=f) for l in lines) <= 1080 - 2 * M: break
+        size -= 6
+    lh = int(size * 1.06); blockh = lh * len(lines)
+    y0 = 960 - blockh // 2
+    tagbox(d, M, y0 - 110, b["kicker"].upper(), 34)
+    y = para(d, (M, y0), hook, f, TXT, 1080 - 2 * M, lh)
+    d.rectangle([M, y + 30, M + 180, y + 42], fill=RED)
+    n = len(b["items"])
+    sub = b.get("hook_sub") or ("Le chiffre à retenir ↓" if "chiffre" in b["kicker"].lower() else f"{n} infos à retenir ↓")
+    d.text((M, y + 80), sub, font=font("sb", 44), fill=SUB)
+    spaced(d, (262, 1720), "THE WORLD. IN SECONDS.", font("ebi", 30), TXT, 5)
     im.save(out)
