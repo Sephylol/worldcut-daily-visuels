@@ -12,7 +12,7 @@ JSON : {"tag": "Climat", "hook": "50 milliards pour vivre à +4 °C", "source": 
         "visuals": ["mots-clés anglais 1", "mots-clés 2"],                         # recherche auto ; absent (et pas de "photos") = pas de photo
         "photos": [pageid, ...],                                                   # OU photos Commons choisies (une par phrase, dans l'ordre)
         "exclure": [pageid, ...], "voix_fin": "..." (optionnel)}
-Écrit aussi <sortie>-planche.png (photos retenues + pageid) : la regarder, écarter toute image hors sujet via "exclure"."""
+Écrit aussi <sortie>-voix.wav/.txt (cache de la voix : ne pas committer) et <sortie>-planche.png (photos retenues + pageid) : la regarder, écarter toute image hors sujet via "exclure"."""
 import sys, os, json, re, subprocess, tempfile, wave, time
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
@@ -29,7 +29,13 @@ v_end = B.get("voix_fin") or "Abonne-toi à WorldCut Daily pour ne rien rater de
 # --- voix : UNE seule synthèse pour tout le texte (quota gratuit Gemini ~10 requêtes/jour/modèle),
 #     puis découpage aux pauses pour caler chaque phrase (changement de photo + sous-titres) ---
 allp = phrases + [v_end]
-raw = os.path.join(tmp, "voix.wav"); voix.say(" ".join(allp), raw); vw = os.path.join(tmp, "voix_sr.wav")
+# cache : relancer le rendu (ex. après changement de photos) ne redemande pas la voix si le texte n'a pas changé
+texte = " ".join(allp); cache_w = os.path.splitext(out)[0] + "-voix.wav"; cache_t = os.path.splitext(out)[0] + "-voix.txt"
+if os.path.exists(cache_w) and os.path.exists(cache_t) and open(cache_t).read() == texte: raw = cache_w
+else:
+    raw = os.path.join(tmp, "voix.wav"); voix.say(texte, raw)
+    import shutil; shutil.copy(raw, cache_w); open(cache_t, "w").write(texte)
+vw = os.path.join(tmp, "voix_sr.wav")
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-af", "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
                 "silenceremove=start_periods=1:start_threshold=-45dB,areverse", "-ar", str(SR), "-ac", "1", vw], check=True)
 with wave.open(vw) as w: VO = np.frombuffer(w.readframes(w.getnframes()), "<i2").astype(float) / 32767
