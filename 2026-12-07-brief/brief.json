@@ -1,0 +1,48 @@
+{
+ "kicker": "Le Brief · 8h",
+ "title": "4 infos pour bien commencer la journée",
+ "hook": "50 milliards pour adapter la France à +4 °C",
+ "date": "Lundi 7 décembre 2026",
+ "items": [
+  {
+   "short": "Climat : un plan à 50 milliards",
+   "tag": "Climat",
+   "visual": "heat wave city sun",
+   "headline": "Canicules : un plan de 50 milliards d'euros dévoilé ce lundi",
+   "body": "Baptisé « Vivre à +4 °C, la France s'adapte », il s'étale sur cinq ans, selon la ministre Monique Barbut. 10 000 écoles et crèches seront aidées d'ici l'été, avec au moins une pièce rafraîchie, et 100 M€ iront aux hôpitaux et Ehpad.",
+   "source": "franceinfo / Le Parisien",
+   "source_title": "50 milliards pour adapter la France à +4 °C",
+   "url": "https://www.franceinfo.fr/environnement/crise-climatique/apres-l-ete-caniculaire-le-gouvernement-veut-mobiliser-50-milliards-d-euros-pour-adapter-la-france-au-rechauffement-climatique_8317314.html"
+  },
+  {
+   "short": "Loi SRU : 68 % des villes en retard",
+   "tag": "Logement",
+   "visual": "apartment buildings construction crane",
+   "headline": "Loi SRU : 68 % des communes ratent leurs objectifs",
+   "body": "757 des 1 115 communes soumises au quota de 20 à 25 % de logements sociaux n'ont pas tenu leurs objectifs 2023-2025, selon la Fondation pour le logement. Sinon, la France compterait 81 000 logements sociaux de plus.",
+   "source": "franceinfo / France Inter",
+   "source_title": "Loi SRU : deux tiers des communes en retard",
+   "url": "https://www.franceinfo.fr/economie/immobilier/plus-des-deux-tiers-des-communes-soumises-a-la-loi-sru-sur-les-quotas-de-logement-social-n-ont-pas-atteints-leurs-objectifs-entre-2023-et-2025_8317719.html"
+  },
+  {
+   "short": "Euro-2028 : les Bleus fixés en mars",
+   "tag": "Sport",
+   "visual": "football stadium",
+   "headline": "Euro-2028 : la Pologne ou l'Irlande pour les Bleus",
+   "body": "Au tirage à Belfast, la France hérite du groupe A (Tchéquie, Pologne, Féroé) ou du groupe B (Irlande, Macédoine du Nord, Arménie). Tout dépendra du quart de Ligue des nations contre l'Espagne, les 25 et 28 mars.",
+   "source": "franceinfo",
+   "source_title": "Euro-2028 : les adversaires possibles des Bleus",
+   "url": "https://www.franceinfo.fr/sports/foot/equipe-de-france/la-pologne-ou-l-irlande-en-qualifications-a-l-euro-2028-pour-l-equipe-de-france_8317401.html"
+  },
+  {
+   "short": "Lyon illuminée jusqu'à mardi",
+   "tag": "Culture",
+   "visual": "Lyon night lights",
+   "headline": "Fête des Lumières : Lyon brille jusqu'à mardi soir",
+   "body": "27 œuvres illuminent la ville entre la Presqu'île et le parc de la Tête d'Or, du 5 au 8 décembre. Deux millions de visiteurs sont attendus sur les quatre jours.",
+   "source": "franceinfo",
+   "source_title": "Lyon s'illumine avec 27 œuvres",
+   "url": "https://www.franceinfo.fr/culture/lyon-s-illumine-avec-27-uvres-pour-la-fete-des-lumieres_8317206.html"
+  }
+ ]
+}
