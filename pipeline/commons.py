@@ -53,5 +53,23 @@ def fetch_many(query, out_base, used=(), n=3):
         if len(res) >= n: return res
         time.sleep(2)
     return res
+def fetch_ids(ids, out_base):
+    """Photos choisies à la main par pageid (après repérage) : liste de (chemin, crédit, pageid), dans l'ordre donné."""
+    params = {"action": "query", "format": "json", "pageids": "|".join(str(i) for i in ids), "prop": "imageinfo",
+              "iiprop": "url|extmetadata|mime", "iiurlwidth": "1280"}
+    pages = json.loads(_get("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(params)))["query"]["pages"]
+    res = []
+    for k, i in enumerate(ids):
+        pg = pages.get(str(i), {}); ii = (pg.get("imageinfo") or [None])[0]
+        if not ii: print("commons: pageid introuvable", i, file=sys.stderr); continue
+        md = ii.get("extmetadata", {}); lic = md.get("LicenseShortName", {}).get("value", "")
+        if not OK.match(lic.strip()): print("commons: licence refusée", i, lic, file=sys.stderr); continue
+        artist = re.sub(r"\s+", " ", re.sub("<[^>]+>", "", html.unescape(md.get("Artist", {}).get("value", "")))).strip()[:40]
+        if not artist or "unknown" in artist.lower(): artist = "auteur inconnu"
+        p = f"{out_base}_{k}.jpg"
+        try: open(p, "wb").write(_get(ii["thumburl"]))
+        except Exception as e: print("commons download:", e, file=sys.stderr); time.sleep(20); continue
+        res.append((p, f"{artist} / Wikimedia Commons ({lic})", str(i))); time.sleep(2)
+    return res
 if __name__ == "__main__":
     print(fetch(sys.argv[1], sys.argv[2]))
