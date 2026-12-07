@@ -137,3 +137,25 @@ def render_hook_card(b, out):
     d.text((M, y + 80), sub, font=font("sb", 44), fill=SUB)
     spaced(d, (262, 1720), "THE WORLD. IN SECONDS.", font("ebi", 30), TXT, 5)
     im.save(out)
+
+
+def render_summary_card(b, out):
+    """Écran « Au programme » 1080x1920 : le sommaire des infos qui suivent (après l'accroche de la vidéo)."""
+    im = Image.new("RGB", (1080, 1920), BG); d = ImageDraw.Draw(im)
+    d.polygon([(1080 - 300, 0), (1080 - 180, 0), (1080 - 560, 1920), (1080 - 680, 1920)], fill="#160204")
+    logo(d, 300, 120, 44)
+    items = b["items"]; n = len(items)
+    f = font("eb", 58 if n <= 4 else 50); lh = 68 if n <= 4 else 60
+    blocks = [wrap(d, it["short"], f, 1080 - 2 * M - 130) for it in items]
+    h = sum(len(l) * lh + 70 for l in blocks)
+    y = max(420, 1000 - h // 2)
+    tagbox(d, M, y - 190, b["kicker"].upper(), 34)
+    d.text((M, y - 120), "AU PROGRAMME", font=font("bi", 84), fill=TXT)
+    y += 20
+    for i, lines in enumerate(blocks, 1):
+        d.text((M, y - 8), f"{i:02d}", font=font("bi", 76), fill=RED)
+        for l in lines:
+            d.text((M + 130, y), l, font=f, fill=TXT); y += lh
+        y += 70
+    spaced(d, (262, 1720), "THE WORLD. IN SECONDS.", font("ebi", 30), TXT, 5)
+    im.save(out)
