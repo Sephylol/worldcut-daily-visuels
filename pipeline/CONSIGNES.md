@@ -1,5 +1,7 @@
 # Autopilote @worldcut_daily
 
+> **Priorité (8/12/2026)** : les textes des tâches planifiées parlent encore de Metricool, `getScheduledPosts` et `plannerUrl`. C'est obsolète : Metricool n'est plus utilisé. Ces fichiers priment : publier via Indiepost (pipeline/PUBLICATION.md), vérifier les doublons avec `list_posts`, donner les `postGroupId` dans le résumé.
+
 Compte Instagram d'actualité générale en français, publié via **Indiepost** depuis le 8/12/2026 (Metricool abandonné : limite du plan gratuit). Procédure de publication : **pipeline/PUBLICATION.md** (à lire à chaque run). Fuseau Europe/Paris.
 
 ## Formats (à partir du mardi 8/12/2026, choix de Yohann du 7/12 : « soyons un vrai média d'actu »)

@@ -1,5 +1,7 @@
 # Publication via Indiepost (à partir du 8/12/2026)
 
+> **Priorité (8/12/2026)** : les textes des tâches planifiées parlent encore de Metricool, `getScheduledPosts` et `plannerUrl`. C'est obsolète : Metricool n'est plus utilisé. Ces fichiers priment : publier via Indiepost (pipeline/PUBLICATION.md), vérifier les doublons avec `list_posts`, donner les `postGroupId` dans le résumé.
+
 Décision de Yohann (8/12/2026) : Metricool (plan gratuit) refuse tout depuis le 8/12 à 12h30 (« You have reached your Metricool account limit »). **Toute publication passe désormais par Indiepost** (connecteur Indiepost MCP, outils `mcp__Indiepost_MCP__*`). Ne plus créer de post dans Metricool.
 
 Compte Indiepost : workspace « Default », comptes reliés Instagram @worldcut_daily, TikTok @worldcut_daily, YouTube @worldcut_daily. Fuseau : Europe/Paris (UTC+1 en hiver, UTC+2 en été). Plan gratuit : posts illimités, 4 comptes maximum, limite quotidienne d'API comptée par groupe de posts (un `create_post` vers 3 réseaux = 1).

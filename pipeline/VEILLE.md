@@ -1,5 +1,7 @@
 # Veille « grosse actu » @worldcut_daily
 
+> **Priorité (8/12/2026)** : les textes des tâches planifiées parlent encore de Metricool, `getScheduledPosts` et `plannerUrl`. C'est obsolète : Metricool n'est plus utilisé. Ces fichiers priment : publier via Indiepost (pipeline/PUBLICATION.md), vérifier les doublons avec `list_posts`, donner les `postGroupId` dans le résumé.
+
 Demande de Yohann (8/12/2026) : même si le planning est fixé, quand un très gros sujet d'actualité tombe, on publie un **Flash en priorité**, hors planning, sur Instagram (Reel), TikTok et YouTube Shorts. Publié sans validation (Yohann, 6/12).
 
 Une tâche planifiée lance une passe de veille **toutes les heures de 7h à 22h (heure de Paris), 7 jours sur 7**. Chaque passe doit être courte : dans 95 % des cas, la bonne réponse est « rien de majeur, on ne publie rien ».
