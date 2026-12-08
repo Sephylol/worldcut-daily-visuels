@@ -38,7 +38,7 @@ Garde-fous anti-spam : 1 alerte maximum par passe, **2 maximum par jour**, et au
 - Scraper au moins 2 articles et ne garder QUE les faits qu'ils confirment. Bilans humains : chiffres officiels uniquement, dits comme « bilan provisoire » avec l'heure ou la source (« selon la préfecture »).
 - Dossier `<AAAA-MM-JJ>-alerte-<HHMM>/` (HHMM = heure de publication), `flash.json` avec `"tag": "Alerte"`, hook factuel ≤ 45 caractères.
 - **Sujet sensible** (attentat, victimes, décès, catastrophe, violences) : ni `"visuals"` ni `"photos"` (fond DA sans image), ton sobre, pas de chiffre racoleur dans le hook. Jamais de photo d'une personne identifiable, jamais d'image générée par IA.
-- Rendu : `python3 -I pipeline/flash.py <dossier>/flash.json <dossier>/reel.mp4 <seed>`. Vérifier la planche et 2 images extraites. Commit + push de `flash.json` et `reel.mp4` sur main, vérifier l'URL raw (200).
+- Rendu : `python3 -I pipeline/flash.py <dossier>/flash.json <dossier>/reel.mp4 <seed>`. Vérifier la planche et 2 images extraites. Puis `python3 -I pipeline/voix.py --verifier <dossier>/reel.mp4 <dossier>/flash.json` : publier seulement s'il affiche `OK`. Commit + push de `flash.json` et `reel.mp4` sur main, vérifier l'URL raw (200).
 
 ## 5. Publier tout de suite
 `createScheduledPost`, blogId 8562142, draft false, autoPublish true, publicationDate = **maintenant + 10 minutes** (Europe/Paris). Trois posts séparés, pour qu'un échec sur un réseau ne bloque pas les autres :
