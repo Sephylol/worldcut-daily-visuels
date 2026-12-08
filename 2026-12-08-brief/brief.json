@@ -1,0 +1,48 @@
+{
+ "kicker": "Le Brief · 8h",
+ "title": "4 infos pour bien commencer la journée",
+ "hook": "Gaz : +72 % en un an",
+ "date": "Mardi 8 décembre 2026",
+ "items": [
+  {
+   "short": "Gaz : +72 % en un an",
+   "tag": "Économie",
+   "visual": "gas stove flame",
+   "headline": "Gaz : +72 % en un an, et encore une hausse en janvier",
+   "body": "Après près de 6 % de hausse en décembre, le prix repère doit encore grimper en janvier, pour le 5e mois d'affilée. Pour une famille de 4 dans une maison de 100 m², c'est 970 € de plus sur un an.",
+   "source": "franceinfo / France 2",
+   "source_title": "Prix du gaz : 1 000 euros de hausse en un an",
+   "url": "https://www.franceinfo.fr/environnement/energie/prix-du-gaz-avec-1-000-euros-de-hausse-en-un-an-est-il-avantageux-de-changer-son-contrat_8319030.html"
+  },
+  {
+   "short": "Lycées et facs : le plan Lecornu",
+   "tag": "Éducation",
+   "visual": "university lecture hall",
+   "headline": "Lycées et facs : 60 000 places en plus dans le supérieur",
+   "body": "Après près de 3 mois de blocages, Sébastien Lecornu promet 60 000 places (dont 30 000 dès 2027), des bourses pour 100 000 étudiants de plus, 920 enseignants en lycée et 28 élèves maximum en seconde.",
+   "source": "franceinfo / France 2",
+   "source_title": "Les mesures de Sébastien Lecornu pour les lycées et les universités",
+   "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/sebastien-lecornu-annonce-une-serie-de-mesures-pour-repondre-a-la-mobilisation-dans-les-lycees-et-les-universites_8318916.html"
+  },
+  {
+   "short": "Le télescope Roman ouvre l'œil",
+   "tag": "Science",
+   "visual": "galaxy stars",
+   "headline": "Nasa : les premières images du télescope Roman",
+   "body": "Lancé fin août, il voit un champ plus de 100 fois plus large que Hubble, à 1,5 million de km de la Terre. Objectif : des milliers d'exoplanètes, et mieux comprendre la matière et l'énergie noires.",
+   "source": "franceinfo / AFP",
+   "source_title": "Les premières images du télescope Roman",
+   "url": "https://www.franceinfo.fr/sciences/espace/la-nasa-devoile-les-premieres-images-du-telescope-roman-charge-de-cartographier-le-cosmos_8319048.html"
+  },
+  {
+   "short": "Notre-Dame : 6 vitraux contemporains",
+   "tag": "Culture",
+   "visual": "stained glass window",
+   "headline": "Notre-Dame : six vitraux contemporains inaugurés",
+   "body": "Emmanuel Macron les a dévoilés lundi, deux ans jour pour jour après la réouverture. Signés Claire Tabouret, hauts de 7 m, ils remplacent ceux de 1864, malgré des recours d'associations du patrimoine.",
+   "source": "franceinfo / AFP",
+   "source_title": "Notre-Dame : les six vitraux controversés inaugurés",
+   "url": "https://www.franceinfo.fr/culture/patrimoine/incendie-de-notre-dame-de-paris/reouverture/emmanuel-macron-a-inaugure-les-six-vitraux-controverses-de-la-cathedrale-notre-dame_8318094.html"
+  }
+ ]
+}
