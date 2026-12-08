@@ -11,6 +11,7 @@ Le cœur du compte = les **Flash** : UNE info = UNE vidéo verticale de 15 à 30
 - **Run de l'après-midi (tâche « récap », lun-ven)** : Flash n°3 à **18h00** (l'info marquante de la journée, de préférence tombée dans l'après-midi et différente des Flash 1 et 2) + carrousel **récap** à **18h30** (Instagram seul) : kicker "Le Récap · 18h", title = sujet en quelques mots, 3 items "L'essentiel", "Pour comprendre", "Et maintenant ?".
 - **Run du week-end (tâche « chiffre », sam-dim)** : Flash à **10h00** sur le chiffre + carrousel **chiffre** à **10h30** (kicker "Le chiffre du week-end", title = le chiffre + 3-5 mots, 1 ou 2 items). Publié sans validation (Yohann, 6/12).
 L'ancienne vidéo multi-infos (reel2.py) n'est plus publiée.
+- **Veille grosse actu (tâche « veille », tous les jours, toutes les heures de 7h à 22h)** : Flash d'alerte publié tout de suite, hors planning, seulement au-dessus d'un seuil élevé. Procédure : pipeline/VEILLE.md.
 
 ## Écrire un Flash (codes des médias d'actu courts)
 - Choisir des infos qui parlent à tout le monde : conséquence concrète, chiffre fort, record, décision qui change le quotidien. Varier les rubriques sur la journée.
@@ -33,7 +34,7 @@ L'ancienne vidéo multi-infos (reel2.py) n'est plus publiée.
    - Reel Instagram : providers [{"network":"instagram"}], media = URL raw du mp4, text = légende Instagram (1re ligne = le hook ; 2-4 lignes qui résument l'info ; "Source : <média> <lien complet>" ; « Suis @worldcut_daily pour l'actu en quelques secondes » ; 3 à 5 hashtags ciblés), instagramData {"type":"REEL","showReelOnFeed":true,"isAiGenerated":false}, videoCoverMilliseconds 0.
    - TikTok + YouTube Shorts (2e post, même heure) : providers [{"network":"tiktok"},{"network":"youtube"}], media = URL raw du mp4, text = hook + "Source : <média>" + 3-5 hashtags (≤ 300 caractères, pas de long lien), tiktokData {"privacyOption":"PUBLIC_TO_EVERYONE","title":"<hook>","autoAddMusic":false,"isAigc":false}, youtubeData {"title":"<hook ≤ 90 car.> #shorts","type":"short","privacy":"public","tags":["actualité","info","news"],"category":"NEWS_POLITICS","madeForKids":false,"isAiGeneratedContent":false}.
    - Carrousels (étapes 3 à 6) : Instagram seul, aux heures de la section Formats (8h30, 18h30, 10h30). Si une heure est déjà passée au moment du run, programmer 10 min plus tard.
-9. Avant de programmer, `getScheduledPosts` du jour : ne pas créer de doublon (ni carrousel, ni Reel Instagram, ni TikTok/YouTube).
+9. Avant de programmer, `getScheduledPosts` du jour : ne pas créer de doublon (ni carrousel, ni Reel Instagram, ni TikTok/YouTube). Les dossiers `<AAAA-MM-JJ>-alerte-*` du dépôt sont des Flash d'alerte déjà publiés par la veille (pipeline/VEILLE.md) : ne pas refaire un Flash ou un récap sur le même sujet, sauf vraie suite nouvelle.
 10. Format chiffre (week-end) : publié sans validation, comme le brief et le récap (Yohann, 6/12/2026, annule la validation du 5/12).
 
 ## Interdits
