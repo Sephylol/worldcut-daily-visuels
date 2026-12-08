@@ -30,10 +30,10 @@ v_end = B.get("voix_fin") or "Abonne-toi à WorldCut Daily pour ne rien rater de
 #     puis découpage aux pauses pour caler chaque phrase (changement de photo + sous-titres) ---
 allp = phrases + [v_end]
 # cache : relancer le rendu (ex. après changement de photos) ne redemande pas la voix si le texte n'a pas changé
-texte = " ".join(allp); cache_w = os.path.splitext(out)[0] + "-voix.wav"; cache_t = os.path.splitext(out)[0] + "-voix.txt"
+texte = "v2 sans consigne|" + " ".join(allp); cache_w = os.path.splitext(out)[0] + "-voix.wav"; cache_t = os.path.splitext(out)[0] + "-voix.txt"
 if os.path.exists(cache_w) and os.path.exists(cache_t) and open(cache_t).read() == texte: raw = cache_w
 else:
-    raw = os.path.join(tmp, "voix.wav"); voix.say(texte, raw)
+    raw = os.path.join(tmp, "voix.wav"); voix.say(" ".join(allp), raw)
     import shutil; shutil.copy(raw, cache_w); open(cache_t, "w").write(texte)
 vw = os.path.join(tmp, "voix_sr.wav")
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-af", "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
