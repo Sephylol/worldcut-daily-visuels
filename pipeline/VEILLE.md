@@ -29,7 +29,7 @@ Ne déclenchent PAS une alerte : une annonce attendue, un fait divers local mêm
 Garde-fous anti-spam : 1 alerte maximum par passe, **2 maximum par jour**, et au moins 3 heures entre deux alertes (sauf événement d'une ampleur exceptionnelle, type attentat en France ou décès d'un chef d'État).
 
 ## 3. Anti-doublon
-- Metricool `getScheduledPosts` (blogId 8562142, Europe/Paris) sur la journée : il liste aussi les posts déjà publiés aujourd'hui. Lire les textes.
+- Indiepost `list_posts` sur la journée (Europe/Paris) : posts programmés et publiés du jour. Lire les légendes.
 - Dossiers du jour dans le dépôt : `<AAAA-MM-JJ>-*` (brief, flash, recap, chiffre, **alerte**). Lire les `hook` et `phrases`.
 - Si le sujet est déjà couvert : pas d'alerte. Si un Flash du planning est programmé dans les 60 minutes ET porte déjà sur ce sujet : pas d'alerte. Si un Flash du planning est programmé dans l'heure sur un AUTRE sujet, on publie quand même l'alerte (ne jamais modifier ni supprimer un post programmé).
 - Compter les alertes du jour : dossiers `<AAAA-MM-JJ>-alerte-*`.
@@ -41,12 +41,9 @@ Garde-fous anti-spam : 1 alerte maximum par passe, **2 maximum par jour**, et au
 - Rendu : `python3 -I pipeline/flash.py <dossier>/flash.json <dossier>/reel.mp4 <seed>`. Vérifier la planche et 2 images extraites. Commit + push de `flash.json` et `reel.mp4` sur main, vérifier l'URL raw (200).
 
 ## 5. Publier tout de suite
-`createScheduledPost`, blogId 8562142, draft false, autoPublish true, publicationDate = **maintenant + 10 minutes** (Europe/Paris). Trois posts séparés, pour qu'un échec sur un réseau ne bloque pas les autres :
-- Reel Instagram : comme l'étape 8 de CONSIGNES.md, 1re ligne de légende = « 🔴 » + hook, puis 2-4 lignes, « Source : <médias> <liens complets> », « Suis @worldcut_daily pour l'actu en quelques secondes », 3-5 hashtags ciblés.
-- TikTok seul : providers [{"network":"tiktok"}], tiktokData comme l'étape 8.
-- YouTube Shorts seul : providers [{"network":"youtube"}], youtubeData comme l'étape 8. Le quota YouTube de Metricool (envois par jour) est souvent atteint : si la création échoue ou si un post YouTube du jour est en erreur « Quota exceeded », ne pas insister, publier Instagram + TikTok et le signaler dans le résumé.
+Via Indiepost, procédure pipeline/PUBLICATION.md : envoyer `reel.mp4`, puis UN `create_post` avec `when: "now"` (publication sous ~5 min), platforms ["instagram","tiktok","youtube"], instagram reel, youtube short, `idempotencyKey` = `wcd-<AAAA-MM-JJ>-alerte-<HHMM>`. Légende : 1re ligne = « 🔴 » + hook, puis 2-4 lignes, « Source : <médias> <liens complets> », « Suis @worldcut_daily pour l'actu en quelques secondes », 3-5 hashtags ciblés. Vérifier avec `get_post` l'état de chaque réseau ; si un seul réseau échoue (souvent YouTube), ne pas insister et le signaler.
 
 ## 6. Résumé de fin de passe
 - Rien de majeur : une ligne (« Veille 14h : rien au-dessus du seuil ; sujet le plus fort vu : … »). Ne rien committer.
-- Alerte publiée : le sujet, les sources, l'heure, les liens Metricool et l'état de chaque réseau.
+- Alerte publiée : le sujet, les sources, l'heure, le postGroupId Indiepost et l'état de chaque réseau.
 - Blocage (connecteur, rendu, push) : ne rien publier de bancal et expliquer ce qui a bloqué.
