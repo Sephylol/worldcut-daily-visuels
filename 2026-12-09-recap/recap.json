@@ -1,0 +1,39 @@
+{
+ "kicker": "Le Récap · 18h",
+ "title": "Grève dans le ciel à Noël",
+ "hook": "Air France : grève du 17 au 26 décembre",
+ "hook_sub": "Le récap du jour ↓",
+ "date": "Mercredi 9 décembre 2026",
+ "items": [
+  {
+   "short": "Air France : grève du 17 au 26/12",
+   "tag": "L'essentiel",
+   "visual": "airplane runway",
+   "headline": "Air France et Transavia : grève appelée du 17 au 26 décembre",
+   "body": "Deux syndicats de pilotes (SNPL, SPAF) et deux d'hôtesses et stewards (UNAC, UNSA PNC/SNPNC FO) appellent à la grève chez Air France et Transavia, du 17 décembre à 0h au 26 décembre à 23h59.",
+   "source": "franceinfo / TourMaG",
+   "source_title": "Appels à la grève avant Noël dans les aéroports de Paris et chez Air France",
+   "url": "https://www.franceinfo.fr/economie/greve/des-appels-a-la-greve-lances-dans-les-aeroports-de-paris-et-chez-air-france-avant-noel_8321538.html"
+  },
+  {
+   "short": "Des indemnités bientôt imposées",
+   "tag": "Pour comprendre",
+   "visual": "airplane cockpit",
+   "headline": "Les indemnités de fin de carrière dans le viseur du budget",
+   "body": "Ces indemnités sont aujourd'hui totalement défiscalisées. Le 23 novembre, le Sénat a voté un plafond dans le budget 2027 : au-delà de 48 060 euros, elles seraient imposées. Recette attendue : 380 millions d'euros en 2027.",
+   "source": "TourMaG",
+   "source_title": "Air France - Transavia : préavis de grève pour les vacances de Noël",
+   "url": "https://www.tourmag.com/Air-France-Transavia-des-syndicats-deposent-un-preavis-de-greve-pour-les-vacances-de-Noel-_a134386.html"
+  },
+  {
+   "short": "Roissy et Orly aussi en grève",
+   "tag": "Et maintenant ?",
+   "visual": "airport terminal departures",
+   "headline": "Roissy et Orly aussi appelés à la grève du 17 au 20 décembre",
+   "body": "Chez Groupe ADP, la CGT et FO appellent à la grève du jeudi 17 décembre à 5h au dimanche 20 à minuit, pour les salaires et les embauches. Le trafic aérien pourrait être perturbé au début des vacances de Noël.",
+   "source": "franceinfo / TF1 Info",
+   "source_title": "Aéroports de Paris, Air France : les appels à la grève se multiplient",
+   "url": "https://www.tf1info.fr/transports/aeroports-de-paris-air-france-les-appels-a-la-greve-se-multiplient-pour-la-periode-de-noel-2026-2480874.html"
+  }
+ ]
+}
