@@ -1,5 +1,7 @@
 # Publication via Indiepost (à partir du 8/12/2026)
 
+> **CARROUSELS EN PAUSE (décision de Yohann, 10/12/2026)** : ne publier AUCUN carrousel Instagram (brief 8h30, récap 18h30, chiffre 10h30), ni via Indiepost ni autrement, jusqu'à nouvel ordre. Raison : Indiepost reçoit une erreur Instagram (subcode 2207085) alors que le carrousel est bien publié, puis il le renvoie : chaque carrousel sortait en double, ce qui ressemble à du spam pour Instagram. On continue à rédiger et pousser les slides dans le dépôt (le brief et le récap servent à choisir les sujets des Flash), mais on ne crée pas le post. Les Flash vidéo (Instagram Reel + TikTok + YouTube) continuent normalement. Dans le résumé de fin de run, écrire « carrousel non publié (pause) ».
+
 > **Priorité (8/12/2026)** : les textes des tâches planifiées parlent encore de Metricool, `getScheduledPosts` et `plannerUrl`. C'est obsolète : Metricool n'est plus utilisé. Ces fichiers priment : publier via Indiepost (pipeline/PUBLICATION.md), vérifier les doublons avec `list_posts`, donner les `postGroupId` dans le résumé.
 
 Décision de Yohann (8/12/2026) : Metricool (plan gratuit) refuse tout depuis le 8/12 à 12h30 (« You have reached your Metricool account limit »). **Toute publication passe désormais par Indiepost** (connecteur Indiepost MCP, outils `mcp__Indiepost_MCP__*`). Ne plus créer de post dans Metricool.

@@ -1,5 +1,9 @@
 # Autopilote @worldcut_daily
 
+> **CARROUSELS EN PAUSE (décision de Yohann, 10/12/2026)** : ne publier AUCUN carrousel Instagram (Journal 8h30 et 18h30, Focus 13h, L'hebdo 10h30), ni via Indiepost ni autrement, jusqu'à nouvel ordre. Raison : Indiepost reçoit une erreur Instagram (subcode 2207085) alors que le carrousel est bien publié, puis il le renvoie : chaque carrousel sortait en double, ce qui ressemble à du spam pour Instagram. On continue à rendre et pousser les slides dans le dépôt, mais on ne crée pas le post. Les vidéos (Instagram Reel + TikTok + YouTube) continuent normalement. Dans le résumé de fin de run, écrire « carrousel non publié (pause) ».
+
+> **Démarrage de la nouvelle formule : vendredi 11/12/2026, run de 6h41.** Si ce fichier est lu par le run de l'après-midi du jeudi 10/12, faire encore l'ancien Flash de 18h (une info, `flash.json` classique) : le Journal commence le 11/12.
+
 > **Priorité** : les textes des tâches planifiées parlent encore de Metricool, `getScheduledPosts`, `plannerUrl`, de « brief », de « récap » et de « chiffre du week-end ». C'est obsolète. **Ces fichiers du dépôt priment** : formats ci-dessous (nouvelle formule du 10/12/2026), publication via Indiepost (pipeline/PUBLICATION.md), anti-doublon avec `list_posts`, `postGroupId` dans le résumé.
 
 Média d'actualité en français, publié via **Indiepost** sur Instagram, TikTok et YouTube Shorts (procédure : **pipeline/PUBLICATION.md**, à lire à chaque run). Fuseau Europe/Paris.
