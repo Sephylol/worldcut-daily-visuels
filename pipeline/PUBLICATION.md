@@ -4,12 +4,13 @@
 
 Décision de Yohann (8/12/2026) : Metricool (plan gratuit) refuse tout depuis le 8/12 à 12h30 (« You have reached your Metricool account limit »). **Toute publication passe désormais par Indiepost** (connecteur Indiepost MCP, outils `mcp__Indiepost_MCP__*`). Ne plus créer de post dans Metricool.
 
-Compte Indiepost : workspace « Default », comptes reliés Instagram @worldcut_daily, TikTok @worldcut_daily, YouTube @worldcut_daily. Fuseau : Europe/Paris (UTC+1 en hiver, UTC+2 en été). Plan gratuit : posts illimités, 4 comptes maximum, limite quotidienne d'API comptée par groupe de posts (un `create_post` vers 3 réseaux = 1).
+Compte Indiepost : workspace « Default », comptes reliés Instagram @worldcut_daily, TikTok @worldcut_daily, YouTube @worldcut_daily. Fuseau : Europe/Paris (UTC+1 en hiver, UTC+2 en été). Plan gratuit : posts illimités, 4 comptes maximum, limite d'API de 100 groupes de posts par jour (un `create_post` vers 3 réseaux = 1).
 
 ## 0. Vérifier le connecteur (à chaque run)
 `list_accounts` : le workspace doit lister instagram, tiktok et youtube connectés (username worldcut_daily). Si la liste est vide ou s'il manque un réseau : **ne rien publier ailleurs** (ni Metricool, ni autre outil), terminer le rendu et le push, et écrire dans le fil que le connecteur Indiepost n'est pas relié au bon compte (Yohann doit mettre dans le connecteur une clé API créée dans Indiepost > AI & API).
 
 ## 1. Envoyer un fichier (vidéo ou image) dans la médiathèque
+**Carrousels : toujours en JPEG.** Les PNG font échouer Instagram (« Generic Internal Error … subcode 2207085 », tous les carrousels du 8 au 10/12). Convertir chaque slide avant l'envoi : `python3 -c "from PIL import Image; Image.open('01.png').convert('RGB').save('/tmp/01.jpg','JPEG',quality=92)"` (fichiers dans /tmp, pas dans le dépôt), puis envoyer les `.jpg` avec `mimeType` `image/jpeg`.
 Pour chaque fichier, dans l'ordre :
 1. `init_media_upload` avec `filename`, `mimeType` (`video/mp4` ou `image/png`) et `size` = taille exacte en octets (`stat -c %s <fichier>`).
 2. Envoyer les octets depuis le shell, dans les 10 minutes :
@@ -28,7 +29,7 @@ Si le résultat de `init_media_upload` dit `"duplicate": true`, le fichier est d
   - `tiktok`: `{"privacyLevel":"PUBLIC_TO_EVERYONE","title":"<hook>","allowComment":true,"allowDuet":true,"allowStitch":true}`
   - `youtube`: `{"format":"short","title":"<hook ≤ 90 car.> #shorts","privacyStatus":"public","madeForKids":false}`
 - **Carrousel (brief, récap, chiffre)** : Instagram seul.
-  - `platforms`: `["instagram"]`, `instagram`: `{"format":"post"}`, `mediaIds` = les PNG dans l'ordre (01, 02, …), `caption` = legende.txt.
+  - `platforms`: `["instagram"]`, `instagram`: `{"format":"post"}`, `mediaIds` = les JPEG dans l'ordre (01, 02, …), `caption` = legende.txt.
 - **Alerte (VEILLE.md)** : comme un Flash, avec `when: "now"` et une légende qui commence par « 🔴 ».
 
 Ensuite `get_post` avec le `postGroupId` : chaque réseau doit être `pending`/`scheduled` (ou `posted`). Si un réseau est en erreur, le signaler dans le fil ; si c'est YouTube seul, ne pas insister.
