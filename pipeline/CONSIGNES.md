@@ -1,8 +1,8 @@
 # Autopilote @worldcut_daily
 
-> **CARROUSELS EN PAUSE (décision de Yohann, 10/12/2026)** : ne publier AUCUN carrousel Instagram (Journal 8h30 et 18h30, Focus 13h, L'hebdo 10h30), ni via Indiepost ni autrement, jusqu'à nouvel ordre. Raison : Indiepost reçoit une erreur Instagram (subcode 2207085) alors que le carrousel est bien publié, puis il le renvoie : chaque carrousel sortait en double, ce qui ressemble à du spam pour Instagram. On continue à rendre et pousser les slides dans le dépôt, mais on ne crée pas le post. Les vidéos (Instagram Reel + TikTok + YouTube) continuent normalement. Dans le résumé de fin de run, écrire « carrousel non publié (pause) ».
+> **CARROUSELS EN PAUSE (décision de Yohann, 10/12/2026)** : ne publier AUCUN carrousel Instagram (Journal 9h et 18h30, Focus 13h, L'hebdo 10h30), ni via Indiepost ni autrement, jusqu'à nouvel ordre. Raison : Indiepost reçoit une erreur Instagram (subcode 2207085) alors que le carrousel est bien publié, puis il le renvoie : chaque carrousel sortait en double, ce qui ressemble à du spam pour Instagram. On continue à rendre et pousser les slides dans le dépôt, mais on ne crée pas le post. Les vidéos (Instagram Reel + TikTok + YouTube) continuent normalement. Dans le résumé de fin de run, écrire « carrousel non publié (pause) ».
 
-> **Démarrage de la nouvelle formule : vendredi 11/12/2026, run de 6h41.** Si ce fichier est lu par le run de l'après-midi du jeudi 10/12, faire encore l'ancien Flash de 18h (une info, `flash.json` classique) : le Journal commence le 11/12.
+> **Démarrage de la nouvelle formule : le Journal du vendredi 11/12/2026 à 8h30, préparé et validé le jeudi 10/12 au soir.** Si ce fichier est lu par le run de l'après-midi du jeudi 10/12, faire encore l'ancien Flash de 18h (une info, `flash.json` classique).
 
 > **Priorité** : les textes des tâches planifiées parlent encore de Metricool, `getScheduledPosts`, `plannerUrl`, de « brief », de « récap » et de « chiffre du week-end ». C'est obsolète. **Ces fichiers du dépôt priment** : formats ci-dessous (nouvelle formule du 10/12/2026), publication via Indiepost (pipeline/PUBLICATION.md), anti-doublon avec `list_posts`, `postGroupId` dans le résumé.
 
@@ -25,10 +25,9 @@ Un média structuré, plus un fil d'infos en vrac. Chaque Journal couvre **6 rub
 - Le **hook** (couverture + accroche vidéo) = l'info la plus forte du jour, quelle que soit sa rubrique.
 
 ## Planning
-- **Run du matin** (tâche « brief », lun-ven) :
-  - **8h00 — Le Journal (vidéo)**, ~60 s, Instagram Reel + TikTok + YouTube Short ;
-  - **8h30 — Le Journal (carrousel)**, Instagram seul : couverture-sommaire + 1 slide par rubrique + sources ; kicker `"Le Journal · 8h"` ;
-  - **12h30 — Focus (vidéo)** sur le sujet le plus fort de la matinée, ~45 s, 3 réseaux ; **13h00 — Focus (carrousel)**, Instagram seul.
+- **Run du soir** (tâche « Journal du lendemain », dimanche-jeudi vers 21h53) : prépare **Le Journal du lendemain matin (publié à 8h30, kicker `"Le Journal · 8h30"`)** (infos de la journée jusqu'au soir), dossier `<date du lendemain>-journal-0830/`, rendu carrousel + vidéo, contrôle de la voix, push sur main, envoi des médias dans Indiepost **sans créer le post**. Vers **22h30**, il présente le Journal à Yohann dans son fil (vidéo + couverture + liste des 6 infos) et **attend sa validation**. Il ne programme la vidéo (`scheduledAt` = lendemain 08:30) qu'après un « ok » explicite de Yohann dans ce fil ; s'il demande des changements, refaire et représenter. **Validation obligatoire pour le Journal du matin, publié à 8h30 (Yohann, 10/12/2026).**
+- **Run du matin** (tâche « brief », lun-ven) : **ne fait plus le Journal du matin.** Il vérifie avec `list_posts` que le Journal validé la veille est bien programmé à 8h30 ; s'il ne l'est pas (pas validé), **ne rien publier à sa place** et le signaler dans le résumé. Il fait ensuite le **Focus de 12h30** (vidéo, 3 réseaux) sur le sujet le plus fort de la matinée, publié sans validation ; carrousel Focus à 13h00 (Instagram seul, en pause pour l'instant).
+  - Le carrousel du Journal (9h00) suit la même validation que la vidéo (en pause pour l'instant).
 - **Run de l'après-midi** (tâche « récap », lun-ven) : **18h00 — Le Journal du soir (vidéo)** + **18h30 — carrousel**, kicker `"Le Journal · 18h"`. Infos du jour, de préférence tombées après 8h ; reprendre un sujet du matin seulement s'il y a une vraie suite.
 - **Run du week-end** (tâche « chiffre », sam-dim) : **10h00 — L'hebdo (vidéo)** + **10h30 — carrousel**, kicker `"L'hebdo"` : l'info marquante de la semaine dans chaque rubrique (le samedi) ou les infos du week-end (le dimanche).
 - **Grosse actu** : le Focus de 12h30 la traite. Si elle tombe hors planning, la veille (pipeline/VEILLE.md, tâche désactivée par Yohann le 8/12, ne pas la réactiver sans lui) publie un Focus d'alerte.
@@ -68,7 +67,7 @@ UN fichier `focus.json` pour le carrousel et la vidéo (modèle : **pipeline/exe
    - Journal (carrousel et vidéo, même texte) : 1re ligne = le hook ; puis une ligne par rubrique au format `🟠 SOCIÉTÉ · <short>` (pastilles : 🟠 Société, 🔴 Politique, 🔵 Monde, 🟢 Sport, 🟣 Divertissement, 🟡 Vu sur le web) ; « Sources : » avec les liens complets numérotés ; prochain rendez-vous (« Le Journal du soir à 18h ») ; 3 à 5 hashtags ciblés sur les sujets du jour + #actu.
    - Focus : 1re ligne = « FOCUS · » + hook ; 3 lignes (passé / pourquoi / et maintenant) ; sources avec liens ; 3 à 5 hashtags.
 9. **Publication** via Indiepost (PUBLICATION.md) : la vidéo vers instagram (reel) + tiktok + youtube (short) à l'heure du créneau, titre TikTok = hook, titre YouTube = « <hook ≤ 90 car.> #shorts » ; le carrousel vers instagram (post) 30 min après. Si une heure est déjà passée, programmer 10 min plus tard. `get_post` ensuite : signaler tout réseau en erreur.
-10. Tout est publié sans validation (Yohann, 6/12/2026).
+10. Tout est publié sans validation (Yohann, 6/12/2026), **sauf le Journal du matin (8h30)**, validé par Yohann la veille au soir (voir Planning).
 
 ## Interdits
 - Jamais d'info non vérifiée ni inventée. Une rubrique vide vaut mieux qu'une info douteuse.
