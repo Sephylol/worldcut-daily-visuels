@@ -171,7 +171,7 @@ def hook_card(bg):
     hk = B["hook"].upper(); size = 150
     while size > 80:
         f = font("bi", size); lines = wrap(d, hk, f, W - 168)
-        if len(lines) <= 4: break
+        if len(lines) <= 4 and all(d.textlength(l, font=f) <= W - 168 for l in lines): break  # un mot trop long déborde aussi
         size -= 6
     lh = int(size * 1.08); y = 860 - lh * len(lines) // 2
     f2 = font("eb", 34); lab = B.get("kicker", "Le Journal").upper() if FMT == "journal" else ("FOCUS · " + B["tag"].upper() if FMT == "focus" else "FLASH INFO")

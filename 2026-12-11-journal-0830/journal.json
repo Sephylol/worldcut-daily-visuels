@@ -1,0 +1,74 @@
+{
+ "format": "journal",
+ "kicker": "Le Journal · 8h30",
+ "hook": "Israël : fin de l'ère Netanyahou",
+ "date": "Vendredi 11 décembre 2026",
+ "accroche_dite": "Israël tourne la page Netanyahou. Voici le Journal de ce vendredi.",
+ "items": [
+  {
+   "rubrique": "Société",
+   "short": "343 000 sans-domicile dans l'Hexagone",
+   "headline": "L'Insee compte 343 000 personnes sans domicile dans l'Hexagone",
+   "body": "Selon une vaste étude publiée jeudi par l'Insee, leur nombre a doublé en 14 ans, à critères comparables. Parmi elles, 39 200 dorment dans la rue et 42 % sont des femmes.",
+   "phrases": ["L'Insee compte 343 000 personnes sans domicile dans l'Hexagone, deux fois plus qu'il y a 14 ans.", "Parmi elles, 39 200 dorment dans la rue, et 42 pour cent sont des femmes."],
+   "source": "franceinfo / Insee",
+   "source_title": "Qui sont les 343 000 personnes sans domicile fixe dans l'Hexagone ?",
+   "url": "https://www.franceinfo.fr/societe/pauvrete/age-sexe-situation-familiale-qui-sont-les-343-000-personnes-sans-domicile-fixe-dans-l-hexagone_8323389.html"
+  },
+  {
+   "rubrique": "Politique",
+   "short": "Budget 2027 : 58 milliards d'économies",
+   "headline": "Budget 2027 : Lecornu porte l'effort à 58 milliards d'euros",
+   "body": "Le Premier ministre a annoncé jeudi 4 milliards d'euros d'économies de plus que prévu. Il réunit le gouvernement vendredi matin pour les derniers arbitrages et engagera sa responsabilité sur ce texte.",
+   "phrases": ["Budget 2027 : Sébastien Lecornu porte l'effort à 58 milliards d'euros d'économies, 4 de plus que prévu.", "Le gouvernement se réunit ce vendredi matin pour les derniers arbitrages."],
+   "photos": [76942033, 119149666],
+   "source": "franceinfo",
+   "source_title": "Sébastien Lecornu annonce un effort supplémentaire de 4 milliards d'euros sur le budget 2027",
+   "url": "https://www.franceinfo.fr/economie/budget/budget-2027-sebastien-lecornu-annonce-un-effort-supplementaire-de-4-milliards-d-euros_8324154.html"
+  },
+  {
+   "rubrique": "Monde",
+   "short": "Israël : Eisenkot remplace Netanyahou",
+   "headline": "Israël : Gadi Eisenkot investi, fin de l'ère Netanyahou",
+   "body": "La Knesset a accordé jeudi sa confiance à l'ancien général par 58 voix contre 50. Sa coalition s'appuie sur les partis arabes et un parti ultra-orthodoxe, autrefois allié de Benjamin Netanyahou.",
+   "phrases": ["Israël tourne la page Netanyahou : Gadi Eisenkot est investi Premier ministre.", "La Knesset lui a accordé sa confiance par 58 voix contre 50."],
+   "photos": [120055197, 91192175],
+   "source": "RTS / AFP / franceinfo",
+   "source_title": "Israël : Gadi Eisenkot investi Premier ministre par la Knesset",
+   "url": "https://www.rts.ch/info/monde/2026/article/israel-gadi-eisenkot-investi-premier-ministre-par-la-knesset-29444565.html"
+  },
+  {
+   "rubrique": "Sport",
+   "short": "Europa : Rennes gagne, l'OM accroché",
+   "headline": "Ligue Europa : Rennes bat Zagreb, l'OM accroché à huis clos",
+   "body": "Rennes s'est relancé en battant le Dinamo Zagreb 2-1. À huis clos au Vélodrome, l'OM a concédé le nul face au Celta Vigo (1-1) et ne compte qu'un point d'avance sur le premier éliminé.",
+   "phrases": ["Ligue Europa : Rennes se relance en battant le Dinamo Zagreb 2 à 1.", "Marseille, à huis clos, est accroché 1 à 1 par le Celta Vigo."],
+   "photos": [114415213, 89412169],
+   "source": "franceinfo",
+   "source_title": "Rennes retrouve la victoire en Ligue Europa, l'OM plafonne",
+   "url": "https://www.franceinfo.fr/sports/foot/ligue-europa/rennes-retrouve-la-victoire-en-ligue-europa-l-om-plafonne_8324160.html"
+  },
+  {
+   "rubrique": "Divertissement",
+   "short": "Cartes ciné illimitées : la loi change",
+   "headline": "Cinéma : le Parlement réforme les cartes d'accès illimité",
+   "body": "La loi adoptée jeudi impose un prix minimal de référence par entrée, fixé par décret, pour mieux rémunérer créateurs et distributeurs. Le prix des cartes a pris 46 % chez UGC et 33 % chez Pathé depuis leur création.",
+   "phrases": ["Cinéma : le Parlement adopte une loi qui réforme les cartes d'accès illimité.", "Un prix minimal par entrée devra mieux rémunérer les créateurs et les distributeurs."],
+   "photos": [118678899, 127723717],
+   "source": "franceinfo",
+   "source_title": "Le Parlement adopte une proposition de loi pour soutenir la filière cinématographique",
+   "url": "https://www.franceinfo.fr/culture/cinema/le-parlement-adopte-une-proposition-de-loi-pour-soutenir-la-filiere-cinematographique-francaise-reformant-notamment-l-encadrement-des-cartes-d-acces-illimite_8323728.html"
+  },
+  {
+   "rubrique": "Vu sur le web",
+   "short": "1 Français sur 4 voterait avec l'IA",
+   "headline": "Présidentielle : un quart des Français comptent sur l'IA pour choisir",
+   "body": "Selon une enquête Toluna Harris Interactive pour Terra Nova, 25 % des Français envisagent d'utiliser l'intelligence artificielle pour trouver leur candidat à la présidentielle.",
+   "phrases": ["Sur le web, un Français sur 4 envisage d'utiliser l'IA pour choisir son candidat à la présidentielle.", "C'est ce que révèle une enquête Toluna Harris Interactive pour Terra Nova."],
+   "photos": [53155970, 158674956],
+   "source": "franceinfo / Radio France",
+   "source_title": "Présidentielle : un quart des Français comptent sur l'IA pour choisir leur candidat",
+   "url": "https://www.franceinfo.fr/elections/presidentielle-un-quart-des-francais-comptent-sur-l-ia-pour-choisir-leur-candidat_8323731.html"
+  }
+ ]
+}
