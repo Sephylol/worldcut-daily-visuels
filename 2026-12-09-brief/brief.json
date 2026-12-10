@@ -1,0 +1,48 @@
+{
+ "kicker": "Le Brief · 8h",
+ "title": "4 infos pour bien commencer la journée",
+ "hook": "49.3 : Lecornu face à 2 motions de censure",
+ "date": "Mercredi 9 décembre 2026",
+ "items": [
+  {
+   "short": "Sécu : 49.3 et 2 motions de censure",
+   "tag": "Politique",
+   "visual": "french parliament",
+   "headline": "Budget de la Sécu : Lecornu dégaine le 49.3",
+   "body": "Le Premier ministre a engagé mardi sa responsabilité sur la 1re partie du budget de la Sécurité sociale. Le PS et LFI, avec écologistes et communistes, ont déposé chacun une motion de censure.",
+   "source": "franceinfo / AFP",
+   "source_title": "Sébastien Lecornu déclenche le 49.3 sur le budget de la Sécu",
+   "url": "https://www.franceinfo.fr/economie/budget/sebastien-lecornu-declenche-le-49-3-sur-la-premiere-partie-du-projet-de-loi-de-financement-de-la-securite-sociale-les-groupes-de-gauche-vont-deposer-deux-motions-de-censure_8320377.html"
+  },
+  {
+   "short": "Arctique : banquise d'hiver au plus bas",
+   "tag": "Climat",
+   "visual": "arctic sea ice",
+   "headline": "Arctique : la banquise d'hiver au plus bas depuis 1979",
+   "body": "Pour la 2e année de suite, son étendue maximale de mars est la plus faible jamais mesurée par satellite, selon l'Arctic Report Card publié mardi. La toundra n'a jamais été aussi verte.",
+   "source": "franceinfo / AFP",
+   "source_title": "La banquise arctique à son plus bas niveau en hiver",
+   "url": "https://www.franceinfo.fr/environnement/crise-climatique/la-banquise-arctique-a-atteint-son-plus-bas-niveau-en-hiver-pour-la-deuxieme-annee-consecutive-pointe-un-rapport-scientifique-attaque-par-donald-trump_8320818.html"
+  },
+  {
+   "short": "RSF : 35 journalistes tués en 2026",
+   "tag": "Monde",
+   "visual": "press microphones",
+   "headline": "35 journalistes tués en un an, le plus bas depuis 20 ans",
+   "body": "Une baisse de 49 % « en trompe-l'œil », selon le bilan annuel de RSF publié mercredi. Le Mexique reste le pays le plus meurtrier (9 tués). 474 journalistes sont détenus, dont 116 en Chine.",
+   "source": "franceinfo / Radio France",
+   "source_title": "RSF : 35 journalistes tués dans le monde en 2026",
+   "url": "https://www.franceinfo.fr/economie/medias/en-2026-35-journalistes-ont-ete-tues-dans-le-monde-chiffre-le-plus-bas-depuis-20-ans-mais-une-baisse-en-trompe-l-il-selon-rsf_8320815.html"
+  },
+  {
+   "short": "Frank Miller est mort à 69 ans",
+   "tag": "Culture",
+   "visual": "comic books",
+   "headline": "Frank Miller, légende des comics, est mort à 69 ans",
+   "body": "L'auteur de « The Dark Knight », qui a réinventé Batman en 1986, de « Sin City » et de « 300 » est mort dimanche à New York, a annoncé sa famille.",
+   "source": "franceinfo / AFP",
+   "source_title": "Frank Miller est mort à 69 ans",
+   "url": "https://www.franceinfo.fr/culture/l-auteur-de-bandes-dessinees-americain-frank-miller-notamment-connu-pour-batman-the-dark-knight-et-sin-city-est-mort-a-l-age-de-69-ans_8320428.html"
+  }
+ ]
+}
