@@ -1,0 +1,14 @@
+🔐 Piratage du fisc : l'État mis en demeure par la Cnil.
+
+01 · L'essentiel : la Cnil a rendu publique jeudi sa mise en demeure du ministère de l'Action et des Comptes publics. Cet été, les données fiscales et cadastrales de plus d'un million de particuliers et professionnels ont été volées.
+02 · Pour comprendre : des agents se connectaient depuis leur ordinateur personnel, où l'attaquant a installé des logiciels espions. Pas de double authentification sur 2 portails, données gardées sans limite de durée.
+03 · Et maintenant ? Le ministère a 6 mois pour se mettre en règle, sinon une sanction est possible. La DGFiP assure que plusieurs mesures sont déjà en place.
+
+Sources :
+01 Cnil : https://www.cnil.fr/fr/mise-en-demeure-dgfip
+02 franceinfo : https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-cnil-met-en-demeure-le-ministere-de-l-action-et-des-comptes-publics-pour-manquements-apres-le-piratage-du-fisc-cet-ete_8323149.html
+03 AFP / TV5Monde : https://information.tv5monde.com/economie/piratage-du-fisc-mise-en-demeure-pour-manquements-la-dgfip-affirme-avoir-renforce-sa-securite-2848536
+
+Le Journal demain à 8h.
+
+#cybersecurite #impots #cnil #donneespersonnelles #actu

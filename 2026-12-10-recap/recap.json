@@ -1,0 +1,39 @@
+{
+ "kicker": "Le Récap · 18h",
+ "title": "Piratage du fisc : la Cnil sévit",
+ "hook": "Piratage du fisc : l'État mis en demeure",
+ "hook_sub": "Le récap du jour ↓",
+ "date": "Jeudi 10 décembre 2026",
+ "items": [
+  {
+   "short": "Le fisc mis en demeure par la Cnil",
+   "tag": "L'essentiel",
+   "visual": "laptop keyboard",
+   "headline": "La Cnil met en demeure le fisc après les vols de données de l'été",
+   "body": "Jeudi, la Cnil a rendu publique sa mise en demeure du ministère de l'Action et des Comptes publics. Cet été, les données fiscales et cadastrales de plus d'un million de particuliers et professionnels ont été volées.",
+   "source": "Cnil / franceinfo",
+   "source_title": "Cybersécurité : la CNIL met en demeure la DGFIP",
+   "url": "https://www.cnil.fr/fr/mise-en-demeure-dgfip"
+  },
+  {
+   "short": "Des failles de sécurité en série",
+   "tag": "Pour comprendre",
+   "visual": "computer code screen",
+   "headline": "Ordinateurs personnels, pas de double authentification : les failles",
+   "body": "Des agents se connectaient depuis leur ordinateur personnel : l'attaquant y a installé des logiciels espions pour voler leurs identifiants. Pas de double authentification sur 2 portails, données gardées sans limite de durée.",
+   "source": "Cnil / franceinfo",
+   "source_title": "La Cnil met en demeure le ministère pour « manquements » après le piratage du fisc",
+   "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-cnil-met-en-demeure-le-ministere-de-l-action-et-des-comptes-publics-pour-manquements-apres-le-piratage-du-fisc-cet-ete_8323149.html"
+  },
+  {
+   "short": "6 mois pour se mettre en règle",
+   "tag": "Et maintenant ?",
+   "visual": "padlock",
+   "headline": "Le ministère a 6 mois pour sécuriser ses fichiers",
+   "body": "Sinon, une sanction est possible. La DGFiP assure que plusieurs mesures sont déjà en place : depuis août, ses agents ne se connectent qu'avec du matériel professionnel. Des clés USB de double authentification arrivent.",
+   "source": "AFP / TV5Monde",
+   "source_title": "Piratage du fisc : la DGFiP affirme avoir renforcé sa sécurité",
+   "url": "https://information.tv5monde.com/economie/piratage-du-fisc-mise-en-demeure-pour-manquements-la-dgfip-affirme-avoir-renforce-sa-securite-2848536"
+  }
+ ]
+}
