@@ -1,0 +1,39 @@
+{
+ "kicker": "Le Récap · 18h",
+ "title": "8 nouveaux réacteurs nucléaires",
+ "hook": "8 nouveaux réacteurs nucléaires : les sites",
+ "hook_sub": "Le récap du jour ↓",
+ "date": "Mardi 8 décembre 2026",
+ "items": [
+  {
+   "short": "8 EPR2 de plus, 4 sites choisis",
+   "tag": "L'essentiel",
+   "visual": "nuclear power plant",
+   "headline": "Nucléaire : 8 nouveaux réacteurs EPR2, les 4 sites dévoilés",
+   "body": "Emmanuel Macron l'a annoncé ce mardi : 8 réacteurs EPR2 seront construits par paires à Chinon, Nogent-sur-Seine, au Blayais et à Creys-Mépieu. Ils s'ajoutent aux 6 déjà promis en 2022.",
+   "source": "franceinfo / Le Monde",
+   "source_title": "Macron dévoile les sites des huit nouveaux réacteurs",
+   "url": "https://www.franceinfo.fr/politique/emmanuel-macron/chinon-nogent-sur-seine-emmanuel-macron-devoile-les-sites-retenus-pour-accueillir-huit-nouveaux-reacteurs-nucleaires_8319966.html"
+  },
+  {
+   "short": "Un parc qui vieillit d'un coup",
+   "tag": "Pour comprendre",
+   "visual": "cooling tower",
+   "headline": "Une quarantaine de réacteurs arrivent en fin de vie",
+   "body": "Le nucléaire fournit 70 % de l'énergie produite en France. Mais une quarantaine des 56 réacteurs, mis en service dans les années 80, arrivent en fin de vie presque en même temps. Les 6 premiers EPR2 sont attendus entre 2038 et 2043.",
+   "source": "franceinfo",
+   "source_title": "Macron veut relancer le nucléaire",
+   "url": "https://www.franceinfo.fr/environnement/energie/nucleaire/face-a-la-crise-energetique-emmanuel-macron-veut-relancer-le-nucleaire-mais-attend-encore-le-feu-vert-europeen_8319483.html"
+  },
+  {
+   "short": "D'autres sites d'ici 2030",
+   "tag": "Et maintenant ?",
+   "visual": "power lines",
+   "headline": "D'autres réacteurs d'ici 2030, Greenpeace dénonce",
+   "body": "EDF doit aussi envisager d'ici 2030 des réacteurs à Belleville, Tricastin et Golfech. Selon le Président, Bruxelles a validé le modèle. Greenpeace dénonce des « décisions unilatérales » à quatre mois de la présidentielle.",
+   "source": "franceinfo",
+   "source_title": "Greenpeace dénonce un « timing problématique »",
+   "url": "https://www.franceinfo.fr/environnement/energie/nucleaire/greenpeace-france-denonce-un-timing-extremement-problematique-sur-l-annonce-d-emmanuel-macron-de-nouveaux-epr_8320095.html"
+  }
+ ]
+}

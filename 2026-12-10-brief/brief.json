@@ -1,0 +1,47 @@
+{
+ "kicker": "Le Brief · 8h",
+ "title": "4 infos pour bien commencer la journée",
+ "hook": "TF1 relance le rachat de M6, 4 ans après",
+ "date": "Jeudi 10 décembre 2026",
+ "items": [
+  {
+   "short": "TF1 veut racheter M6",
+   "tag": "Médias",
+   "visual": "television studio",
+   "headline": "TF1 ouvre des négociations exclusives pour racheter M6",
+   "body": "TF1, Bouygues et RTL Group ont signé mercredi un accord d'entrée en négociations, 4 ans après l'échec d'une 1re fusion. Opération envisagée au second semestre 2028, sans certitude.",
+   "source": "franceinfo / AFP",
+   "source_title": "Le groupe TF1 lance un projet d'acquisition de M6",
+   "url": "https://www.franceinfo.fr/economie/medias/le-groupe-tf1-lance-un-projet-d-acquisition-de-m6-quatre-ans-apres-une-premiere-tentative-avortee-de-rapprochement_8322423.html"
+  },
+  {
+   "short": "Ginette Kolinka est morte à 101 ans",
+   "tag": "Société",
+   "headline": "Ginette Kolinka, rescapée d'Auschwitz, est morte à 101 ans",
+   "body": "Déportée en 1944 à 19 ans, elle a consacré sa vie à transmettre la mémoire de la Shoah, notamment auprès des élèves. « Le témoignage de cette passeuse de mémoire reste, lui, immortel », a salué Emmanuel Macron.",
+   "source": "franceinfo",
+   "source_title": "Ginette Kolinka est morte à l'âge de 101 ans",
+   "url": "https://www.franceinfo.fr/societe/antisemitisme/ginette-kolinka-rescapee-d-auschwitz-devenue-passeuse-de-la-memoire-de-la-shoah-est-morte-a-l-age-de-101-ans_8322267.html"
+  },
+  {
+   "short": "Le RN ne votera pas la censure",
+   "tag": "Politique",
+   "visual": "french parliament",
+   "headline": "Budget de la Sécu : le RN ne votera pas la censure",
+   "body": "Le RN ne déposera pas de motion et ne votera pas les deux motions de la gauche contre le 49.3 de Sébastien Lecornu. Elles seront examinées vendredi à 9h à l'Assemblée.",
+   "source": "franceinfo / BFMTV",
+   "source_title": "Le RN ne votera pas les motions de censure de la gauche",
+   "url": "https://www.franceinfo.fr/economie/budget/budget-de-la-securite-sociale-le-rn-ne-deposera-pas-de-motion-de-censure-contre-le-gouvernement-et-ne-votera-pas-celles-deposees-par-la-gauche_8322234.html"
+  },
+  {
+   "short": "C1 : Lens écrase Bodo/Glimt 4-0",
+   "tag": "Sport",
+   "visual": "football stadium night",
+   "headline": "Ligue des champions : Lens signe sa plus large victoire",
+   "body": "4-0 contre Bodo/Glimt à Bollaert, le plus large succès de son histoire en C1, avec un doublé et 2 passes décisives de Florian Thauvin. Lille s'impose aussi à Stuttgart (1-0).",
+   "source": "franceinfo",
+   "source_title": "Le RC Lens signe le plus large succès de son histoire en C1",
+   "url": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/porte-par-un-immense-florian-thauvin-le-rc-lens-signe-contre-bodo-glimt-le-plus-large-succes-de-son-histoire-en-ligue-des-champions_8322330.html"
+  }
+ ]
+}
