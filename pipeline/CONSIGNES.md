@@ -1,43 +1,73 @@
 # Autopilote @worldcut_daily
 
-Compte Instagram d'actualité générale en français, publié via Metricool (brand blogId 8562142, fuseau Europe/Paris, plan gratuit).
+> **Priorité** : les textes des tâches planifiées parlent encore de Metricool, `getScheduledPosts`, `plannerUrl`, de « brief », de « récap » et de « chiffre du week-end ». C'est obsolète. **Ces fichiers du dépôt priment** : formats ci-dessous (nouvelle formule du 10/12/2026), publication via Indiepost (pipeline/PUBLICATION.md), anti-doublon avec `list_posts`, `postGroupId` dans le résumé.
 
-## Formats (à partir du mardi 8/12/2026, choix de Yohann du 7/12 : « soyons un vrai média d'actu »)
-Le cœur du compte = les **Flash** : UNE info = UNE vidéo verticale de 15 à 30 s (pipeline/flash.py), voix off Google, sous-titres incrustés, publiée en Reel Instagram + TikTok + YouTube Shorts. Les carrousels restent sur Instagram en complément.
-- **Run du matin (tâche « brief », lun-ven)** : rechercher les infos du jour, puis
-  - Flash n°1 à **8h00** (l'info la plus forte du jour) ;
-  - carrousel **brief** à **8h30** (Instagram seul) : couverture + 4 brèves + sources, kicker "Le Brief · 8h", title "4 infos pour bien commencer la journée" ;
-  - Flash n°2 à **12h30** (une autre info du brief, d'une autre rubrique que le n°1).
-- **Run de l'après-midi (tâche « récap », lun-ven)** : Flash n°3 à **18h00** (l'info marquante de la journée, de préférence tombée dans l'après-midi et différente des Flash 1 et 2) + carrousel **récap** à **18h30** (Instagram seul) : kicker "Le Récap · 18h", title = sujet en quelques mots, 3 items "L'essentiel", "Pour comprendre", "Et maintenant ?".
-- **Run du week-end (tâche « chiffre », sam-dim)** : Flash à **10h00** sur le chiffre + carrousel **chiffre** à **10h30** (kicker "Le chiffre du week-end", title = le chiffre + 3-5 mots, 1 ou 2 items). Publié sans validation (Yohann, 6/12).
-L'ancienne vidéo multi-infos (reel2.py) n'est plus publiée.
-- **Veille grosse actu (tâche « veille », tous les jours, toutes les heures de 7h à 22h)** : Flash d'alerte publié tout de suite, hors planning, seulement au-dessus d'un seuil élevé. Procédure : pipeline/VEILLE.md.
+Média d'actualité en français, publié via **Indiepost** sur Instagram, TikTok et YouTube Shorts (procédure : **pipeline/PUBLICATION.md**, à lire à chaque run). Fuseau Europe/Paris.
 
-## Écrire un Flash (codes des médias d'actu courts)
-- Choisir des infos qui parlent à tout le monde : conséquence concrète, chiffre fort, record, décision qui change le quotidien. Varier les rubriques sur la journée.
-- `"hook"` (≤ 45 caractères) : le titre-choc affiché en géant dès la 1re image et en bandeau tout du long. Strictement factuel, pas de question racoleuse, pas d'exagération.
-- `"phrases"` : 4 à 6 phrases courtes (≤ 18 mots chacune), écrites pour l'oral, ~45-70 mots en tout. La 1re phrase = l'accroche dite (le fait le plus fort, chiffre d'abord). Puis le contexte, le détail concret, la conséquence. UNIQUEMENT des faits vérifiés dans les articles sources. Nombres en chiffres (« 10 000 écoles »), unités en toutes lettres (« 4 degrés », « 100 millions d'euros »), pas de sigles obscurs ni de parenthèses.
-- `"tag"` (rubrique en un mot), `"source"` (médias, ex. "franceinfo / Le Monde").
-- Photos (une par phrase, Wikimedia Commons uniquement) : lancer d'abord avec `"visuals"` (2-4 recherches de 2-3 mots ANGLAIS simples et visuels : "hospital corridor", "air conditioner", "football stadium"), regarder `<dossier>/reel-planche.png`, puis **figer** les bonnes images dans `"photos"` : liste de pageids, une par phrase, dans l'ordre (on peut répéter un pageid), et relancer. La recherche Commons sort souvent du hors-sujet : refuser carte, schéma, dessin/gravure, photo ancienne hors sujet, image angoissante, et **toute personne identifiable** (visage net). Sujet sensible (attentat, victimes, deuil, faits divers violents) : ni "visuals" ni "photos" (fond DA sans image), ton sobre, pas de chiffre en rouge racoleur dans le hook.
-- Modèle : pipeline/exemple-flash.json.
+## La formule (validée par Yohann le 10/12/2026)
+Un média structuré, plus un fil d'infos en vrac. Chaque Journal couvre **6 rubriques fixes**, **toujours dans cet ordre**, chacune avec sa couleur (render.py, `RUBRIQUES`) :
 
-## Étapes
-1. Recherche (Firecrawl) : franceinfo.fr, lemonde.fr, AFP via presse, Reuters, AP… Ne retenir que des faits publiés par au moins un média reconnu, datés des dernières 24 h. Scraper chaque article retenu pour vérifier chiffres, noms, dates. Varier les rubriques (France, monde, économie, science/climat, culture, sport). Pas de rumeur, pas d'opinion. Sujets sensibles : faits officiels seulement, sans détail choquant.
-2. Rédiger le JSON (modèle : pipeline/exemple-brief.json). Ajouter à chaque item un champ "visual" : 2-4 mots-clés EN ANGLAIS décrivant une image d'illustration générique du thème (ex. "ocean storm waves", "swimming pool race", "stock market screen"). Jamais le nom d'une personne réelle ni un événement précis : c'est une illustration, pas une photo de l'événement. Sujets sensibles (attentat, victimes, deuil, faits divers violents) : pas de champ "visual" (slide classique). headline ≤ 70 caractères, body ≤ 260 caractères, short ≤ 40 caractères, source = nom du média.
-   Ajouter au JSON un champ **"hook"** (≤ 50 caractères) : le titre-choc, l'info la plus forte du post dite en quelques mots qui donnent envie de rester (chiffre, record, conséquence concrète : « El Niño : le plus puissant jamais observé », « 15 °C : la France n'a jamais eu aussi chaud »). Il s'affiche en couverture du carrousel et en plein écran dès la 1re image de la vidéo. Strictement factuel : pas de point d'interrogation racoleur, pas d'exagération par rapport à la source, jamais sur un sujet sensible (attentat, victimes, deuil) : dans ce cas, prendre une autre info du post pour le hook.
-3. Rendu : `python3 -I pipeline/render.py <json> <AAAA-MM-JJ-format>/` depuis la racine du dépôt, puis regarder au moins la couverture et une slide (texte qui déborde = raccourcir et relancer).
-4. Commit + push sur main (dossier `<AAAA-MM-JJ-format>/` avec les PNG et le JSON). Vérifier que https://raw.githubusercontent.com/Sephylol/worldcut-daily-visuels/main/<dossier>/01.png répond 200.
-5. Légende (modèle : pipeline/exemple-legende.txt) : 1re ligne = le hook (c'est ce qui s'affiche avant « plus »), liste des infos, "Sources :" avec les liens complets, annonce du prochain rendez-vous, puis **3 à 5 hashtags ciblés** sur le sujet du jour (ex. #elnino #climat #actu), pas de liste générique.
-6. Carrousel Instagram, Metricool `createScheduledPost` : blogId 8562142, providers instagram, instagramData {"type":"POST","isAiGenerated":false}, draft false, autoPublish true, media = URLs raw dans l'ordre, publicationDate = heure du format **+ 30 min** (8h30, 18h30, 10h30, Europe/Paris). Si l'heure est déjà passée, programmer 10 min après le Reel.
-7. **Flash (vidéo)** pour chaque créneau vidéo du run : dossier `<AAAA-MM-JJ>-flash-<HHMM>/` (ex. `2026-12-08-flash-0800/`) avec `flash.json`, puis `python3 -I pipeline/flash.py <dossier>/flash.json <dossier>/reel.mp4 <seed>` (seed = numéro du jour dans l'année + heure, pour varier la musique ; 1 à 4 min, lancer avec un délai de 10 min ou en arrière-plan). La voix off vient de Google AI Studio (Gemini TTS, clé GEMINI_API_KEY de l'environnement, voix Charon) : **une seule requête par vidéo** ; la voix est mise en cache (`reel-voix.wav`) et n'est pas redemandée si on relance pour changer les photos sans toucher aux phrases. Quota gratuit ~10 requêtes/jour par modèle : voix.py passe tout seul au modèle Google suivant, puis à la voix Piper en dernier secours (le signaler dans le fil si c'est arrivé : la ligne `[voix]` du log indique le modèle utilisé). Regarder la planche et 2-3 images extraites (`ffmpeg -ss <s> -i reel.mp4 -frames:v 1 x.png`) : sous-titres lisibles, photo cohérente. Ne jamais utiliser d'image ni de vidéo générée par IA. **Contrôle obligatoire avant toute publication** : `python3 -I pipeline/voix.py --verifier <dossier>/reel.mp4 <dossier>/flash.json` doit afficher `OK`. S'il affiche `BLOQUÉ` (consigne lue à voix haute, texte manquant), supprimer `reel-voix.*`, relancer flash.py et revérifier ; ne jamais publier une vidéo bloquée. Ne jamais ajouter de consigne de ton (« Dis… », « comme un présentateur… ») dans `phrases` ni dans voix.py : le modèle la lit (incident du 8/12/2026). Commit + push de `flash.json` et `reel.mp4` seulement (les fichiers `-planche.png`, `-voix.*` sont ignorés par git), vérifier l'URL raw du mp4 (200).
-8. **Publication d'un Flash** (Metricool `createScheduledPost`, blogId 8562142, draft false, autoPublish true, heure du créneau, Europe/Paris) :
-   - Reel Instagram : providers [{"network":"instagram"}], media = URL raw du mp4, text = légende Instagram (1re ligne = le hook ; 2-4 lignes qui résument l'info ; "Source : <média> <lien complet>" ; « Suis @worldcut_daily pour l'actu en quelques secondes » ; 3 à 5 hashtags ciblés), instagramData {"type":"REEL","showReelOnFeed":true,"isAiGenerated":false}, videoCoverMilliseconds 0.
-   - TikTok + YouTube Shorts (2e post, même heure) : providers [{"network":"tiktok"},{"network":"youtube"}], media = URL raw du mp4, text = hook + "Source : <média>" + 3-5 hashtags (≤ 300 caractères, pas de long lien), tiktokData {"privacyOption":"PUBLIC_TO_EVERYONE","title":"<hook>","autoAddMusic":false,"isAigc":false}, youtubeData {"title":"<hook ≤ 90 car.> #shorts","type":"short","privacy":"public","tags":["actualité","info","news"],"category":"NEWS_POLITICS","madeForKids":false,"isAiGeneratedContent":false}.
-   - Carrousels (étapes 3 à 6) : Instagram seul, aux heures de la section Formats (8h30, 18h30, 10h30). Si une heure est déjà passée au moment du run, programmer 10 min plus tard.
-9. Avant de programmer, `getScheduledPosts` du jour : ne pas créer de doublon (ni carrousel, ni Reel Instagram, ni TikTok/YouTube). Les dossiers `<AAAA-MM-JJ>-alerte-*` du dépôt sont des Flash d'alerte déjà publiés par la veille (pipeline/VEILLE.md) : ne pas refaire un Flash ou un récap sur le même sujet, sauf vraie suite nouvelle.
-10. Format chiffre (week-end) : publié sans validation, comme le brief et le récap (Yohann, 6/12/2026, annule la validation du 5/12).
+| # | Rubrique | Ce qu'on y met |
+|---|---|---|
+| 01 | **Société** | vie quotidienne, pouvoir d'achat, grèves, justice, santé, éducation, climat au quotidien |
+| 02 | **Politique** | gouvernement, Assemblée, présidentielle 2027 |
+| 03 | **Monde** | international, Europe, États-Unis, conflits |
+| 04 | **Sport** | foot en priorité, grands événements |
+| 05 | **Divertissement** | cinéma, séries, musique, médias, **jeux vidéo** |
+| 06 | **Vu sur le web** | ce qui fait parler en ligne, tech, IA ; toujours vérifié (dire si c'est vrai, faux ou trompeur) |
+
+- **Une seule info par rubrique.** Pas d'info solide dans une rubrique ce jour-là : on la **saute** (5 rubriques plutôt qu'une info faible). Jamais moins de 4.
+- Choisir dans chaque rubrique l'info qui touche le plus de monde : conséquence concrète, chiffre fort, record, décision qui change le quotidien. Ce qui marche chez nous : l'impact sur la vie des gens (grèves, cyberattaque, études) et la justice/personnalités.
+- Le **hook** (couverture + accroche vidéo) = l'info la plus forte du jour, quelle que soit sa rubrique.
+
+## Planning
+- **Run du matin** (tâche « brief », lun-ven) :
+  - **8h00 — Le Journal (vidéo)**, ~60 s, Instagram Reel + TikTok + YouTube Short ;
+  - **8h30 — Le Journal (carrousel)**, Instagram seul : couverture-sommaire + 1 slide par rubrique + sources ; kicker `"Le Journal · 8h"` ;
+  - **12h30 — Focus (vidéo)** sur le sujet le plus fort de la matinée, ~45 s, 3 réseaux ; **13h00 — Focus (carrousel)**, Instagram seul.
+- **Run de l'après-midi** (tâche « récap », lun-ven) : **18h00 — Le Journal du soir (vidéo)** + **18h30 — carrousel**, kicker `"Le Journal · 18h"`. Infos du jour, de préférence tombées après 8h ; reprendre un sujet du matin seulement s'il y a une vraie suite.
+- **Run du week-end** (tâche « chiffre », sam-dim) : **10h00 — L'hebdo (vidéo)** + **10h30 — carrousel**, kicker `"L'hebdo"` : l'info marquante de la semaine dans chaque rubrique (le samedi) ou les infos du week-end (le dimanche).
+- **Grosse actu** : le Focus de 12h30 la traite. Si elle tombe hors planning, la veille (pipeline/VEILLE.md, tâche désactivée par Yohann le 8/12, ne pas la réactiver sans lui) publie un Focus d'alerte.
+- Les anciens formats (Brief, Récap, Chiffre du week-end, Flash isolés à 8h/12h30/18h) ne sont plus publiés.
+
+## Le Journal : UN fichier `journal.json` pour le carrousel et la vidéo
+Modèle complet : **pipeline/exemple-journal.json**. Champs :
+- `"format": "journal"`, `"kicker"`, `"date"` (« Jeudi 10 décembre 2026 »), `"hook"` (≤ 45 caractères, strictement factuel, jamais sur un sujet sensible).
+- `"accroche_dite"` : la 1re phrase de la vidéo, dite pendant l'écran d'accroche : le hook à l'oral + « Voici le Journal de ce jeudi. » (≤ 20 mots).
+- `"items"` : une info par rubrique (l'ordre est remis tout seul) :
+  - `"rubrique"` : exactement un des 6 noms ;
+  - carrousel : `"short"` (≤ 38 caractères, sommaire), `"headline"` (≤ 70), `"body"` (≤ 260), `"source"`, `"source_title"`, `"url"` ;
+  - vidéo : `"phrases"` = **1 ou 2 phrases** (≤ 18 mots chacune, ~20-25 mots par rubrique), écrites pour l'oral ; `"photos"` = pageids Wikimedia Commons, une par phrase (voir plus bas). Sujet sensible : pas de `"photos"`.
+- Total visé : 6 rubriques × ~10 s ≈ 60-70 s. Plus long = raccourcir les phrases.
+
+## Le Focus : un sujet, tout ce qu'il faut savoir
+UN fichier `focus.json` pour le carrousel et la vidéo (modèle : **pipeline/exemple-focus.json**) :
+- `"format": "focus"`, `"rubrique"` (une des 6), `"hook"` (titre du focus, ≤ 45 caractères), `"source"` (médias de la vidéo).
+- Carrousel : `"items"` = **3 slides** dans l'ordre « Ce qui s'est passé », « Pourquoi c'est important », « Et maintenant ? » (champs `label`, `headline`, `body`, `source`, `source_title`, `url`).
+- Vidéo : `"phrases"` = **7 à 9 phrases** (~35-45 s) qui suivent les 3 temps (« Pourquoi c'est important ? … », « Et maintenant ? … »), `"photos"` = une par phrase.
+- Au moins 2 articles scrapés. Rien qui ne soit dans les sources, même si « tout le monde le sait ».
+
+## Écrire pour l'oral (toutes les vidéos)
+- UNIQUEMENT des faits vérifiés dans les articles sources. Nombres en chiffres (« 10 000 écoles »), unités en toutes lettres (« 4 degrés », « 25 pour cent », « 100 millions d'euros »), pas de sigles obscurs ni de parenthèses. Commencer une phrase par un mot au singulier si possible (la vérification de transcription perd parfois les pluriels en début de phrase).
+- Ne jamais ajouter de consigne de ton (« Dis… », « comme un présentateur… ») dans les phrases ni dans voix.py : le modèle la lit (incident du 8/12/2026).
+- **Photos** (Wikimedia Commons uniquement, jamais d'image générée par IA) : repérer avec une recherche de 2-3 mots ANGLAIS simples et visuels (`python3 -I -c "import sys; sys.path.insert(0,'pipeline'); import commons; print(commons.fetch_many('football stadium', '/tmp/c', (), 3))"`, attendre ~10 s entre deux recherches à cause des 429), regarder les images, puis figer les pageids. Refuser carte, schéma, gravure, image angoissante et **toute personne identifiable**. Sujet sensible (attentat, victimes, deuil, faits divers violents) : aucune photo, ton sobre.
+
+## Étapes d'un run
+1. **Recherche** (Firecrawl) : franceinfo.fr, lemonde.fr, AFP via presse, Reuters, AP, L'Équipe pour le sport, sites jeux vidéo reconnus pour le gaming. Faits publiés par au moins un média reconnu, datés des dernières 24 h (7 jours pour L'hebdo). Scraper chaque article retenu pour vérifier chiffres, noms, dates. Pas de rumeur, pas d'opinion ; « Vu sur le web » : uniquement ce qu'un média a vérifié.
+2. **Anti-doublon** : Indiepost `list_posts` du jour (PUBLICATION.md §3) + dossiers `<AAAA-MM-JJ>-*` du dépôt. Ne pas recréer un créneau déjà présent.
+3. **Rédiger** `journal.json` (et `focus.json` le matin) dans le dossier du créneau : `<AAAA-MM-JJ>-journal-<HHMM>/`, `<AAAA-MM-JJ>-focus-1230/`, `<AAAA-MM-JJ>-hebdo-1000/`.
+4. **Carrousel** : `python3 -I pipeline/render.py <dossier>/journal.json <dossier>/` (ou `focus.json`) depuis la racine du dépôt. Regarder la couverture et au moins 2 slides : texte qui déborde = raccourcir et relancer. Le script refuse une rubrique inconnue ou deux infos dans la même rubrique.
+5. **Vidéo** : `python3 -I pipeline/flash.py <dossier>/journal.json <dossier>/reel.mp4 <seed>` (Focus : `<dossier>/focus.json`). Seed = numéro du jour dans l'année + heure. 2 à 5 min : lancer en arrière-plan. **Une seule requête de voix par vidéo** (Gemini TTS, voix Charon ; la voix est mise en cache dans `reel-voix.wav` et n'est pas redemandée si on relance sans toucher aux phrases ; voix.py passe tout seul au modèle suivant puis à Piper : le signaler si c'est arrivé, ligne `[voix]` du log). Regarder la planche (`reel-planche.png`) et 3 images extraites (`ffmpeg -ss <s> -i reel.mp4 -frames:v 1 x.png`) : écran de passage de rubrique, sous-titres lisibles, photo cohérente.
+6. **Contrôle obligatoire de la voix** : `python3 -I pipeline/voix.py --verifier <dossier>/reel.mp4 <dossier>/journal.json` (ou `focus.json`) doit afficher `OK`. `BLOQUÉ` : supprimer `reel-voix.*`, relancer l'étape 5, revérifier ; ne jamais publier une vidéo bloquée.
+7. **Commit + push sur main** (JSON, PNG, `reel.mp4` ; les `-planche.png` et `-voix.*` sont ignorés par git). Vérifier que les URL raw (`https://raw.githubusercontent.com/Sephylol/worldcut-daily-visuels/main/<dossier>/01.png` et `reel.mp4`) répondent 200.
+8. **Légendes** :
+   - Journal (carrousel et vidéo, même texte) : 1re ligne = le hook ; puis une ligne par rubrique au format `🟠 SOCIÉTÉ · <short>` (pastilles : 🟠 Société, 🔴 Politique, 🔵 Monde, 🟢 Sport, 🟣 Divertissement, 🟡 Vu sur le web) ; « Sources : » avec les liens complets numérotés ; prochain rendez-vous (« Le Journal du soir à 18h ») ; 3 à 5 hashtags ciblés sur les sujets du jour + #actu.
+   - Focus : 1re ligne = « FOCUS · » + hook ; 3 lignes (passé / pourquoi / et maintenant) ; sources avec liens ; 3 à 5 hashtags.
+9. **Publication** via Indiepost (PUBLICATION.md) : la vidéo vers instagram (reel) + tiktok + youtube (short) à l'heure du créneau, titre TikTok = hook, titre YouTube = « <hook ≤ 90 car.> #shorts » ; le carrousel vers instagram (post) 30 min après. Si une heure est déjà passée, programmer 10 min plus tard. `get_post` ensuite : signaler tout réseau en erreur.
+10. Tout est publié sans validation (Yohann, 6/12/2026).
 
 ## Interdits
-- Jamais d'info non vérifiée ni inventée. Si moins de sujets fiables que prévu, en publier moins plutôt qu'inventer.
-- Aucune photo de presse ni image protégée : seulement les visuels générés par render.py et les photos libres de droits créditées de l'étape 7.
-- Ne pas modifier ni supprimer les posts déjà programmés par quelqu'un d'autre.
+- Jamais d'info non vérifiée ni inventée. Une rubrique vide vaut mieux qu'une info douteuse.
+- Aucune photo de presse ni image protégée : seulement les visuels de render.py et les photos libres Wikimedia Commons créditées à l'écran.
+- Ne pas modifier ni supprimer les posts programmés par quelqu'un d'autre.
+- Musique : lo-fi douce et basse (music.py), jamais agressive ni triste.

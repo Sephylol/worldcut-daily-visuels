@@ -89,8 +89,6 @@ def render(b, out):
     para(d, (M, H - 245), "Liens complets en légende. Suis @worldcut_daily : l'actu à 8h et 18h.", font("m", 30), SUB, W - 2 * M, 42)
     paths.append(f"{out}/{total:02d}.png"); im.save(paths[-1])
     return paths
-if __name__ == "__main__":
-    print("\n".join(render(json.load(open(sys.argv[1])), sys.argv[2])))
 
 
 def render_video_slide(it, i, total, credit, out):
@@ -159,3 +157,129 @@ def render_summary_card(b, out):
         y += 70
     spaced(d, (262, 1720), "THE WORLD. IN SECONDS.", font("ebi", 30), TXT, 5)
     im.save(out)
+
+
+# ======================= Nouvelle formule (10/12/2026) : rubriques fixes =======================
+# Ordre fixe et couleurs validés par Yohann le 10/12/2026. Le rouge maison reste celui du logo, des titres et du Focus.
+RUBRIQUES = [("Société", "#FF7A2F"), ("Politique", "#E50914"), ("Monde", "#3D8BFF"),
+             ("Sport", "#2BD47D"), ("Divertissement", "#9B6BFF"), ("Vu sur le web", "#FFC53D")]
+COULEUR = {r.lower(): c for r, c in RUBRIQUES}
+def _norm_rub(r):
+    k = r.strip().lower().replace("societe", "société")
+    if k not in COULEUR: raise SystemExit(f"Rubrique inconnue : {r!r} (attendu : {', '.join(r for r, _ in RUBRIQUES)})")
+    return next(n for n, _ in RUBRIQUES if n.lower() == k)
+def couleur(r): return COULEUR[_norm_rub(r).lower()]
+def ordonner(items):
+    """Remet les items dans l'ordre fixe des rubriques (une seule info par rubrique, rubrique vide = sautée)."""
+    ordre = [n for n, _ in RUBRIQUES]; vus = set()
+    for it in items:
+        it["rubrique"] = _norm_rub(it["rubrique"])
+        if it["rubrique"] in vus: raise SystemExit(f"Deux infos dans la rubrique {it['rubrique']} : une seule par rubrique.")
+        vus.add(it["rubrique"])
+    return sorted(items, key=lambda it: ordre.index(it["rubrique"]))
+def pill(d, x, y, text, col, s=28):
+    f = font("ebi", s); tw = d.textlength(text, font=f)
+    d.polygon([(x + 8, y), (x + tw + 40, y), (x + tw + 32, y + s + 20), (x, y + s + 20)], fill=col)
+    d.text((x + 20, y + 7), text, font=f, fill=TXT if col == RED else "#0A0A0A")
+    return x + tw + 40
+def logo_sur_rouge(d, x, y, s=30):
+    fw = font("bi", s); d.text((x, y), "WORLDCUT", font=fw, fill=TXT)
+    x2 = x + d.textlength("WORLDCUT", font=fw) + 10; tw = d.textlength("DAILY", font=fw)
+    d.polygon([(x2 + 6, y + 2), (x2 + tw + 34, y + 2), (x2 + tw + 26, y + s + 8), (x2 - 2, y + s + 8)], fill="#0A0A0A")
+    d.text((x2 + 10, y), "DAILY", font=fw, fill=RED)
+    r = s // 7; cx = x2 + tw + 16; cy = y + s - 2; d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=TXT)
+def _fit(d, text, weight, size, mins, maxw, maxl):
+    while size > mins and len(wrap(d, text, font(weight, size), maxw)) > maxl: size -= 4
+    return size
+def sources_slide(items, n, total, out, labels=None):
+    im, d = base(n, total, deco=True)
+    d.text((M, 240), "SOURCES", font=font("bi", 96), fill=TXT); d.rectangle([M, 360, M + 140, 370], fill=RED)
+    y = 420
+    for i, it in enumerate(items, 1):
+        lab = labels[i - 1] if labels else f"{i:02d}"
+        col = couleur(it["rubrique"]) if it.get("rubrique") else RED
+        d.text((M, y), lab, font=font("ebi", 30), fill=col)
+        y = para(d, (M + 70, y), f"{it['source']} — {it['source_title']}", font("r", 30), SUB, W - 2 * M - 70, 40) + 24
+    spaced(d, (M, H - 300), "THE WORLD. IN SECONDS.", font("ebi", 30), TXT, 5)
+    para(d, (M, H - 245), "Liens complets en légende. Suis @worldcut_daily : le Journal à 8h et 18h.", font("m", 30), SUB, W - 2 * M, 42)
+    im.save(out)
+
+def render_journal(b, out):
+    """Le Journal (8h, 18h) et L'hebdo (week-end) : couverture-sommaire + 1 slide par rubrique + sources."""
+    os.makedirs(out, exist_ok=True)
+    items = ordonner(b["items"]); n = len(items); total = n + 2; paths = []
+    im, d = base(1, total, deco=True)
+    tagbox(d, M, 230, b["kicker"].upper(), 30)
+    head = (b.get("hook") or b["title"]).upper()
+    fs = _fit(d, head, "bi", 84, 60, W - 2 * M, 2 if n >= 6 else 3)
+    y = para(d, (M, 310), head, font("bi", fs), TXT, W - 2 * M, int(fs * 1.07))
+    d.rectangle([M, y + 26, M + 140, y + 36], fill=RED)
+    y = para(d, (M, y + 60), b["date"], font("m", 36), SUB, W - 2 * M, 48) + 26
+    pas = min(92, (H - 170 - y) // max(1, n))
+    for it in items:
+        c = couleur(it["rubrique"])
+        d.rectangle([M, y + 6, M + 8, y + pas - 22], fill=c)
+        d.text((M + 30, y), it["rubrique"].upper(), font=font("ebi", 24), fill=c)
+        d.text((M + 30, y + 30), it["short"], font=font("sb", 34), fill=TXT)
+        y += pas
+    spaced(d, (M, H - 112), "GLISSE →", font("ebi", 28), RED, 4)
+    paths.append(f"{out}/01.png"); im.save(paths[-1])
+    for i, it in enumerate(items):
+        c = couleur(it["rubrique"])
+        im, d = base(i + 2, total, it["source"])
+        d.rectangle([22, 180, 34, 1190], fill=c)
+        d.text((M, 200), f"{i + 1:02d}", font=font("bi", 150), fill=c)
+        d.text((M + 230, 250), f"/{n:02d}", font=font("bi", 60), fill="#3A3A3A")
+        pill(d, M, 400, it["rubrique"].upper(), c, 34)
+        fs = _fit(d, it["headline"], "eb", 64, 52, W - 2 * M, 3)
+        y = para(d, (M, 490), it["headline"], font("eb", fs), TXT, W - 2 * M, int(fs * 1.16))
+        para(d, (M, y + 40), it["body"], font("r", 37), SUB, W - 2 * M, 54)
+        x = M; seg = (W - 2 * M - 16 * (n - 1)) // n
+        for k, it2 in enumerate(items):
+            d.rectangle([x, H - 200, x + seg, H - 192], fill=c if k == i else "#2A2A2A"); x += seg + 16
+        paths.append(f"{out}/{i + 2:02d}.png"); im.save(paths[-1])
+    paths.append(f"{out}/{total:02d}.png"); sources_slide(items, total, total, paths[-1])
+    return paths
+
+FOCUS_LABELS = ["Ce qui s'est passé", "Pourquoi c'est important", "Et maintenant ?"]
+def render_focus(b, out):
+    """Focus (grosse actu, 12h30 ou hors planning) : couverture rouge + 3 slides (passé / pourquoi / et après) + sources."""
+    os.makedirs(out, exist_ok=True)
+    items = b["items"]; c = couleur(b["rubrique"]); total = len(items) + 2; paths = []
+    im = Image.new("RGB", (W, H), BG); d = ImageDraw.Draw(im)
+    d.polygon([(0, 0), (W, 0), (W, 520), (0, 640)], fill=RED)
+    logo_sur_rouge(d, M, 84)
+    d.text((M, 200), "FOCUS", font=font("bi", 210), fill="#0A0A0A")
+    d.text((M + 8, 440), "UN SUJET. TOUT CE QU'IL FAUT SAVOIR.", font=font("ebi", 30), fill="#0A0A0A")
+    pill(d, M, 690, b["rubrique"].upper(), c, 28)
+    head = b["hook"].upper(); fs = _fit(d, head, "bi", 78, 58, W - 2 * M, 3)
+    y = para(d, (M, 770), head, font("bi", fs), TXT, W - 2 * M, int(fs * 1.08))
+    for k, it in enumerate(items):
+        d.text((M, y + 40 + k * 56), f"{k + 1:02d}", font=font("ebi", 32), fill=RED)
+        d.text((M + 70, y + 40 + k * 56), it.get("label") or FOCUS_LABELS[k], font=font("sb", 34), fill=SUB)
+    d.line([(M, H - 136), (W - M, H - 136)], fill="#262626", width=2)
+    spaced(d, (M, H - 112), "GLISSE →", font("ebi", 28), RED, 4)
+    t = f"1/{total}"; d.text((W - M - d.textlength(t, font=font("m", 28)), H - 114), t, font=font("m", 28), fill=MUTE)
+    d.rectangle([22, 22, W - 23, H - 23], outline="#5A0A0E", width=2)
+    paths.append(f"{out}/01.png"); im.save(paths[-1])
+    for i, it in enumerate(items):
+        im, d = base(i + 2, total, it["source"])
+        d.rectangle([22, 180, 34, 1190], fill=RED)
+        d.text((M, 200), f"{i + 1:02d}", font=font("bi", 150), fill=RED)
+        pill(d, M, 400, (it.get("label") or FOCUS_LABELS[i]).upper(), RED, 34)
+        fs = _fit(d, it["headline"], "eb", 64, 52, W - 2 * M, 3)
+        y = para(d, (M, 490), it["headline"], font("eb", fs), TXT, W - 2 * M, int(fs * 1.16))
+        para(d, (M, y + 40), it["body"], font("r", 37), SUB, W - 2 * M, 54)
+        paths.append(f"{out}/{i + 2:02d}.png"); im.save(paths[-1])
+    paths.append(f"{out}/{total:02d}.png")
+    sources_slide([dict(it, rubrique=None) for it in items], total, total, paths[-1])
+    return paths
+
+def rendre(b, out):
+    f = b.get("format")
+    if f == "journal": return render_journal(b, out)
+    if f == "focus": return render_focus(b, out)
+    return render(b, out)
+
+if __name__ == "__main__":
+    print("\n".join(rendre(json.load(open(sys.argv[1])), sys.argv[2])))

@@ -21,13 +21,13 @@ Si le résultat de `init_media_upload` dit `"duplicate": true`, le fichier est d
 ## 2. Créer le post
 `create_post` avec `workspaceId` du §0, `caption`, `mediaIds`, `platforms`, et `scheduledAt` = heure du créneau en ISO avec décalage (ex. `2026-12-09T08:00:00+01:00`), ou `when: "now"` (publication sous ~5 min). Toujours passer un `idempotencyKey` stable, ex. `wcd-2026-12-09-flash-0800`, pour qu'une relance ne crée pas de doublon.
 
-- **Flash (vidéo)** : un seul post vers les 3 réseaux.
+- **Vidéo (Journal, Focus, L'hebdo)** : un seul post vers les 3 réseaux. `idempotencyKey` = `wcd-<AAAA-MM-JJ>-<format>-<HHMM>`.
   - `platforms`: `["instagram","tiktok","youtube"]`
   - `caption` = légende Instagram complète (1re ligne = le hook ; 2-4 lignes de résumé ; « Source : <média> <lien complet> » ; « Suis @worldcut_daily pour l'actu en quelques secondes » ; 3 à 5 hashtags ciblés). Elle sert aussi de texte TikTok et de description YouTube.
   - `instagram`: `{"format":"reel"}`
   - `tiktok`: `{"privacyLevel":"PUBLIC_TO_EVERYONE","title":"<hook>","allowComment":true,"allowDuet":true,"allowStitch":true}`
   - `youtube`: `{"format":"short","title":"<hook ≤ 90 car.> #shorts","privacyStatus":"public","madeForKids":false}`
-- **Carrousel (brief, récap, chiffre)** : Instagram seul.
+- **Carrousel (Journal, Focus, L'hebdo)** : Instagram seul.
   - `platforms`: `["instagram"]`, `instagram`: `{"format":"post"}`, `mediaIds` = les PNG dans l'ordre (01, 02, …), `caption` = legende.txt.
 - **Alerte (VEILLE.md)** : comme un Flash, avec `when: "now"` et une légende qui commence par « 🔴 ».
 
