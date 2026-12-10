@@ -124,6 +124,10 @@ if __name__ == "__main__":
     if sys.argv[1] == "--verifier":
         # python3 -I pipeline/voix.py --verifier <reel.mp4> <flash.json> : contrôle OBLIGATOIRE avant publication
         B = json.load(open(sys.argv[3]))
-        texte = " ".join([p for p in B["phrases"] if p.strip()] + [B.get("voix_fin") or "Abonne-toi à WorldCut Daily pour ne rien rater de l'actu."])
+        if B.get("format") == "journal":  # même ordre que flash.py : accroche dite, puis les rubriques dans l'ordre fixe
+            sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import render
+            ph = [B.get("accroche_dite") or f"Le Journal de WorldCut Daily, {B['date'].lower()}."] + [p for it in render.ordonner(B["items"]) for p in it["phrases"]]
+        else: ph = B["phrases"]
+        texte = " ".join([p for p in ph if p.strip()] + [B.get("voix_fin") or "Abonne-toi à WorldCut Daily pour ne rien rater de l'actu."])
         ok, why = verifier(texte, sys.argv[2]); print(("OK : " if ok else "BLOQUÉ : ") + why); sys.exit(0 if ok else 1)
     print(say(sys.argv[1], sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None))

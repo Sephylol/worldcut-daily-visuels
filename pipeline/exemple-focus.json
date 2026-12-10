@@ -1,0 +1,50 @@
+{
+ "format": "focus",
+ "rubrique": "Divertissement",
+ "hook": "TF1 + M6 : ce que change la fusion",
+ "source": "franceinfo / AFP",
+ "items": [
+  {
+   "label": "Ce qui s'est passé",
+   "headline": "TF1 ouvre des négociations exclusives pour racheter M6",
+   "body": "TF1, Bouygues et RTL Group ont signé mercredi un accord d'entrée en négociations exclusives en vue du rachat de M6 par TF1.",
+   "source": "franceinfo / AFP",
+   "source_title": "Le groupe TF1 lance un projet d'acquisition de M6",
+   "url": "https://www.franceinfo.fr/economie/medias/le-groupe-tf1-lance-un-projet-d-acquisition-de-m6-quatre-ans-apres-une-premiere-tentative-avortee-de-rapprochement_8322423.html"
+  },
+  {
+   "label": "Pourquoi c'est important",
+   "headline": "Objectif : un géant du streaming gratuit",
+   "body": "Objectif affiché : créer une offre de streaming gratuite de référence. En 2022, une première fusion avait échoué face aux exigences de l'Autorité de la concurrence.",
+   "source": "franceinfo / AFP",
+   "source_title": "Le groupe TF1 lance un projet d'acquisition de M6",
+   "url": "https://www.franceinfo.fr/economie/medias/le-groupe-tf1-lance-un-projet-d-acquisition-de-m6-quatre-ans-apres-une-premiere-tentative-avortee-de-rapprochement_8322423.html"
+  },
+  {
+   "label": "Et maintenant ?",
+   "headline": "Une opération envisagée fin 2028, sans certitude",
+   "body": "Le rachat est envisagé au second semestre 2028. Bouygues contrôlerait alors le nouvel ensemble, avec environ 45 % du capital.",
+   "source": "franceinfo / AFP",
+   "source_title": "Le groupe TF1 lance un projet d'acquisition de M6",
+   "url": "https://www.franceinfo.fr/economie/medias/le-groupe-tf1-lance-un-projet-d-acquisition-de-m6-quatre-ans-apres-une-premiere-tentative-avortee-de-rapprochement_8322423.html"
+  }
+ ],
+ "phrases": [
+  "TF1 veut racheter M6, quatre ans après une première tentative ratée.",
+  "Les deux groupes ont annoncé mercredi l'ouverture de négociations exclusives.",
+  "Pourquoi c'est important ? L'objectif affiché est de créer une offre de streaming gratuite de référence.",
+  "En 2022, une fusion avait échoué face aux exigences de l'Autorité de la concurrence.",
+  "Et maintenant ? L'opération est envisagée au second semestre 2028.",
+  "Bouygues contrôlerait alors le nouvel ensemble, avec environ 45 pour cent du capital.",
+  "Le rachat reste sans aucune certitude à ce stade."
+ ],
+ "photos": [
+  18417584,
+  163643023,
+  119503771,
+  18417584,
+  163643023,
+  119503771,
+  18417584
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "format": "journal",
+ "kicker": "Le Journal · 8h",
+ "hook": "TF1 relance le rachat de M6",
+ "date": "Jeudi 10 décembre 2026",
+ "accroche_dite": "TF1 veut racheter M6, quatre ans après un premier échec. Voici le Journal de ce jeudi.",
+ "items": [
+  {
+   "rubrique": "Société",
+   "short": "Ginette Kolinka est morte à 101 ans",
+   "headline": "Ginette Kolinka, rescapée d'Auschwitz, est morte à 101 ans",
+   "body": "Déportée en 1944 à 19 ans, elle a consacré sa vie à transmettre la mémoire de la Shoah, notamment auprès des élèves. « Le témoignage de cette passeuse de mémoire reste, lui, immortel », a salué Emmanuel Macron.",
+   "phrases": ["Ginette Kolinka, rescapée d'Auschwitz, est morte à 101 ans.", "Elle a consacré sa vie à raconter la Shoah aux élèves."],
+   "source": "franceinfo",
+   "source_title": "Ginette Kolinka est morte à l'âge de 101 ans",
+   "url": "https://www.franceinfo.fr/societe/antisemitisme/ginette-kolinka-rescapee-d-auschwitz-devenue-passeuse-de-la-memoire-de-la-shoah-est-morte-a-l-age-de-101-ans_8322267.html"
+  },
+  {
+   "rubrique": "Politique",
+   "short": "Le RN ne votera pas la censure",
+   "headline": "Budget de la Sécu : le RN ne votera pas la censure",
+   "body": "Le RN ne déposera pas de motion et ne votera pas les deux motions de la gauche contre le 49.3 de Sébastien Lecornu. Elles seront examinées vendredi à 9h à l'Assemblée.",
+   "phrases": ["Le RN ne votera pas les motions de censure de la gauche contre Sébastien Lecornu.", "Elles seront examinées vendredi matin à l'Assemblée."],
+   "photos": [119149666, 119149673],
+   "source": "franceinfo / BFMTV",
+   "source_title": "Le RN ne votera pas les motions de censure de la gauche",
+   "url": "https://www.franceinfo.fr/economie/budget/budget-de-la-securite-sociale-le-rn-ne-deposera-pas-de-motion-de-censure-contre-le-gouvernement-et-ne-votera-pas-celles-deposees-par-la-gauche_8322234.html"
+  },
+  {
+   "rubrique": "Monde",
+   "short": "Feu vert à l'euro numérique",
+   "headline": "L'Union européenne donne son feu vert à l'euro numérique en 2029",
+   "body": "Un accord a été trouvé jeudi au sein de l'UE. Piloté par la BCE, l'euro numérique doit offrir une alternative européenne à Visa et Mastercard. Il ne remplacera pas les pièces et les billets.",
+   "phrases": ["L'Europe donne son feu vert à l'euro numérique, prévu pour 2029.", "Objectif : une alternative européenne à Visa et Mastercard."],
+   "photos": [143175160, 66221309],
+   "source": "franceinfo",
+   "source_title": "Feu vert à la création de l'euro numérique en 2029",
+   "url": "https://www.franceinfo.fr/monde/europe/union-europeenne/feu-vert-a-la-creation-de-l-euro-numerique-en-2029-une-alternative-europeenne-a-visa-et-mastercard_8323017.html"
+  },
+  {
+   "rubrique": "Sport",
+   "short": "C1 : Lens écrase Bodo/Glimt 4-0",
+   "headline": "Ligue des champions : Lens signe sa plus large victoire",
+   "body": "4-0 contre Bodo/Glimt à Bollaert, le plus large succès de son histoire en C1, avec un doublé et 2 passes décisives de Florian Thauvin. Lille s'impose aussi à Stuttgart (1-0).",
+   "phrases": ["Lens écrase Bodo Glimt 4 à 0, sa plus large victoire en Ligue des champions.", "Florian Thauvin signe un doublé et deux passes décisives."],
+   "photos": [143734215, 144150077],
+   "source": "franceinfo",
+   "source_title": "Le RC Lens signe le plus large succès de son histoire en C1",
+   "url": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/porte-par-un-immense-florian-thauvin-le-rc-lens-signe-contre-bodo-glimt-le-plus-large-succes-de-son-histoire-en-ligue-des-champions_8322330.html"
+  },
+  {
+   "rubrique": "Divertissement",
+   "short": "TF1 veut racheter M6",
+   "headline": "TF1 ouvre des négociations exclusives pour racheter M6",
+   "body": "TF1, Bouygues et RTL Group ont signé mercredi un accord d'entrée en négociations, 4 ans après l'échec d'une 1re fusion. Opération envisagée au second semestre 2028, sans certitude.",
+   "phrases": ["TF1 ouvre des négociations exclusives pour racheter M6.", "L'opération est envisagée fin 2028, sans aucune certitude."],
+   "photos": [18417584, 163643023],
+   "source": "franceinfo / AFP",
+   "source_title": "Le groupe TF1 lance un projet d'acquisition de M6",
+   "url": "https://www.franceinfo.fr/economie/medias/le-groupe-tf1-lance-un-projet-d-acquisition-de-m6-quatre-ans-apres-une-premiere-tentative-avortee-de-rapprochement_8322423.html"
+  },
+  {
+   "rubrique": "Vu sur le web",
+   "short": "L'IA de Google surcharge le Samu ?",
+   "headline": "L'IA de Google soupçonnée de saturer les centres du Samu",
+   "body": "Depuis l'été, les appels aux centres de régulation du Samu ont bondi de 5 à 25 %, sans raison médicale apparente. Selon des urgentistes interrogés par France Inter, l'IA de Google oriente vers le Samu lors de recherches santé.",
+   "phrases": ["Sur le web, l'IA de Google est soupçonnée de saturer le Samu.", "Selon des urgentistes, les appels ont bondi de 5 à 25 pour cent depuis l'été."],
+   "photos": [53155970],
+   "source": "franceinfo / France Inter",
+   "source_title": "L'IA de Google suspectée de surcharger les centres de régulation du Samu",
+   "url": "https://www.franceinfo.fr/sante/hopital/info-radio-france-l-ia-de-google-suspecte-de-surcharger-les-centres-de-regulation-du-samu-les-appels-en-forte-hausse-sur-un-an_8323029.html"
+  }
+ ]
+}
