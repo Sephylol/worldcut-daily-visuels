@@ -1,0 +1,16 @@
+{
+ "format": "focus",
+ "rubrique": "Monde",
+ "hook": "Ukraine : deux trêves pour les fêtes",
+ "source": "franceinfo / Euronews",
+ "phrases": [
+  "Donald Trump annonce deux trêves de fin d'année dans la guerre en Ukraine.",
+  "Selon lui, Vladimir Poutine a accepté un cessez-le-feu du 31 décembre au 2 janvier, puis du 6 au 8 janvier.",
+  "Le Kremlin a confirmé. Kiev ne s'est pas encore prononcé officiellement, mais selon Emmanuel Macron, Volodymyr Zelensky est prêt à une trêve.",
+  "Pourquoi c'est important ? La Russie et l'Ukraine vont aussi échanger 3404 prisonniers, 1702 de chaque côté.",
+  "Cet échange avait été négocié à Abou Dhabi.",
+  "Et maintenant ? Une troisième trêve, du 24 au 26 décembre, est à l'étude, selon Donald Trump.",
+  "Aucun détail n'a été donné sur le contrôle de ces trêves."
+ ],
+ "chiffres": {"3": {"valeur": "3404", "unite": "prisonniers", "label": "échangés, 1 702 de chaque côté"}}
+}
