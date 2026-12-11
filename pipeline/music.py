@@ -349,3 +349,38 @@ def make_jt(dur, seed=0):
     return _mixdown(L_, R_, fc=7000, delay=0.25, fb=0.15, fi_s=0.3)
 
 STYLES.update({"acoustique": make_acoustique, "hiphop": make_hiphop, "jt": make_jt})
+
+def _reverb(x, mix=0.25):
+    """Petite réverbération de pièce (échos multiples atténués et filtrés) pour un son plus naturel."""
+    y = x.copy()
+    for d, g in ((0.031, 0.5), (0.047, 0.42), (0.071, 0.35), (0.109, 0.27), (0.157, 0.2), (0.223, 0.14), (0.311, 0.09)):
+        k = int(d * SR); y[k:] += lp1(x[:-k], 3500) * g * mix
+    return y
+def make_acoustique_douce(dur, seed=0):
+    """Guitare acoustique douce et « humaine », 80 BPM (Yohann, 11/12/2026 : la 1re version était trop robotique,
+    avec des basses répétées trop fortes) : chaque note est jouée différemment (attaque, brillance, nuance, léger
+    décalage), le motif varie d'une mesure à l'autre, basse discrète et sombre, pas de percussion, réverbération de pièce."""
+    rng = np.random.default_rng(seed + 77); prog = ACOU_PROGS[seed % len(ACOU_PROGS)]
+    beat = 60 / 80; bar = 4 * beat; n = int(dur * SR); L_, R_, add = _bus(n)
+    motifs = [[1, 3, 2, 4, 3, 5, 4, 3], [1, 2, 3, 4, 5, 4, 3, 2], [2, 4, 3, 5, 2, 4, 3, 5], [1, 3, 4, 5, 4, 3, 2, 3]]
+    nb = int(np.ceil(dur / bar))
+    for b in range(nb):
+        ch = prog[b % 4]; s = int(b * bar * SR); mot = motifs[rng.integers(len(motifs))]
+        houle = 0.8 + 0.2 * np.sin(b / 2.0)  # nuance qui respire sur plusieurs mesures
+        for k in range(8):
+            if k > 0 and rng.random() < 0.12: continue  # quelques silences : moins mécanique
+            st = s + int((k * 0.5 * beat + rng.normal(0, 0.012)) * SR)
+            vel = (0.055 if k % 2 == 0 else 0.042) * houle * rng.uniform(0.8, 1.1)
+            add(st, _ks(hz(ch[mot[k]]), 1.8, vel, rng.uniform(0.25, 0.45), int(rng.integers(1 << 30))), 0.3 + 0.08 * mot[k])
+        # basse : une seule note par mesure, douce et sombre (plus de « grosses notes » répétées)
+        add(s + int(rng.normal(0, 0.01) * SR), _ks(hz(ch[0]), 2.5, 0.05 * houle, 0.12, int(rng.integers(1 << 30))), 0.45)
+        if b % 4 == 3 and b < nb - 1:  # petit rasgueado doux en fin de phrase
+            for j, m in enumerate(ch):
+                add(s + int((3.5 * beat + j * 0.022) * SR), _ks(hz(m), 1.5, 0.03, 0.3, int(rng.integers(1 << 30))), 0.35 + 0.06 * j)
+    L_ = _reverb(L_); R_ = _reverb(np.roll(R_, int(0.007 * SR)))
+    out = np.stack([lp1(L_, 6000), lp1(R_, 6000)], axis=1)
+    pk = np.max(np.abs(out)); out = np.tanh(out / pk * 1.6) / np.tanh(1.6)  # compression douce : aucune note ne dépasse
+    fi, fo = int(0.8 * SR), int(2.5 * SR)
+    out[:fi] *= np.linspace(0, 1, fi)[:, None]; out[-fo:] *= np.linspace(1, 0, fo)[:, None]
+    return out / np.max(np.abs(out)) * 0.55
+STYLES["acoustique"] = make_acoustique_douce
