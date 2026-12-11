@@ -177,6 +177,12 @@ def ordonner(items):
         if it["rubrique"] in vus: raise SystemExit(f"Deux infos dans la rubrique {it['rubrique']} : une seule par rubrique.")
         vus.add(it["rubrique"])
     return sorted(items, key=lambda it: ordre.index(it["rubrique"]))
+def sommaire_dit(B):
+    """Phrase dite pendant l'écran « Au sommaire » du Journal (après l'accroche). Champ "sommaire_dit" du JSON,
+    sinon construite à partir des "short". Partagée par flash.py et le contrôle de voix (voix.py --verifier)."""
+    if B.get("sommaire_dit"): return B["sommaire_dit"].strip()
+    sh = [it["short"].rstrip(".") for it in ordonner(B["items"])]
+    return "Au sommaire : " + ", ".join(sh[:-1]) + " et " + sh[-1] + "."
 def pill(d, x, y, text, col, s=28):
     f = font("ebi", s); tw = d.textlength(text, font=f)
     d.polygon([(x + 8, y), (x + tw + 40, y), (x + tw + 32, y + s + 20), (x, y + s + 20)], fill=col)

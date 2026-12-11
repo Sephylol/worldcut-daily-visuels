@@ -33,6 +33,7 @@ FMT = B.get("format", "flash")
 if FMT == "journal":
     ITEMS = render.ordonner(B["items"]); NIT = len(ITEMS)
     phrases = [B.get("accroche_dite") or f"Le Journal de WorldCut Daily, {B['date'].lower()}."]; meta = [None]
+    phrases.append(render.sommaire_dit(B)); meta.append("som")  # écran « Au sommaire » (Yohann, 11/12/2026)
     for k, it in enumerate(ITEMS):
         for p in it["phrases"]:
             if p.strip(): phrases.append(p.strip()); meta.append(k)
@@ -229,7 +230,7 @@ def backdrop(k):
     return im, credit
 def chrome(d, credit, k=0):
     logo(d, 64, 96, 40)
-    it = ITEMS[meta[k]] if FMT == "journal" and meta[k] is not None else None
+    it = ITEMS[meta[k]] if FMT == "journal" and isinstance(meta[k], int) else None
     if it: tg, col, band, srcs = it["rubrique"].upper(), render.couleur(it["rubrique"]), it["short"], it["source"]
     else: tg, col, band, srcs = B["tag"].upper(), TAGCOL, B["hook"], B["source"]
     f = font("eb", 30); tw = d.textlength(tg, font=f)
@@ -320,6 +321,30 @@ def list_card(n, step):
         num = f"{j + 1:02d}"; d.text((64 + off + 43 - d.textlength(num, font=fn) / 2, y + 6), num, font=fn, fill=col)
         d.text((176 + off, y + 6), txt, font=f, fill=col)
     return im
+SOM_K = meta.index("som") if "som" in meta else None  # phrase du sommaire (Journal)
+SOM_STEPS = 6
+def som_card(n, step):
+    """Écran « Au sommaire » : les rubriques du jour apparaissent une à une, à leur couleur."""
+    im = Image.new("RGB", (W, H), BG); d = ImageDraw.Draw(im)
+    d.polygon([(W - 360, 0), (W - 200, 0), (W - 620, H), (W - 780, H)], fill="#160204")
+    logo(d, 64, 96, 40)
+    f2 = font("eb", 34); lab = B.get("kicker", "Le Journal").upper()
+    d.rectangle([84, 330, 84 + d.textlength(lab, font=f2) + 36, 384], fill=RED); d.text((102, 335), lab, font=f2, fill="#FFFFFF")
+    d.text((84, 410), "AU SOMMAIRE", font=font("bi", 120), fill="#FFFFFF")
+    d.text((88, 556), B["date"], font=font("m", 38), fill=(200, 200, 200))
+    d.rectangle([84, 620, 264, 632], fill=RED)
+    y0 = 720; dy = min(190, (1800 - y0) // max(1, NIT))
+    fr, fn = font("ebi", 32), font("bi", 72)
+    for j, it in enumerate(ITEMS[:n]):
+        a = 1.0 if j < n - 1 else step / SOM_STEPS; off = int((1 - a) * 120); y = y0 + j * dy
+        mix = lambda c: tuple(int(10 + (v - 10) * a) for v in c)
+        col = mix(Image.new("RGB", (1, 1), render.couleur(it["rubrique"])).getpixel((0, 0))); wh = mix((255, 255, 255))
+        num = f"{j + 1:02d}"; d.text((84 + off, y + 18), num, font=fn, fill=col)
+        x = 84 + off + 150; d.text((x, y + 8), it["rubrique"].upper(), font=fr, fill=col)
+        sz = 56  # le titre court tient sur UNE ligne : on réduit la taille si besoin
+        while sz > 38 and d.textlength(it["short"], font=font("eb", sz)) > W - 84 - 150 - 60: sz -= 2
+        d.text((x, y + 52), it["short"], font=font("eb", sz), fill=wh)
+    return im
 CHIFFRES = B.get("chiffres", {}) if FMT == "focus" else {}  # {"<n° de phrase>": {"valeur": "47", "unite": "millions", "label": "..."}}
 NUM_STEPS = 24  # 0,8 s de compteur
 def num_card(k, step):
@@ -336,6 +361,11 @@ def num_card(k, step):
 def frame_at(tt):
     if tt >= t_end: return ("end",)
     if tt < HOOK_T: return ("hook",)
+    if SOM_K is not None and tt < starts[SOM_K + 1]:  # sommaire : une ligne par rubrique, réparties sur la phrase dite
+        l0, l1 = spans[SOM_K]; per = max(0.25, (l1 - l0 - 0.5) * 0.85 / NIT); x = (tt - l0 - 0.4) / per
+        n = max(0, min(NIT, int(x) + 1)) if x >= 0 else 0
+        step = min(SOM_STEPS, int((x - (n - 1)) * per * FPS)) if 0 < n and x < NIT else SOM_STEPS
+        return ("som", n, step)
     for s0, k in rub_starts:
         if s0 <= tt < s0 + RUB_T: return ("rub", k)
     k = max(i for i, s in enumerate(starts) if s <= tt + 1e-6)
@@ -356,6 +386,7 @@ def draw(key):
     elif key[0] == "end": im = end_card()
     elif key[0] == "rub": im = rub_card(key[1])
     elif key[0] == "list": im = list_card(key[1], key[2])
+    elif key[0] == "som": im = som_card(key[1], key[2])
     elif key[0] == "num": im = num_card(key[1], key[2])
     else:
         im = bgs[key[1]][0].copy(); d = ImageDraw.Draw(im); chrome(d, bgs[key[1]][1], key[1])
@@ -380,7 +411,7 @@ proc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo",
 XF = 0.25; nf = int(total * FPS); bar = np.array([229, 9, 20], np.uint8)
 keys = [frame_at(i / FPS) for i in range(nf)]; last_change = 0; before = keys[0]
 bgk = lambda key: key[:-1] if key[0] in ("ph", "list", "num") else key  # image de fond, sans le sous-titre
-grp = lambda key: ("list",) if key[0] == "list" else key[:2]  # un changement de groupe déclenche le fondu
+grp = lambda key: (key[0],) if key[0] in ("list", "som") else key[:2]  # un changement de groupe déclenche le fondu
 for i in range(nf):
     key = keys[i]
     if i and grp(key) != grp(keys[i - 1]): last_change = i; before = bgk(keys[i - 1])  # le fond change : fondu

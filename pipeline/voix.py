@@ -101,6 +101,12 @@ def verifier(texte, path):
     Transcription indisponible : accepté avec avertissement (aucune consigne n'est envoyée au TTS)."""
     tr = transcrire(path)
     if tr is None: return True, "transcription indisponible, contrôle non fait"
+    # la transcription Gemini s'arrête parfois en cours de route (11/12/2026) : jusqu'à 2 nouveaux essais si elle est
+    # nettement plus courte que le texte attendu ; on garde la plus longue
+    for _ in range(2):
+        if len(_norm(tr)) >= 0.8 * len(_norm(texte)): break
+        tr2 = transcrire(path)
+        if tr2 and len(_norm(tr2)) > len(_norm(tr)): tr = tr2
     tl, xl = " ".join(_norm(tr)), " ".join(_norm(texte))
     for m in MOTS_CONSIGNE:
         if m in tl and m not in xl: return False, f"consigne entendue (« {m} ») : {tr[:120]}"
@@ -126,7 +132,7 @@ if __name__ == "__main__":
         B = json.load(open(sys.argv[3]))
         if B.get("format") == "journal":  # même ordre que flash.py : accroche dite, puis les rubriques dans l'ordre fixe
             sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import render
-            ph = [B.get("accroche_dite") or f"Le Journal de WorldCut Daily, {B['date'].lower()}."] + [p for it in render.ordonner(B["items"]) for p in it["phrases"]]
+            ph = [B.get("accroche_dite") or f"Le Journal de WorldCut Daily, {B['date'].lower()}.", render.sommaire_dit(B)] + [p for it in render.ordonner(B["items"]) for p in it["phrases"]]
         else: ph = B["phrases"]
         texte = " ".join([p for p in ph if p.strip()] + [B.get("voix_fin") or "Abonne-toi à WorldCut Daily pour ne rien rater de l'actu."])
         ok, why = verifier(texte, sys.argv[2]); print(("OK : " if ok else "BLOQUÉ : ") + why); sys.exit(0 if ok else 1)
