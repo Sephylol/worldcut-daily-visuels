@@ -395,6 +395,16 @@ for i in range(nf):
     fr = fr.copy(); fr[H - 10:, : int(W * i / nf)] = bar  # barre de progression
     proc.stdin.write(fr.tobytes())
 proc.stdin.close(); proc.wait()
+# --- outro WorldCut Daily (pipeline/outro.mp4, 3,5 s) collée à la fin ; WCD_SANS_OUTRO=1 pour s'en passer ---
+OUTRO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "outro.mp4")
+if os.path.exists(OUTRO) and not os.environ.get("WCD_SANS_OUTRO"):
+    corps = os.path.join(tmp, "corps.mp4"); os.replace(out, corps)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", corps, "-i", OUTRO, "-filter_complex",
+                    "[0:v]fps=30,setsar=1[a];[1:v]fps=30,setsar=1[b];[0:a]aresample=48000,aformat=channel_layouts=stereo[x];"
+                    "[1:a]aresample=48000,aformat=channel_layouts=stereo,volume=0.6[y];[a][x][b][y]concat=n=2:v=1:a=1[v][au]",
+                    "-map", "[v]", "-map", "[au]", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
+                    "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out], check=True)
+    total += 3.5
 if planche:
     pl = Image.new("RGB", (3 * 360, -(-len(planche) // 3) * 350), BG); dp = ImageDraw.Draw(pl)
     for i, (p, pid) in enumerate(planche):
