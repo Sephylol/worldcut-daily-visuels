@@ -1,0 +1,67 @@
+{
+ "format": "focus",
+ "rubrique": "Divertissement",
+ "hook": "Manni L. Perez sacrée pour Lucia",
+ "source": "Beebom, OutputLag, franceinfo / AFP",
+ "items": [
+  {
+   "label": "Ce qui s'est passé",
+   "headline": "Manni L. Perez, meilleure performance aux Game Awards",
+   "body": "Cette nuit à Los Angeles, l'actrice qui joue Lucia dans GTA VI a reçu le prix de la meilleure performance, ovationnée debout par la salle. C'était le premier prix de la soirée pour le jeu de Rockstar.",
+   "source": "OutputLag",
+   "source_title": "GTA 6's Manni L. Perez Wins Best Performance at The Game Awards 2026",
+   "url": "https://outputlag.com/news/gta-6s-manni-l-perez-wins-best-performance-at-the-game-awards-2026-thanks-real-people-over-ai/"
+  },
+  {
+   "label": "Pourquoi c'est important",
+   "headline": "Un hommage aux humains derrière le jeu",
+   "body": "Dans son discours, elle a salué « de vraies personnes, de vrais créatifs » et les plus de 5 000 employés de Rockstar, qui ont travaillé huit ans sur GTA VI. Un message clair face à l'IA.",
+   "source": "OutputLag",
+   "source_title": "GTA 6's Manni L. Perez Wins Best Performance at The Game Awards 2026",
+   "url": "https://outputlag.com/news/gta-6s-manni-l-perez-wins-best-performance-at-the-game-awards-2026-thanks-real-people-over-ai/"
+  },
+  {
+   "label": "Et maintenant ?",
+   "headline": "Révélée il y a un mois à peine",
+   "body": "Rockstar n'avait jamais confirmé son nom avant sa nomination, le mois dernier. Elle devançait notamment Patrick Gibson (James Bond) et Liam McIntyre (Wolverine).",
+   "source": "Beebom",
+   "source_title": "GTA 6 Star Manni L. Perez Wins Best Performance for Lucia at The Game Awards 2026",
+   "url": "https://beebom.com/manni-l-perez-wins-best-performance-at-the-game-awards-2026/"
+  }
+ ],
+ "phrases": [
+  "Standing ovation cette nuit aux Game Awards pour Manni Perez, la voix et le visage de Lucia dans GTA 6.",
+  "L'actrice a remporté le prix de la meilleure performance, le premier trophée de la soirée pour le jeu de Rockstar.",
+  "Pourquoi c'est important ? Dans son discours, elle a salué de vraies personnes, de vrais créatifs, et pas l'intelligence artificielle.",
+  "Elle a remercié les plus de cinq mille employés de Rockstar, qui ont travaillé huit ans sur le jeu.",
+  "Et maintenant ? Il y a un mois, Rockstar n'avait même pas confirmé son nom.",
+  "Elle devance James Bond et Wolverine, et entre dans l'histoire du jeu vidéo."
+ ],
+ "photos": [
+  142021879,
+  184296932,
+  142021895,
+  127124746,
+  142021887,
+  142021879
+ ],
+ "chiffres": {
+  "3": {
+   "valeur": "5000",
+   "unite": "employés",
+   "label": "chez Rockstar, pendant 8 ans de développement"
+  }
+ },
+ "liste": {
+  "phrases": [
+   5
+  ],
+  "titre": "Les nommés qu'elle devance",
+  "items": [
+   "Patrick Gibson · James Bond",
+   "Liam McIntyre · Wolverine",
+   "Rahul Kohli · Saros",
+   "Angela Sant'Albano · RE Requiem"
+  ]
+ }
+}
