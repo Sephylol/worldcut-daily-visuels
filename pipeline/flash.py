@@ -64,31 +64,118 @@ while i < len(quiet):
         if (j - i) * 0.02 >= 0.14: gaps.append((i * 0.02, j * 0.02))
         i = j
     else: i += 1
-L = [len(p) + 4 for p in allp]; dur_vo = len(VO) / SR; bounds = [0.0]; acc = 0
-for k in range(len(allp) - 1):  # frontière de phrase = la pause la plus proche de l'estimation proportionnelle
-    acc += L[k]; est = dur_vo * acc / sum(L)
-    cand = [g for g in gaps if g[0] > bounds[-1] + 0.5]
-    g = min(cand, key=lambda g: abs((g[0] + g[1]) / 2 - est)) if cand else (est, est)
-    if abs((g[0] + g[1]) / 2 - est) > 2.5: g = (est, est)
-    bounds.append((g[0] + g[1]) / 2)
-bounds.append(dur_vo)
+dur_vo = len(VO) / SR
+pause_ends = [b for a, b in gaps]
+
+def nombre_fr(n):
+    u = "zéro un deux trois quatre cinq six sept huit neuf dix onze douze treize quatorze quinze seize".split()
+    d = {2: "vingt", 3: "trente", 4: "quarante", 5: "cinquante", 6: "soixante", 7: "soixante", 8: "quatre-vingt", 9: "quatre-vingt"}
+    if n < 17: return u[n]
+    if n < 20: return "dix-" + u[n - 10]
+    if n < 100:
+        t, r = divmod(n, 10)
+        if t in (7, 9): return d[t] + "-" + nombre_fr(10 + r)
+        return d[t] + ("" if r == 0 else "-et-un" if r == 1 and t < 8 else "-" + u[r])
+    if n < 1000:
+        c, r = divmod(n, 100); return ("cent" if c == 1 else u[c] + " cent") + ("" if r == 0 else " " + nombre_fr(r))
+    if n < 10 ** 6:
+        m, r = divmod(n, 1000); return ("mille" if m == 1 else nombre_fr(m) + " mille") + ("" if r == 0 else " " + nombre_fr(r))
+    m, r = divmod(n, 10 ** 6); return nombre_fr(m) + " millions" + ("" if r == 0 else " " + nombre_fr(r))
+def syllabes(t):
+    """Nombre de syllabes (approché) d'un texte lu en français, nombres compris."""
+    t = re.sub(r"(\d)[\s\u202f\xa0](?=\d{3}\b)", r"\1", t)
+    t = re.sub(r"\d+", lambda m: " " + nombre_fr(int(m.group())) + " " if len(m.group()) < 10 else m.group(), t).lower()
+    t = re.sub(r"%", " pour cent ", t)
+    n = 0
+    for w in re.findall(r"[a-zàâäçéèêëîïôöùûüœ]+", t):
+        v = len(re.findall(r"[aeiouyàâäéèêëîïôöùûüœ]+", w))
+        if len(w) > 2 and re.search(r"[^aeiouyé]es?$|[^aeiouyé]ent$", w) and v > 1: v -= 1  # e muet final
+        n += max(1, v)
+    return max(1, n)
+
+def aligner(segs, n_par_phrase, gaps, dur):
+    """Instant de début de chaque groupe de sous-titre, calculé sur l'audio lui-même (aucun service extérieur).
+    1. La voix parle à débit à peu près constant : on place les groupes au prorata des syllabes sur le temps de PAROLE
+       (silences retirés). 2. Les fins de phrase et les virgules tombent sur des silences : programmation dynamique
+       qui associe ces points d'ancrage aux silences les plus plausibles. 3. Entre deux ancres, prorata des syllabes."""
+    sy = [syllabes(x) for x in segs]; N = len(segs)
+    runs = []; t0 = 0.0
+    for g0, g1 in gaps:
+        if g0 > t0 + 0.02: runs.append((t0, g0))
+        t0 = g1
+    if dur > t0 + 0.02: runs.append((t0, dur))
+    def sp(t):  # temps réel -> temps de parole
+        return sum(max(0.0, min(t, r1) - r0) for r0, r1 in runs)
+    def real(x, after=0.0):  # temps de parole -> temps réel (premier instant >= after)
+        for r0, r1 in runs:
+            if r1 <= after: continue
+            r0 = max(r0, after); avail = r1 - r0
+            if x <= avail: return r0 + x
+            x -= avail
+        return dur
+    S = sum(sy); P = sp(dur); cum = [0]
+    for n in sy: cum.append(cum[-1] + n)
+    E = [P * cum[j] / S for j in range(N)]
+    starts_ph = set(); i = 0
+    for n in n_par_phrase: starts_ph.add(i); i += n
+    anc = [j for j in range(1, N) if j in starts_ph or re.search(r"[,.:;!?]$", segs[j - 1])]
+    strong = {j for j in anc if j in starts_ph or re.search(r"[.!?:]$", segs[j - 1])}
+    G = [(sp(g0), g1, g1 - g0) for g0, g1 in gaps if g0 > 0.05 and g1 < dur - 0.05]
+    # ancres virtuelles : début (temps 0) et fin (fin de la voix) ; chaque ancre réelle va sur un silence ou est sautée.
+    # Coût d'un appariement = écart entre la durée de parole mesurée depuis l'ancre précédente et celle attendue
+    # d'après les syllabes (débit local constant), plus des pénalités pour les ancres et les silences sautés.
+    r = P / S; AN = [0] + anc + [N]; GT = [(0.0, 0.0, 0.0)] + G + [(P, dur, 0.0)]
+    pen_a = [0.0] + [1.2 if j in strong else 0.35 for j in anc] + [0.0]
+    pen_g = [0.0] + [max(0.0, g[2] - 0.12) * 2.0 for g in G] + [0.0]
+    ca = [0.0]; cg = [0.0]
+    for x in pen_a: ca.append(ca[-1] + x)
+    for x in pen_g: cg.append(cg[-1] + x)
+    INF = 1e9; best = {(0, 0): (0.0, None)}; KA, KG = len(AN), len(GT)
+    for k in range(1, KA):
+        for m in range(1, KG):
+            if (k == KA - 1) != (m == KG - 1): continue
+            bc, bp = INF, None
+            for (k0, m0), (c0, _) in best.items():
+                if k0 >= k or m0 >= m: continue
+                d = abs((GT[m][0] - GT[k0 and m0 and 0 or 0][0] if False else GT[m][0] - GT[m0][0]) - r * (cum[AN[k]] - cum[AN[k0]]))
+                v = c0 + d + (ca[k] - ca[k0 + 1]) + (cg[m] - cg[m0 + 1])
+                if v < bc: bc, bp = v, (k0, m0)
+            if bp is not None: best[(k, m)] = (bc, bp)
+    fixed = {0: 0.0}; st = best[(KA - 1, KG - 1)][1]
+    while st and st != (0, 0):
+        fixed[AN[st[0]]] = GT[st[1]][1]; st = best[st][1]
+    ts = [0.0] * N; keys = sorted(fixed) + [N]
+    for a, b in zip(keys, keys[1:]):
+        ta = fixed[a]; tb = fixed[b] if b < N else dur
+        span = sp(tb) - sp(ta); tot = cum[b] - cum[a]
+        for j in range(a, b): ts[j] = ta if j == a else real(span * (cum[j] - cum[a]) / tot, ta)
+    return ts
+
+# --- sous-titres : groupes de ≤ 3 mots ; chaque groupe est calé sur l'instant où il est prononcé ---
+groups_of = []
+for p in allp:
+    words = [w for w in re.sub(r"[«»“”\"]", "", re.sub(r"(\d) (?=\d{3}\b)", "\\1\u00a0", re.sub(r" ([:;!?])", "\u00a0\\1", p))).replace(" °", "°").split(" ") if re.search(r"\w", w)]; groups = []; cur = []
+    for w in words:  # « 343 000 » reste d'un seul tenant (espace insécable)
+        cur.append(w)
+        if len(cur) == 3 or len(" ".join(cur)) > 16 or re.search(r"[,.:;!?]$", w): groups.append(cur); cur = []
+    if cur: groups.append(cur)
+    groups_of.append([" ".join(g) for g in groups])
+segs = [g for gs in groups_of for g in gs]
+ts = aligner(segs, [len(g) for g in groups_of], gaps, dur_vo)
+first = []; i = 0
+for gs in groups_of: first.append(i); i += len(gs)
+bounds = [ts[i] for i in first] + [dur_vo]
 LEAD = 0.1
 starts = [LEAD + b for b in bounds[:-2]]; spans = [(LEAD + bounds[k], LEAD + bounds[k + 1]) for k in range(len(phrases))]
 t_end = LEAD + bounds[-2]; total = LEAD + dur_vo + 1.0
 voices = [None] * len(phrases)
-
-# --- sous-titres : groupes de ≤ 3 mots, durée proportionnelle aux lettres (pauses aux virgules) ---
 caps = []  # (début, fin, texte)
-for i, p in enumerate(phrases):
-    words = [w for w in re.sub(r"[«»“”\"]", "", p).replace(" °", "°").split() if re.search(r"\w", w)]; groups = []; cur = []
-    for w in words:
-        cur.append(w)
-        if len(cur) == 3 or len(" ".join(cur)) > 16 or re.search(r"[,.:;!?]$", w): groups.append(cur); cur = []
-    if cur: groups.append(cur)
-    wts = [sum(len(x) for x in g) + 2 + (3 if re.search(r"[,.:;!?]$", g[-1]) else 0) for g in groups]
-    d0 = spans[i][0]; dur = spans[i][1] - spans[i][0] - 0.12; acc = 0
-    for g, wt in zip(groups, wts):
-        a = d0 + dur * acc / sum(wts); acc += wt; caps.append((a, d0 + dur * acc / sum(wts), " ".join(g)))
+for k in range(len(phrases)):
+    for j in range(first[k], first[k] + len(groups_of[k])):
+        nxt = ts[j + 1] if j + 1 < len(ts) else dur_vo
+        caps.append((LEAD + ts[j], LEAD + nxt, segs[j]))
+
+if os.environ.get('WCD_CAPS'): json.dump(caps, open(os.environ['WCD_CAPS'], 'w'), ensure_ascii=False)  # contrôle du calage
 
 # --- photos (Wikimedia Commons, libres, créditées) ---
 photos = []; planche = []; ph_of = None
@@ -158,7 +245,8 @@ def chrome(d, credit, k=0):
     if credit:
         c = f"Photo : {credit}"; f = font("r", 21); d.text((W - 64 - d.textlength(c, font=f), 1262), c, font=f, fill=(215, 215, 215))
 def caption(d, text):
-    f = font("b", 92); lines = wrap(d, text, f, W - 140); y = 1130 - (len(lines) - 1) * 104
+    f = font("b", 92); lines = [l.replace("§", "\u00a0") for l in wrap(d, text.replace("\u00a0", "§"), f, W - 140)]  # « 343 000 » jamais coupé
+    y = 1130 - (len(lines) - 1) * 104
     for l in lines:
         x = (W - d.textlength(l, font=f)) / 2
         for wd in l.split(" "):
@@ -255,7 +343,8 @@ keys = [frame_at(i / FPS) for i in range(nf)]; last_change = 0; before = keys[0]
 for i in range(nf):
     key = keys[i]
     if i and key[:2] != keys[i - 1][:2]: last_change = i; before = keys[i - 1][:2] + ("",)  # le fond change : fondu
-    fr = draw(key[:2] + ("",) if key[0] == "ph" else key)  # ("rub", k) : écran de passage, sans sous-titre; a = (i - last_change + 1) / (XF * FPS)
+    fr = draw(key[:2] + ("",) if key[0] == "ph" else key)  # ("rub", k) : écran de passage, sans sous-titre
+    a = (i - last_change + 1) / (XF * FPS)
     if last_change and a < 1: fr = (draw(before) * (1 - a) + fr * a).astype(np.uint8)
     if key[0] == "ph" and key[2]:  # sous-titre posé APRÈS le fondu : toujours net
         ck = ("cap", key[2])
