@@ -239,3 +239,113 @@ def style_pour(seed):
 def piste(dur, seed=0, style=None):
     style = style or style_pour(seed)
     return STYLES[style](dur, seed), style
+
+
+# --- Autres registres (Yohann, 11/12/2026 : « change de registre pour voir ? ») ---
+def _ks(f, l, vel, bright=0.5, seed=0):
+    """Corde pincée (Karplus-Strong) : son de guitare bien plus naturel qu'un sinus."""
+    rng = np.random.default_rng(seed); N = int(SR / f); n = int(l * SR)
+    buf = rng.uniform(-1, 1, N); buf = lp1(buf, 1500 + 6000 * bright); out = np.empty(n); i = 0
+    for k in range(n):
+        out[k] = buf[i]; j = (i + 1) % N; buf[i] = 0.996 * 0.5 * (buf[i] + buf[j]); i = j
+    return out * np.minimum(1, np.arange(n) / (0.002 * SR)) * vel
+
+ACOU_PROGS = [
+    [[52, 59, 64, 67, 71, 76], [48, 55, 60, 64, 67, 72], [43, 50, 55, 59, 62, 67], [50, 57, 62, 66, 69, 74]],  # Em7-like C G D (folk)
+    [[48, 55, 60, 64, 67, 72], [43, 50, 55, 59, 62, 67], [45, 52, 57, 60, 64, 69], [41, 48, 53, 57, 60, 65]],  # C G Am F
+]
+def make_acoustique(dur, seed=0):
+    """Folk acoustique, 96 BPM : guitare en arpèges picking (Karplus-Strong), basse au pouce, cajón très doux."""
+    rng = np.random.default_rng(seed + 21); prog = ACOU_PROGS[seed % len(ACOU_PROGS)]
+    beat = 60 / 96; bar = 4 * beat; n = int(dur * SR); L_, R_, add = _bus(n)
+    cache = {}
+    def note(m, l, vel, br):
+        key = (m, round(br, 1))
+        if key not in cache: cache[key] = _ks(hz(m), 1.6, 1.0, br, m)
+        return cache[key][: int(l * SR)] * vel
+    pick = [0, 3, 2, 4, 1, 3, 2, 5]  # picking en croches
+    for b in range(int(np.ceil(dur / bar))):
+        ch = prog[b % 4]; s = int(b * bar * SR)
+        for k in range(8):
+            st = s + int((k * 0.5 * beat + rng.uniform(0, 0.012)) * SR)
+            add(st, note(ch[pick[k]], 1.2, 0.09 if k % 2 == 0 else 0.065, 0.5), 0.35 + 0.05 * pick[k])
+        for off in (0, 2):  # basse au pouce
+            add(s + int(off * beat * SR), note(ch[0], 1.4, 0.13, 0.2), 0.45)
+        if b == 0: continue
+        for k in range(4):
+            st = s + int(k * beat * SR)
+            if k in (0, 2):
+                t = np.arange(int(0.2 * SR)) / SR
+                add(st, np.sin(2 * np.pi * np.cumsum(60 * np.exp(-t * 25) + 70) / SR) * np.exp(-t * 18) * 0.07)
+            else:
+                l = int(0.12 * SR); sn = rng.standard_normal(l) * np.exp(-np.arange(l) / SR * 35) * 0.02
+                add(st, lp1(sn, 2500), 0.5)
+    return _mixdown(L_, R_, fc=8000, delay=0.11, fb=0.1, fi_s=0.3)
+
+def make_hiphop(dur, seed=0):
+    """Hip-hop « boom-bap » chill, 86 BPM : beat lourd mais feutré, piano électrique jazzy, basse sub, craquement de vinyle."""
+    rng = np.random.default_rng(seed + 34); prog = FUNK_PROGS[(seed + 1) % len(FUNK_PROGS)]
+    beat = 60 / 86; bar = 4 * beat; n = int(dur * SR); L_, R_, add = _bus(n)
+    def ep(m, l, vel):
+        t = np.arange(int(l * SR)) / SR; f = hz(m)
+        s = np.sin(2 * np.pi * f * t + 0.5 * np.sin(2 * np.pi * f * t) * np.exp(-t * 4)) * (1 + 0.15 * np.sin(2 * np.pi * 4.5 * t))
+        return s * np.exp(-t * 1.6) * np.minimum(1, t / 0.01) * vel
+    for b in range(int(np.ceil(dur / bar))):
+        ch = prog[b % 4]; s = int(b * bar * SR)
+        for j, m in enumerate(ch):  # accord tenu, légèrement égrené
+            add(s + int(j * 0.03 * SR), ep(m - 12 if j == 0 else m, bar * 0.95, 0.045), 0.35 + 0.1 * j)
+        if b % 2 == 1:
+            for k in range(3):
+                if rng.random() < 0.7: add(s + int((k * 1.33 + 0.5) * beat * SR), ep(ch[rng.integers(1, 4)] + 12, 0.8, 0.03), rng.uniform(0.3, 0.7))
+        t = np.arange(int(0.9 * SR)) / SR
+        for off in (0, 2.5):  # sub
+            add(s + int(off * beat * SR), np.sin(2 * np.pi * hz(ch[0] - 24) * t) * np.exp(-t * 3) * np.minimum(1, t / 0.01) * 0.12)
+        if b == 0: continue
+        for off in (0, 1.75, 2.5):  # kick boom-bap
+            t = np.arange(int(0.3 * SR)) / SR
+            add(s + int(off * beat * SR), np.sin(2 * np.pi * np.cumsum(70 * np.exp(-t * 20) + 45) / SR) * np.exp(-t * 9) * 0.15)
+        for off in (1, 3):  # caisse claire feutrée, un peu en retard
+            l = int(0.2 * SR); sn = rng.standard_normal(l) * np.exp(-np.arange(l) / SR * 18) * 0.045
+            add(s + int((off * beat + 0.015) * SR), lp1(sn, 3200), 0.52)
+        for k in range(8):  # charleston swingué
+            l = int(0.03 * SR); hh = np.diff(rng.standard_normal(l), prepend=0) * np.exp(-np.arange(l) / SR * 110) * (0.012 if k % 2 == 0 else 0.007)
+            add(s + int((k * 0.5 + (0.08 if k % 2 else 0)) * beat * SR), hh, 0.66)
+    crack = (rng.random(n) < 0.0004) * rng.uniform(-1, 1, n) * 0.06 + rng.standard_normal(n) * 0.002  # vinyle
+    L_ += lp1(crack, 6000); R_ += lp1(crack, 6000)
+    return _mixdown(L_, R_, fc=5500, delay=0.17, fb=0.1, fi_s=0.4)
+
+def make_jt(dur, seed=0):
+    """Habillage façon JT, 120 BPM : pulsation de croches au synthé, nappe de cordes, timbales douces. Sérieux mais clair (majeur)."""
+    rng = np.random.default_rng(seed + 55)
+    prog = [[50, 57, 62, 66], [47, 54, 59, 62], [43, 50, 55, 59], [45, 52, 57, 61]]  # D Bm G A
+    beat = 60 / 120; bar = 4 * beat; n = int(dur * SR); L_, R_, add = _bus(n)
+    def pulse(m, l, vel):
+        t = np.arange(int(l * SR)) / SR; f = hz(m)
+        s = np.sign(np.sin(2 * np.pi * f * t)) * 0.3 + np.sin(2 * np.pi * f * t)
+        return lp1(s * np.exp(-t * 14) * np.minimum(1, t / 0.003), 2200) * vel
+    def strings(ms, l, vel):
+        t = np.arange(int(l * SR)) / SR; s = np.zeros_like(t)
+        for m in ms:
+            for dt in (-0.12, 0, 0.12):
+                ph = 2 * np.pi * hz(m) * (1 + dt / 100) * t; s += (np.sin(ph) + 0.3 * np.sin(2 * ph) + 0.15 * np.sin(3 * ph)) * (1 + 0.04 * np.sin(2 * np.pi * 5.5 * t))
+        return lp1(s * np.minimum(1, t / 0.5) * np.minimum(1, (l - t) / 0.4) * vel / (3 * len(ms)), 3000)
+    for b in range(int(np.ceil(dur / bar))):
+        ch = prog[b % 4]; s = int(b * bar * SR)
+        add(s, strings(ch[1:], bar, 0.05), 0.5)
+        for k in range(8):
+            add(s + int(k * 0.5 * beat * SR), pulse(ch[0] + 12 + (7 if k in (3, 7) else 0), 0.24, 0.05 if k % 2 == 0 else 0.035), 0.4 if k % 2 else 0.6)
+        t = np.arange(int(0.5 * SR)) / SR
+        add(s, np.sin(2 * np.pi * hz(ch[0] - 12) * t) * np.exp(-t * 5) * 0.1)
+        if b % 4 == 3 or b == 0:  # timbales en fin de phrase
+            for k, off in enumerate((3, 3.5)):
+                t = np.arange(int(0.6 * SR)) / SR
+                add(s + int(off * beat * SR), np.sin(2 * np.pi * np.cumsum(hz(ch[0] - 12 + 5 * k) * (1 + 0.3 * np.exp(-t * 30))) / SR) * np.exp(-t * 5) * 0.12)
+        if b == 0: continue
+        for k in range(4):
+            st = s + int(k * beat * SR); t = np.arange(int(0.18 * SR)) / SR
+            add(st, np.sin(2 * np.pi * np.cumsum(80 * np.exp(-t * 30) + 50) / SR) * np.exp(-t * 14) * 0.09)
+            l = int(0.025 * SR); hh = np.diff(rng.standard_normal(l), prepend=0) * np.exp(-np.arange(l) / SR * 140) * 0.01
+            add(st + int(0.5 * beat * SR), hh, 0.7)
+    return _mixdown(L_, R_, fc=7000, delay=0.25, fb=0.15, fi_s=0.3)
+
+STYLES.update({"acoustique": make_acoustique, "hiphop": make_hiphop, "jt": make_jt})
