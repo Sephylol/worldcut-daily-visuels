@@ -1,0 +1,73 @@
+{
+ "format": "journal",
+ "kicker": "Le Journal · 18h",
+ "date": "Vendredi 11 décembre 2026",
+ "hook": "7 tonnes de cocaïne saisies aux Antilles",
+ "accroche_dite": "La Marine a saisi 7 tonnes de cocaïne aux Antilles. Voici le Journal de ce vendredi soir.",
+ "items": [
+  {
+   "rubrique": "Société",
+   "short": "Saisie record de cocaïne aux Antilles",
+   "headline": "7 tonnes de cocaïne saisies au large de la Martinique",
+   "body": "Début décembre, la Marine nationale a arraisonné un bateau de pêche sans pavillon : 201 ballots, la plus grosse saisie de 2026. Déjà 20 tonnes saisies cette année aux Antilles, « sur l'autoroute de la drogue », selon la Marine.",
+   "phrases": ["La Marine nationale a saisi 7 tonnes de cocaïne au large de la Martinique, début décembre.", "C'est la plus grosse saisie de l'année, sur un bateau de pêche sans pavillon."],
+   "photos": [58921170, 58921121],
+   "source": "franceinfo / France 2",
+   "source_title": "Sept tonnes de cocaïne saisies lors d'une opération commando dans les Antilles",
+   "url": "https://www.franceinfo.fr/societe/drogue/sept-tonnes-de-cocaine-saisies-lors-d-une-operation-commando-dans-les-antilles_8325207.html"
+  },
+  {
+   "rubrique": "Politique",
+   "short": "Lecornu échappe à la censure",
+   "headline": "Budget de la Sécu : Lecornu échappe à la censure, puis dégaine un 49.3",
+   "body": "Les deux motions de la gauche ont recueilli 125 et 172 voix, loin des 288 nécessaires : le RN ne les a pas votées. Dans la foulée, Sébastien Lecornu a engagé un nouveau 49.3, sur les recettes de la Sécurité sociale.",
+   "phrases": ["Le gouvernement Lecornu échappe à la censure : les deux motions de la gauche ont été rejetées.", "Le Premier ministre a aussitôt engagé de nouveau sa responsabilité, sur les recettes de la Sécu."],
+   "photos": [119149666, 119149673],
+   "source": "franceinfo / AFP",
+   "source_title": "Le gouvernement Lecornu surmonte deux premières motions de censure",
+   "url": "https://www.franceinfo.fr/economie/budget/le-gouvernement-lecornu-surmonte-deux-premieres-motions-de-censure-sur-le-budget-de-la-securite-sociale-l-examen-se-poursuit_8324778.html"
+  },
+  {
+   "rubrique": "Monde",
+   "short": "Netanyahou appelle à manifester",
+   "headline": "Israël : Netanyahou appelle à manifester contre le gouvernement",
+   "body": "Au lendemain de l'investiture de son rival Gadi Eisenkot, l'ex-Premier ministre appelle les Israéliens à se rassembler samedi soir à Tel-Aviv. Il promet « un combat quotidien » contre le nouvel exécutif.",
+   "phrases": ["En Israël, Benyamin Netanyahou appelle à manifester samedi soir à Tel-Aviv contre le nouveau gouvernement.", "Il promet un combat quotidien à son rival Gadi Eisenkot, investi jeudi."],
+   "source": "franceinfo / AFP",
+   "source_title": "Benyamin Nétanyahou appelle à manifester samedi contre le nouveau gouvernement",
+   "url": "https://www.franceinfo.fr/monde/israel/l-ex-premier-ministre-israelien-benyamin-netanyahou-appelle-a-manifester-samedi-contre-le-nouveau-gouvernement_8325204.html"
+  },
+  {
+   "rubrique": "Sport",
+   "short": "Hirscher, 2e retour à 37 ans",
+   "headline": "Ski alpin : Marcel Hirscher tente un 2e retour à Val d'Isère",
+   "body": "À 37 ans, l'octuple vainqueur de la Coupe du monde, retraité en 2019, s'élance samedi dans le géant de Val d'Isère, sous les couleurs des Pays-Bas. Son premier retour, en 2024, avait été stoppé par une rupture du ligament croisé.",
+   "phrases": ["Ski alpin : Marcel Hirscher, 37 ans, tente un nouveau retour samedi à Val d'Isère.", "Huit fois vainqueur de la Coupe du monde, il avait pris sa retraite en 2019."],
+   "photos": [80577918, 121482127],
+   "source": "franceinfo / AFP",
+   "source_title": "La légende Marcel Hirscher tente un nouveau retour à Val d'Isère",
+   "url": "https://www.franceinfo.fr/sports/sports-d-hiver/ski-alpin/coupe-du-monde/la-legende-marcel-hirscher-tente-un-nouveau-retour-en-coupe-du-monde-de-ski-alpin-a-val-d-isere_8325060.html"
+  },
+  {
+   "rubrique": "Divertissement",
+   "short": "Don McLean est mort à 81 ans",
+   "headline": "Don McLean, la voix d'« American Pie », est mort à 81 ans",
+   "body": "Le chanteur américain a succombé à une crise cardiaque en Californie, a annoncé son agent. Il avait aussi signé « Vincent », sur le peintre Van Gogh. « American Pie » a été reprise par Madonna, numéro un au Royaume-Uni en 2000.",
+   "phrases": ["Don McLean, le chanteur du tube American Pie, est mort à 81 ans.", "Il avait aussi écrit Vincent, une chanson sur le peintre Van Gogh."],
+   "source": "franceinfo / AFP",
+   "source_title": "Don McLean, le chanteur du tube « American Pie », est mort à 81 ans",
+   "url": "https://www.franceinfo.fr/culture/musique/don-mclean-le-chanteur-du-tube-american-pie-est-mort-a-l-age-de-81-ans_8324553.html"
+  },
+  {
+   "rubrique": "Vu sur le web",
+   "short": "Punch, le singe à la peluche, est mort",
+   "headline": "Punch, le bébé macaque à la peluche, est mort",
+   "body": "C'est vrai : le zoo d'Ichikawa, près de Tokyo, a annoncé vendredi la mort du petit singe devenu star des réseaux en serrant une peluche orang-outan. Selon le maire, il souffrait d'une infection intestinale.",
+   "phrases": ["Sur le web, Punch, le bébé macaque à la peluche qui avait ému les internautes, est mort.", "Selon le maire d'Ichikawa, au Japon, il souffrait d'une infection intestinale."],
+   "photos": [42392645, 42392648],
+   "source": "franceinfo / AFP",
+   "source_title": "Punch, le macaque à la peluche qui avait fait le buzz sur internet, est mort",
+   "url": "https://www.franceinfo.fr/environnement/biodiversite/animaux/punch-le-macaque-a-la-peluche-qui-avait-fait-le-buzz-sur-internet-est-mort_8324937.html"
+  }
+ ]
+}
