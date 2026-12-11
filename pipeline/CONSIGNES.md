@@ -74,4 +74,4 @@ UN fichier `focus.json` pour le carrousel et la vidéo (modèle : **pipeline/exe
 - Jamais d'info non vérifiée ni inventée. Une rubrique vide vaut mieux qu'une info douteuse.
 - Aucune photo de presse ni image protégée : seulement les visuels de render.py et les photos libres Wikimedia Commons créditées à l'écran.
 - Ne pas modifier ni supprimer les posts programmés par quelqu'un d'autre.
-- Musique : lo-fi douce et basse (music.py), jamais agressive ni triste.
+- Musique : douce et basse (music.py), jamais agressive ni triste. **Elle change d'un post à l'autre (Yohann, 11/12/2026)** : 4 styles en rotation automatique selon la seed (pop, tropical, funk, lofi ; deux posts qui se suivent n'ont jamais le même). Pour imposer un style : champ `"musique"` du JSON. La ligne `[musique]` du log indique le style choisi.

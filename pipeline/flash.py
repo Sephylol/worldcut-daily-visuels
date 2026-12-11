@@ -396,7 +396,7 @@ def draw(key):
 n = int(total * SR); vo = np.zeros(n); st = int(LEAD * SR); vo[st:st + len(VO)] = VO[: n - st]
 vo /= max(1e-6, np.max(np.abs(vo))) / 0.92
 env = np.convolve((np.abs(vo) > 0.02).astype(float), np.ones(int(0.3 * SR)) / int(0.3 * SR), "same")
-mus = music.make_upbeat(total, seed)[:n]
+mus, style = music.piste(total, seed, B.get("musique")); mus = mus[:n]; print(f"[musique] {style}", file=sys.stderr)
 fade = np.minimum(1, (n - np.arange(n)) / (1.2 * SR))[:, None]
 mix = mus * (0.42 * (1 - 0.65 * np.clip(env * 3, 0, 1)))[:, None] * fade + vo[:, None]
 mix /= max(1.0, np.max(np.abs(mix)) / 0.97)
