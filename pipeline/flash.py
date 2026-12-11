@@ -305,6 +305,34 @@ if FMT == "journal": HOOK_T = starts[1]  # l'accroche dite couvre tout l'écran 
 cache = {}
 RUB_T = 1.0  # durée de l'écran de passage de rubrique (Journal)
 rub_starts = [(starts[meta.index(k)], k) for k in range(len(ITEMS))]
+LISTE = B.get("liste") if FMT == "focus" else None  # {"phrases": [i, ...], "titre": "...", "items": ["...", ...]}
+LIST_STEPS = 6  # images de l'animation d'entrée d'une ligne (glissé + fondu)
+def list_card(n, step):
+    k0 = LISTE["phrases"][0]
+    im = bgs[k0][0].copy().point(lambda v: v * 0.28); d = ImageDraw.Draw(im); chrome(d, bgs[k0][1], k0)
+    f_t = font("bi", 66); d.text((64, 232), LISTE["titre"].upper(), font=f_t, fill="#FFFFFF")
+    d.rectangle([64, 318, 244, 330], fill=TAGCOL)
+    f = font("eb", 48); fn = font("bi", 44); y0, dy = 360, 82
+    for j, txt in enumerate(LISTE["items"][:n]):
+        a = 1.0 if j < n - 1 else step / LIST_STEPS; off = int((1 - a) * 90); y = y0 + j * dy
+        col = tuple(int(10 + (c - 10) * a) for c in (255, 255, 255)); rc = tuple(int(10 + (c - 10) * a) for c in (229, 9, 20))
+        d.rectangle([64 + off, y, 64 + off + 86, y + 64], fill=rc)
+        num = f"{j + 1:02d}"; d.text((64 + off + 43 - d.textlength(num, font=fn) / 2, y + 6), num, font=fn, fill=col)
+        d.text((176 + off, y + 6), txt, font=f, fill=col)
+    return im
+CHIFFRES = B.get("chiffres", {}) if FMT == "focus" else {}  # {"<n° de phrase>": {"valeur": "47", "unite": "millions", "label": "..."}}
+NUM_STEPS = 24  # 0,8 s de compteur
+def num_card(k, step):
+    c = CHIFFRES[str(k)]; im = bgs[k][0].copy().point(lambda v: v * 0.3); d = ImageDraw.Draw(im); chrome(d, bgs[k][1], k)
+    val = int(c["valeur"]); a = 1 - (1 - step / NUM_STEPS) ** 3; shown = str(round(val * a))
+    f = font("bi", 300); unit = c.get("unite", "")
+    tw = d.textlength(shown, font=f); d.text(((W - tw) / 2, 300), shown, font=f, fill=TAGCOL if TAGCOL != RED else "#FF2D37")
+    y = 650
+    if unit:
+        fu = font("bi", 96); d.text(((W - d.textlength(unit.upper(), font=fu)) / 2, y), unit.upper(), font=fu, fill="#FFFFFF"); y += 120
+    fl = font("eb", 50)
+    for l in wrap(d, c["label"], fl, W - 200)[:2]: d.text(((W - d.textlength(l, font=fl)) / 2, y), l, font=fl, fill=(220, 220, 220)); y += 62
+    return im
 def frame_at(tt):
     if tt >= t_end: return ("end",)
     if tt < HOOK_T: return ("hook",)
@@ -312,12 +340,23 @@ def frame_at(tt):
         if s0 <= tt < s0 + RUB_T: return ("rub", k)
     k = max(i for i, s in enumerate(starts) if s <= tt + 1e-6)
     cap = next((c for c in reversed(caps) if c[0] <= tt and c[0] >= starts[k] - 0.01), None)
+    if LISTE and k in LISTE["phrases"]:  # liste animée : les lignes apparaissent une à une
+        l0, l1 = spans[LISTE["phrases"][0]][0], spans[LISTE["phrases"][-1]][1]
+        n_it = len(LISTE["items"]); per = max(0.25, (l1 - l0 - 0.6) * 0.8 / n_it); x = (tt - l0 - 0.3) / per
+        n = max(0, min(n_it, int(x) + 1)) if x >= 0 else 0
+        step = min(LIST_STEPS, int((x - (n - 1)) * per * FPS)) if 0 < n and x < n_it else LIST_STEPS
+        return ("list", n, step, cap[2] if cap else "")
+    if str(k) in CHIFFRES:  # chiffre clé animé (compteur)
+        step = min(NUM_STEPS, int((tt - starts[k]) * FPS))
+        return ("num", k, step, cap[2] if cap else "")
     return ("ph", k, cap[2] if cap else "")
 def draw(key):
     if key in cache: return cache[key]
     if key[0] == "hook": im = hook_card(bgs[0][0])
     elif key[0] == "end": im = end_card()
     elif key[0] == "rub": im = rub_card(key[1])
+    elif key[0] == "list": im = list_card(key[1], key[2])
+    elif key[0] == "num": im = num_card(key[1], key[2])
     else:
         im = bgs[key[1]][0].copy(); d = ImageDraw.Draw(im); chrome(d, bgs[key[1]][1], key[1])
     arr = np.asarray(im, dtype=np.uint8); cache[key] = arr; return arr
@@ -340,16 +379,18 @@ proc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo",
                          "-shortest", "-movflags", "+faststart", out], stdin=subprocess.PIPE)
 XF = 0.25; nf = int(total * FPS); bar = np.array([229, 9, 20], np.uint8)
 keys = [frame_at(i / FPS) for i in range(nf)]; last_change = 0; before = keys[0]
+bgk = lambda key: key[:-1] if key[0] in ("ph", "list", "num") else key  # image de fond, sans le sous-titre
+grp = lambda key: ("list",) if key[0] == "list" else key[:2]  # un changement de groupe déclenche le fondu
 for i in range(nf):
     key = keys[i]
-    if i and key[:2] != keys[i - 1][:2]: last_change = i; before = keys[i - 1][:2] + ("",)  # le fond change : fondu
-    fr = draw(key[:2] + ("",) if key[0] == "ph" else key)  # ("rub", k) : écran de passage, sans sous-titre
+    if i and grp(key) != grp(keys[i - 1]): last_change = i; before = bgk(keys[i - 1])  # le fond change : fondu
+    fr = draw(bgk(key))  # ("rub", k) : écran de passage, sans sous-titre
     a = (i - last_change + 1) / (XF * FPS)
     if last_change and a < 1: fr = (draw(before) * (1 - a) + fr * a).astype(np.uint8)
-    if key[0] == "ph" and key[2]:  # sous-titre posé APRÈS le fondu : toujours net
-        ck = ("cap", key[2])
+    if key[0] in ("ph", "list", "num") and key[-1]:  # sous-titre posé APRÈS le fondu : toujours net
+        ck = ("cap", key[-1])
         if ck not in cache:
-            ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); caption(ImageDraw.Draw(ov), key[2]); cache[ck] = ov
+            ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); caption(ImageDraw.Draw(ov), key[-1]); cache[ck] = ov
         im = Image.fromarray(fr); im.paste(cache[ck], (0, 0), cache[ck]); fr = np.asarray(im)
     fr = fr.copy(); fr[H - 10:, : int(W * i / nf)] = bar  # barre de progression
     proc.stdin.write(fr.tobytes())

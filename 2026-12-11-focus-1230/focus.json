@@ -39,5 +39,43 @@
   "Et maintenant ? Le jeu le plus attendu, selon la cérémonie, c'est The Witcher 4.",
   "Et c'est une première pour Rockstar, qui n'avait jamais gagné le titre de jeu de l'année."
  ],
- "photos": [9617517, 61803234, 144681638, 79519365, 109713557, 61803234, 75796956, 144681638]
+ "photos": [
+  184296932,
+  127124746,
+  127124746,
+  127124746,
+  184296932,
+  127124746,
+  184296932,
+  127124746
+ ],
+ "liste": {
+  "phrases": [
+   1,
+   2
+  ],
+  "titre": "8 prix sur 9 nominations",
+  "items": [
+   "Jeu de l'année",
+   "Meilleure réalisation",
+   "Meilleure narration",
+   "Meilleure musique",
+   "Meilleur design sonore",
+   "Meilleure performance",
+   "Jeu d'action-aventure",
+   "Prix du public"
+  ]
+ },
+ "chiffres": {
+  "3": {
+   "valeur": "10",
+   "unite": "trophées",
+   "label": "le jeu le plus récompensé de l'histoire des Game Awards"
+  },
+  "5": {
+   "valeur": "47",
+   "unite": "millions",
+   "label": "d'exemplaires vendus depuis le 19 novembre"
+  }
+ }
 }
