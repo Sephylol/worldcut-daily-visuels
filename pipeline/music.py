@@ -384,3 +384,54 @@ def make_acoustique_douce(dur, seed=0):
     out[:fi] *= np.linspace(0, 1, fi)[:, None]; out[-fo:] *= np.linspace(1, 0, fo)[:, None]
     return out / np.max(np.abs(out)) * 0.55
 STYLES["acoustique"] = make_acoustique_douce
+
+def make_tv(dur, seed=0):
+    """Ambiance de plateau d'info télé (Yohann, 12/12/2026 : « mets-moi plutôt un son d'ambiance TV »), 116 BPM :
+    nappe de cordes feutrée, pulsation douce de croches (style chaîne info), tic-tac léger, basse discrète,
+    notes de cloche espacées. Majeur et sus, sans percussion forte ni coup de timbale."""
+    rng = np.random.default_rng(seed + 91)
+    progs = [[[50, 57, 62, 64], [47, 54, 59, 62], [43, 50, 55, 57], [45, 52, 57, 59]],   # D(add9) Bm G(sus) A(sus)
+             [[48, 55, 60, 62], [45, 52, 57, 60], [41, 48, 53, 55], [43, 50, 55, 57]]]   # C Am F G
+    prog = progs[seed % 2]
+    beat = 60 / 116; bar = 4 * beat; n = int(dur * SR); L_, R_, add = _bus(n)
+    def pad(ms, l, vel):
+        t = np.arange(int(l * SR)) / SR; s = np.zeros_like(t)
+        for m in ms:
+            for dt in (-0.15, 0.0, 0.15):
+                ph = 2 * np.pi * hz(m) * (1 + dt / 100) * t; s += np.sin(ph) + 0.25 * np.sin(2 * ph)
+        return lp1(s * np.minimum(1, t / 0.6) * np.minimum(1, (l - t) / 0.6) * vel / (3 * len(ms)), 2200)
+    def pulse(m, l, vel):
+        t = np.arange(int(l * SR)) / SR; f = hz(m)
+        s = np.sin(2 * np.pi * f * t) + 0.35 * np.sin(4 * np.pi * f * t + 0.3)
+        return lp1(s * np.exp(-t * 18) * np.minimum(1, t / 0.004), 1800) * vel
+    def bell(m, l, vel):
+        t = np.arange(int(l * SR)) / SR; f = hz(m)
+        return (np.sin(2 * np.pi * f * t) + 0.4 * np.sin(2 * np.pi * 2.76 * f * t) * np.exp(-t * 6)) * np.exp(-t * 2.2) * np.minimum(1, t / 0.003) * vel
+    nb = int(np.ceil(dur / bar))
+    for b in range(nb):
+        ch = prog[b % 4]; s = int(b * bar * SR)
+        add(s, pad(ch[1:], bar + 0.3, 0.05), 0.5)
+        for k in range(8):  # pulsation de croches, accent léger sur les temps
+            m = ch[1] + 12 if k % 4 != 3 else ch[2] + 12
+            add(s + int(k * 0.5 * beat * SR), pulse(m, 0.25, (0.034 if k % 2 == 0 else 0.024) * rng.uniform(0.9, 1.05)), 0.4 if k % 2 else 0.6)
+        t = np.arange(int(bar * SR)) / SR
+        add(s, np.sin(2 * np.pi * hz(ch[0] - 12) * t) * np.minimum(1, t / 0.05) * np.exp(-t * 0.8) * 0.05)  # basse tenue discrète
+        if b % 2 == 1:  # cloche « info » espacée
+            add(s + int(2 * beat * SR), bell(ch[3] + 24, 1.6, 0.018), rng.uniform(0.35, 0.65))
+        if b == 0: continue
+        for k in range(16):  # tic-tac de rédaction, très léger
+            l = int(0.012 * SR); tk = np.diff(rng.standard_normal(l), prepend=0) * np.exp(-np.arange(l) / SR * 300)
+            add(s + int(k * 0.25 * beat * SR), tk * (0.009 if k % 4 == 0 else 0.004), 0.7)
+        t = np.arange(int(0.16 * SR)) / SR
+        for k in (0, 2):  # pied très feutré
+            add(s + int(k * beat * SR), np.sin(2 * np.pi * np.cumsum(60 * np.exp(-t * 30) + 52) / SR) * np.exp(-t * 16) * 0.06)
+    L_ = _reverb(L_, 0.3); R_ = _reverb(np.roll(R_, int(0.009 * SR)), 0.3)
+    out = np.stack([lp1(L_, 6500), lp1(R_, 6500)], axis=1)
+    pk = np.max(np.abs(out)); out = np.tanh(out / pk * 1.4) / np.tanh(1.4)
+    fi, fo = int(0.6 * SR), int(2.5 * SR)
+    out[:fi] *= np.linspace(0, 1, fi)[:, None]; out[-fo:] *= np.linspace(1, 0, fo)[:, None]
+    return out / np.max(np.abs(out)) * 0.55
+STYLES["tv"] = make_tv
+
+# Choix de Yohann (12/12/2026) : l'ambiance TV devient la musique de toutes les vidéos (la rotation est suspendue).
+ROTATION = ["tv"]
