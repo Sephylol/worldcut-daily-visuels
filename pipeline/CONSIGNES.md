@@ -1,5 +1,11 @@
 # Autopilote @worldcut_daily
 
+> **UNE SEULE PUBLICATION PAR JOUR (décision de Yohann, 12/12/2026)** : pour ménager le quota Indiepost (plan gratuit, 30 posts API/MCP par mois, chaque `create_post` compte, relances comprises), on ne publie plus qu'**une vidéo par jour** : **Le Journal de 18h00** en semaine (tâche « récap ») et **L'hebdo de 10h00** le week-end (tâche « chiffre »). Le Journal de 8h30, son rendu de 22h30, le Focus de 12h30 et la veille d'alerte sont **arrêtés** (tâches désactivées, ne pas les réactiver sans Yohann). Le Journal de 18h couvre toute la journée. Ce paragraphe prime sur la section Planning.
+> - Avant de publier : `list_posts` du jour ; s'il y a déjà une publication aujourd'hui, ne rien publier.
+> - Un seul `create_post` vers les 3 réseaux. Si un réseau échoue, **ne pas relancer automatiquement** (une relance coûte un post) : le signaler dans le résumé.
+> - Si Indiepost refuse pour quota atteint : ne pas réessayer, écrire « quota Indiepost épuisé » dans le résumé.
+> - Légende : prochain rendez-vous = « Le Journal demain à 18h » (« L'hebdo samedi à 10h » le vendredi, « Le Journal lundi à 18h » le dimanche).
+
 > **CARROUSELS EN PAUSE (décision de Yohann, 10/12/2026)** : ne publier AUCUN carrousel Instagram (Journal 9h et 18h30, Focus 13h, L'hebdo 10h30), ni via Indiepost ni autrement, jusqu'à nouvel ordre. Raison : Indiepost reçoit une erreur Instagram (subcode 2207085) alors que le carrousel est bien publié, puis il le renvoie : chaque carrousel sortait en double, ce qui ressemble à du spam pour Instagram. On continue à rendre et pousser les slides dans le dépôt, mais on ne crée pas le post. Les vidéos (Instagram Reel + TikTok + YouTube) continuent normalement. Dans le résumé de fin de run, écrire « carrousel non publié (pause) ».
 
 > **Démarrage de la nouvelle formule : le Journal du vendredi 11/12/2026 à 8h30, préparé et validé le jeudi 10/12 au soir.** Si ce fichier est lu par le run de l'après-midi du jeudi 10/12, faire encore l'ancien Flash de 18h (une info, `flash.json` classique).
