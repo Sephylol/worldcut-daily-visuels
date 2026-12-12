@@ -1,0 +1,94 @@
+{
+ "format": "journal",
+ "kicker": "L'hebdo",
+ "date": "Samedi 12 décembre 2026",
+ "hook": "Israël : fin de l'ère Netanyahou",
+ "accroche_dite": "En Israël, Benyamin Netanyahou a quitté le pouvoir. Voici L'hebdo de ce samedi, la semaine en une minute.",
+ "sommaire_dit": "Au sommaire : la grève d'Air France à Noël, Lecornu et la censure, la fin de l'ère Netanyahou, le record de Lens, GTA 6, et l'IA de Google face au Samu.",
+ "items": [
+  {
+   "rubrique": "Société",
+   "short": "Air France : grève à Noël",
+   "headline": "Air France et Transavia : grève appelée du 17 au 26 décembre",
+   "body": "Quatre syndicats de pilotes et d'hôtesses et stewards appellent à la grève pendant les fêtes. Ils refusent de perdre l'exonération d'impôt de leurs indemnités de fin de carrière. À Roissy et Orly, appel à la grève du 17 au 20.",
+   "phrases": [
+    "Vols de Noël menacés : pilotes et hôtesses d'Air France sont appelés à la grève du 17 au 26 décembre.",
+    "À Roissy et Orly, la CGT et FO appellent aussi à la grève du 17 au 20."
+   ],
+   "photos": [22635437, 18103084],
+   "source": "TourMaG / Ouest-France / franceinfo",
+   "source_title": "Air France - Transavia : préavis de grève pour Noël",
+   "url": "https://www.tourmag.com/Air-France-Transavia-des-syndicats-deposent-un-preavis-de-greve-pour-les-vacances-de-Noel-_a134386.html"
+  },
+  {
+   "rubrique": "Politique",
+   "short": "Lecornu échappe à la censure",
+   "headline": "Budget de la Sécu : 49.3, puis Lecornu échappe à la censure",
+   "body": "Mardi, Sébastien Lecornu a engagé sa responsabilité sur le budget de la Sécurité sociale. Vendredi, les deux motions de la gauche ont recueilli 125 et 172 voix, loin des 288 nécessaires : le RN ne les a pas votées.",
+   "phrases": [
+    "Le gouvernement Lecornu a survécu à deux motions de censure sur le budget de la Sécu.",
+    "Le RN ne les a pas votées, et le Premier ministre a aussitôt dégainé un nouveau 49.3."
+   ],
+   "photos": [119149666, 119149673],
+   "source": "franceinfo / AFP",
+   "source_title": "Le gouvernement Lecornu surmonte deux premières motions de censure",
+   "url": "https://www.franceinfo.fr/economie/budget/le-gouvernement-lecornu-surmonte-deux-premieres-motions-de-censure-sur-le-budget-de-la-securite-sociale-l-examen-se-poursuit_8324778.html"
+  },
+  {
+   "rubrique": "Monde",
+   "short": "Israël : Eisenkot remplace Netanyahou",
+   "headline": "Israël : Gadi Eisenkot investi, fin de l'ère Netanyahou",
+   "body": "La Knesset a accordé jeudi sa confiance à l'ancien général par 58 voix contre 50. Benyamin Netanyahou devient chef de l'opposition et appelle à manifester ce samedi soir à Tel-Aviv contre le nouveau gouvernement.",
+   "phrases": [
+    "Israël tourne la page Netanyahou : Gadi Eisenkot a été investi Premier ministre jeudi.",
+    "Devenu chef de l'opposition, Benyamin Netanyahou appelle à manifester ce samedi soir à Tel-Aviv."
+   ],
+   "photos": [120055197, 91192175],
+   "source": "RTS / franceinfo / AFP",
+   "source_title": "Israël : Gadi Eisenkot investi Premier ministre par la Knesset",
+   "url": "https://www.rts.ch/info/monde/2026/article/israel-gadi-eisenkot-investi-premier-ministre-par-la-knesset-29444565.html"
+  },
+  {
+   "rubrique": "Sport",
+   "short": "C1 : Lens écrase Bodo/Glimt 4-0",
+   "headline": "Ligue des champions : Lens signe sa plus large victoire",
+   "body": "4-0 contre Bodo/Glimt à Bollaert mercredi, le plus large succès de son histoire en C1, avec un doublé et 2 passes décisives de Florian Thauvin.",
+   "phrases": [
+    "Lens a écrasé Bodo Glimt 4 à 0, sa plus large victoire en Ligue des champions.",
+    "Florian Thauvin a signé un doublé et deux passes décisives."
+   ],
+   "photos": [143734215, 144150077],
+   "source": "franceinfo",
+   "source_title": "Le RC Lens signe le plus large succès de son histoire en C1",
+   "url": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/porte-par-un-immense-florian-thauvin-le-rc-lens-signe-contre-bodo-glimt-le-plus-large-succes-de-son-histoire-en-ligue-des-champions_8322330.html"
+  },
+  {
+   "rubrique": "Divertissement",
+   "short": "GTA VI sacré jeu de l'année",
+   "headline": "Game Awards : GTA VI sacré jeu de l'année avec 8 prix",
+   "body": "Jeudi soir à Los Angeles, GTA VI a remporté 8 prix sur 9 nominations, dont jeu de l'année. Avec 10 trophées au total, c'est le jeu le plus récompensé de l'histoire de la cérémonie.",
+   "phrases": [
+    "GTA 6 a été sacré jeu de l'année aux Game Awards, avec 8 prix sur 9 nominations.",
+    "Avec 10 trophées au total, c'est le jeu le plus récompensé de l'histoire de la cérémonie."
+   ],
+   "photos": [184296932, 127124746],
+   "source": "franceinfo / AFP, Variety",
+   "source_title": "« GTA VI » sacré jeu vidéo de l'année aux Game Awards",
+   "url": "https://www.franceinfo.fr/culture/jeux-video/gta-vi/gta-vi-sacre-jeu-video-de-l-annee-aux-game-awards-la-ceremonie-la-plus-prestigieuse-du-secteur_8324457.html"
+  },
+  {
+   "rubrique": "Vu sur le web",
+   "short": "L'IA de Google surcharge le Samu ?",
+   "headline": "L'IA de Google soupçonnée de saturer les centres du Samu",
+   "body": "Depuis l'été, les appels aux centres de régulation du Samu ont bondi de 5 à 25 %, sans raison médicale apparente. Selon des urgentistes interrogés par France Inter, l'IA de Google oriente vers le Samu lors de recherches santé.",
+   "phrases": [
+    "Sur le web, l'IA de Google est soupçonnée de saturer le Samu.",
+    "Selon des urgentistes, les appels ont bondi de 5 à 25 pour cent depuis l'été."
+   ],
+   "photos": [53155970],
+   "source": "franceinfo / France Inter",
+   "source_title": "L'IA de Google suspectée de surcharger le Samu",
+   "url": "https://www.franceinfo.fr/sante/hopital/info-radio-france-l-ia-de-google-suspecte-de-surcharger-les-centres-de-regulation-du-samu-les-appels-en-forte-hausse-sur-un-an_8323029.html"
+  }
+ ]
+}
