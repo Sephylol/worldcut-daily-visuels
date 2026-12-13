@@ -1,0 +1,106 @@
+{
+ "format": "journal",
+ "kicker": "Le Journal · 8h30",
+ "date": "Lundi 14 décembre 2026",
+ "hook": "Prime de Noël versée dès mardi",
+ "accroche_dite": "La prime de Noël arrive dès mardi pour 2,3 millions de foyers. Voici le Journal de ce lundi.",
+ "sommaire_dit": "Au sommaire : la prime de Noël, les Écologistes derrière Mélenchon, le drame en Serbie, Lou Jeanmonnot, Lee Majors, et les candidats parodiés par l'IA.",
+ "items": [
+  {
+   "rubrique": "Société",
+   "short": "Prime de Noël versée dès mardi",
+   "headline": "Prime de Noël : 2,3 millions de foyers payés à partir de mardi",
+   "body": "Versée automatiquement dès le 15 décembre aux bénéficiaires du RSA, de l'ASS et de l'AER. 152,45 euros pour une personne seule au RSA, 228,68 euros pour un couple sans enfant. Un montant inchangé depuis 1998.",
+   "phrases": [
+    "Elle est versée sans aucune démarche aux bénéficiaires du RSA et de deux autres allocations.",
+    "Une personne seule au RSA touchera 152,45 euros, un montant inchangé depuis 1998."
+   ],
+   "photos": [
+    179593414
+   ],
+   "source": "franceinfo",
+   "source_title": "La prime de Noël versée à partir de mardi",
+   "url": "https://www.franceinfo.fr/economie/faites-vous-partie-des-2-3-millions-de-foyers-qui-toucheront-la-prime-de-noel-a-partir-de-mardi_8324871.html"
+  },
+  {
+   "rubrique": "Politique",
+   "short": "Les Écologistes ralliés à Mélenchon",
+   "headline": "Présidentielle : les Écologistes votent à 67 % pour soutenir Mélenchon",
+   "body": "Les militants ont approuvé dimanche l'accord avec La France insoumise, avec 75 % de participation. Marine Tondelier quitte la course à l'Élysée. L'accord réserve 95 circonscriptions aux Écologistes pour les législatives.",
+   "phrases": [
+    "Présidentielle : les militants écologistes approuvent à 67 pour cent le ralliement à Jean-Luc Mélenchon.",
+    "Marine Tondelier quitte donc la course à l'Élysée."
+   ],
+   "photos": [
+    149212271,
+    149218378
+   ],
+   "source": "franceinfo avec AFP",
+   "source_title": "Les Écologistes approuvent à 67 % le ralliement à Mélenchon",
+   "url": "https://www.franceinfo.fr/elections/les-militants-des-ecologistes-approuvent-a-67-le-ralliement-a-jean-luc-melenchon-pour-la-presidentielle_8327481.html"
+  },
+  {
+   "rubrique": "Monde",
+   "short": "Serbie : 14 morts dans une explosion",
+   "headline": "Serbie : l'explosion d'une usine d'explosifs fait 14 morts",
+   "body": "L'usine, à une trentaine de kilomètres de Belgrade, a explosé dans la nuit de vendredi à samedi. Près de 1 800 blessés et des dizaines de maisons détruites. Le pays observe 3 jours de deuil national. Une enquête est ouverte.",
+   "phrases": [
+    "Serbie : l'explosion d'une usine d'explosifs près de Belgrade a fait 14 morts et près de 1 800 blessés.",
+    "Le pays observe 3 jours de deuil national, une enquête est ouverte."
+   ],
+   "source": "franceinfo",
+   "source_title": "Serbie : 14 morts après l'explosion d'une usine",
+   "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/un-nouveau-bilan-fait-etat-de-13-morts-apres-l-explosion-d-une-usine-en-serbie_8327559.html"
+  },
+  {
+   "rubrique": "Sport",
+   "short": "Biathlon : Lou Jeanmonnot s'impose",
+   "headline": "Biathlon : Lou Jeanmonnot remporte la mass start du Grand-Bornand",
+   "body": "Première victoire de la saison pour la tenante du gros globe de cristal, devant le public français, avec un tir parfait de 20 sur 20. Elle devance la Norvégienne Maren Kirkeeide et la Suissesse Amy Baserga.",
+   "phrases": [
+    "Biathlon : devant le public français, Lou Jeanmonnot remporte la mass start du Grand-Bornand.",
+    "Première victoire de la saison, avec un tir parfait de 20 sur 20."
+   ],
+   "photos": [
+    18451331,
+    121410065
+   ],
+   "source": "franceinfo",
+   "source_title": "Lou Jeanmonnot remporte la mass start du Grand-Bornand",
+   "url": "https://www.franceinfo.fr/sports/sports-d-hiver/biathlon/lou-jeanmonnot-remporte-la-mass-start-du-grand-bornand-en-coupe-du-monde-de-biathlon-sa-premiere-victoire-de-la-saison_8327502.html"
+  },
+  {
+   "rubrique": "Divertissement",
+   "short": "Lee Majors est mort à 87 ans",
+   "headline": "Lee Majors, « L'homme qui valait trois milliards », est mort à 87 ans",
+   "body": "L'acteur américain, Steve Austin dans la série culte à partir de 1973, puis cascadeur dans « L'homme qui tombe à pic », est mort samedi, a annoncé sa femme.",
+   "phrases": [
+    "L'acteur américain Lee Majors, héros de la série L'homme qui valait trois milliards, est mort à 87 ans.",
+    "Il était aussi le cascadeur de L'homme qui tombe à pic."
+   ],
+   "photos": [
+    88874919,
+    87686906
+   ],
+   "source": "franceinfo",
+   "source_title": "Lee Majors est mort à 87 ans",
+   "url": "https://www.franceinfo.fr/culture/cinema/l-acteur-americain-lee-majors-connu-pour-la-serie-l-homme-qui-valait-trois-milliards-est-mort-a-l-age-de-87-ans_8327769.html"
+  },
+  {
+   "rubrique": "Vu sur le web",
+   "short": "IA : les candidats parodiés en vidéo",
+   "headline": "Présidentielle : des vidéos parodiques générées par IA font des millions de vues",
+   "body": "Des dizaines de comptes mettent en scène les candidats dans des situations absurdes. Ces images sont fausses. Certains créateurs disent avoir été approchés par des équipes de campagne.",
+   "phrases": [
+    "Sur les réseaux, des vidéos parodiques générées par IA font des millions de vues avec les candidats.",
+    "Ces images sont fausses, et certains créateurs disent avoir été approchés par des équipes de campagne."
+   ],
+   "photos": [
+    129470457
+   ],
+   "source": "France 2",
+   "source_title": "Des vidéos générées par IA s'emparent de la campagne",
+   "url": "https://www.franceinfo.fr/elections/des-videos-generees-par-intelligence-artificielle-s-emparent-de-la-campagne-presidentielle_8328039.html"
+  }
+ ]
+}
