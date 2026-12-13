@@ -1,6 +1,6 @@
 # Veille « grosse actu » @worldcut_daily
 
-> **Priorité (13/12/2026)** : les textes des tâches planifiées parlent encore de Metricool ou d'Indiepost. C'est obsolète : tout passe par **Buffer** (pipeline/PUBLICATION.md), anti-doublon avec `list_posts`, `id` des posts Buffer dans le résumé.
+> **Priorité (13/12/2026)** : les textes des tâches planifiées parlent encore de Metricool ou d'Indiepost. C'est obsolète : tout passe par **Buffer** via `pipeline/buffer_wcd.py` (pipeline/PUBLICATION.md ; jamais le connecteur Buffer), anti-doublon avec `buffer_wcd.py posts`, `id` des posts Buffer dans le résumé.
 
 Demande de Yohann (8/12/2026) : même si le planning est fixé, quand un très gros sujet d'actualité tombe, on publie un **Flash en priorité**, hors planning, sur Instagram (Reel), TikTok et YouTube Shorts. Publié sans validation (Yohann, 6/12).
 
@@ -31,7 +31,7 @@ Ne déclenchent PAS une alerte : une annonce attendue, un fait divers local mêm
 Garde-fous anti-spam : 1 alerte maximum par passe, **2 maximum par jour**, et au moins 3 heures entre deux alertes (sauf événement d'une ampleur exceptionnelle, type attentat en France ou décès d'un chef d'État).
 
 ## 3. Anti-doublon
-- Buffer `list_posts` sur la journée (Europe/Paris) : posts programmés et publiés du jour. Lire les légendes.
+- `python3 -I pipeline/buffer_wcd.py posts <AAAA-MM-JJ>` sur la journée (Europe/Paris) : posts programmés et publiés du jour. Lire les légendes.
 - Dossiers du jour dans le dépôt : `<AAAA-MM-JJ>-*` (brief, flash, recap, chiffre, **alerte**). Lire les `hook` et `phrases`.
 - Si le sujet est déjà couvert : pas d'alerte. Si un Flash du planning est programmé dans les 60 minutes ET porte déjà sur ce sujet : pas d'alerte. Si un Flash du planning est programmé dans l'heure sur un AUTRE sujet, on publie quand même l'alerte (ne jamais modifier ni supprimer un post programmé).
 - Compter les alertes du jour : dossiers `<AAAA-MM-JJ>-alerte-*`.
@@ -43,7 +43,7 @@ Garde-fous anti-spam : 1 alerte maximum par passe, **2 maximum par jour**, et au
 - Rendu : `python3 -I pipeline/flash.py <dossier>/flash.json <dossier>/reel.mp4 <seed>`. Vérifier la planche et 2 images extraites. Puis `python3 -I pipeline/voix.py --verifier <dossier>/reel.mp4 <dossier>/flash.json` : publier seulement s'il affiche `OK`. Commit + push de `flash.json` et `reel.mp4` sur main, vérifier l'URL raw (200).
 
 ## 5. Publier tout de suite
-Via Buffer, procédure pipeline/PUBLICATION.md : envoyer `reel.mp4` (`upload_asset`), puis un `create_post` par chaîne WorldCut Daily avec `mode: "shareNow"` (instagram reel, tiktok, youtube short). Légende : 1re ligne = « 🔴 » + hook, puis 2-4 lignes, « Source : <médias> <liens complets> », « Suis @worldcut_daily pour l'actu en quelques secondes », 3-5 hashtags ciblés. Vérifier le statut de chaque post ; si un seul réseau échoue (souvent YouTube), ne pas insister et le signaler.
+Via Buffer, procédure pipeline/PUBLICATION.md : `python3 -I pipeline/buffer_wcd.py video <dossier> <heure> "🔴 <hook>" --maintenant` (légende dans `<dossier>/legende.txt`). Légende : 1re ligne = « 🔴 » + hook, puis 2-4 lignes, « Source : <médias> <liens complets> », « Suis @worldcut_daily pour l'actu en quelques secondes », 3-5 hashtags ciblés. Vérifier le statut de chaque post ; si un seul réseau échoue (souvent YouTube), ne pas insister et le signaler.
 
 ## 6. Résumé de fin de passe
 - Rien de majeur : une ligne (« Veille 14h : rien au-dessus du seuil ; sujet le plus fort vu : … »). Ne rien committer.
