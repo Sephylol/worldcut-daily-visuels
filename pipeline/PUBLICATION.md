@@ -6,7 +6,7 @@
 
 Décision de Yohann (8/12/2026) : Metricool (plan gratuit) refuse tout depuis le 8/12 à 12h30 (« You have reached your Metricool account limit »). **Toute publication passe désormais par Indiepost** (connecteur Indiepost MCP, outils `mcp__Indiepost_MCP__*`). Ne plus créer de post dans Metricool.
 
-Compte Indiepost : workspace « Default », comptes reliés Instagram @worldcut_daily, TikTok @worldcut_daily, YouTube @worldcut_daily. Fuseau : Europe/Paris (UTC+1 en hiver, UTC+2 en été). Plan gratuit : posts illimités, 4 comptes maximum, limite quotidienne d'API comptée par groupe de posts (un `create_post` vers 3 réseaux = 1).
+Compte Indiepost : workspace « Default », comptes reliés Instagram @worldcut_daily, TikTok @worldcut_daily, YouTube @worldcut_daily. Fuseau : Europe/Paris (UTC+1 en hiver, UTC+2 en été). Plan gratuit : 4 comptes maximum, **30 posts API/MCP par mois**, comptés par groupe de posts (un `create_post` vers 3 réseaux = 1 ; une relance = 1 de plus). D'où le rythme d'une publication par jour depuis le 12/12/2026 (voir CONSIGNES.md).
 
 ## 0. Vérifier le connecteur (à chaque run)
 `list_accounts` : le workspace doit lister instagram, tiktok et youtube connectés (username worldcut_daily). Si la liste est vide ou s'il manque un réseau : **ne rien publier ailleurs** (ni Metricool, ni autre outil), terminer le rendu et le push, et écrire dans le fil que le connecteur Indiepost n'est pas relié au bon compte (Yohann doit mettre dans le connecteur une clé API créée dans Indiepost > AI & API).
