@@ -1,9 +1,6 @@
 # Autopilote @worldcut_daily
 
-> **UNE SEULE PUBLICATION PAR JOUR (décision de Yohann, 12/12/2026, maintenue au passage sur Buffer le 13/12)** : on ne publie qu'**une vidéo par jour** : **Le Journal de 18h00** en semaine (tâche « récap ») et **L'hebdo de 10h00** le week-end (tâche « chiffre »). Le Journal de 8h30, son rendu de 22h30, le Focus de 12h30 et la veille d'alerte sont **arrêtés** (tâches désactivées, ne pas les réactiver sans Yohann). Le Journal de 18h couvre toute la journée. Ce paragraphe prime sur la section Planning. Ne PAS reprendre l'ancien rythme tout seul (ni au 1er janvier) : attendre la décision de Yohann.
-> - Avant de publier : `list_posts` du jour ; s'il y a déjà une publication aujourd'hui, ne rien publier.
-> - Un `create_post` Buffer par chaîne WorldCut Daily (Instagram, TikTok, YouTube), à la même heure. Si une chaîne échoue, la relancer une seule fois, puis le signaler dans le résumé.
-> - Légende : prochain rendez-vous = « Le Journal demain à 18h » (« L'hebdo samedi à 10h » le vendredi, « Le Journal lundi à 18h » le dimanche).
+> **RYTHME COMPLET RÉTABLI (Yohann, 13/12/2026)** : la règle d'une publication par jour (12/12) est levée avec le passage sur Buffer. Planning normal : Journal 8h30 (validé par Yohann la veille vers 22h30), Focus 12h30, Journal 18h en semaine, L'hebdo 10h le week-end, veille d'alerte toutes les 3 h.
 
 > **CARROUSELS EN PAUSE (décision de Yohann, 10/12/2026)** : ne publier AUCUN carrousel Instagram (Journal 9h et 18h30, Focus 13h, L'hebdo 10h30), ni via Buffer ni autrement, jusqu'à nouvel ordre de Yohann. Raison d'origine : Indiepost publiait chaque carrousel en double (erreur Instagram 2207085) ; Buffer gère les carrousels, mais on ne les reprend que sur décision de Yohann. On continue à rendre et pousser les slides dans le dépôt, mais on ne crée pas le post. Les vidéos (Instagram Reel + TikTok + YouTube) continuent normalement. Dans le résumé de fin de run, écrire « carrousel non publié (pause) ».
 
