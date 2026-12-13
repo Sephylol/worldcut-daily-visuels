@@ -1,43 +1,42 @@
-# Publication via Indiepost (à partir du 8/12/2026)
+# Publication via Buffer (à partir du 13/12/2026)
 
-> **CARROUSELS EN PAUSE (décision de Yohann, 10/12/2026)** : ne publier AUCUN carrousel Instagram (brief 8h30, récap 18h30, chiffre 10h30), ni via Indiepost ni autrement, jusqu'à nouvel ordre. Raison : Indiepost reçoit une erreur Instagram (subcode 2207085) alors que le carrousel est bien publié, puis il le renvoie : chaque carrousel sortait en double, ce qui ressemble à du spam pour Instagram. On continue à rédiger et pousser les slides dans le dépôt (le brief et le récap servent à choisir les sujets des Flash), mais on ne crée pas le post. Les Flash vidéo (Instagram Reel + TikTok + YouTube) continuent normalement. Dans le résumé de fin de run, écrire « carrousel non publié (pause) ».
+> **Décision de Yohann (13/12/2026)** : toute la publication passe par **Buffer** (connecteur Buffer, outils `mcp__Buffer__*`). **Indiepost et Metricool ne sont plus utilisés** : ne plus y créer, modifier ni supprimer de post. Les textes des tâches planifiées qui parlent de Metricool ou d'Indiepost sont obsolètes : ce fichier prime.
 
-> **Priorité (8/12/2026)** : les textes des tâches planifiées parlent encore de Metricool, `getScheduledPosts` et `plannerUrl`. C'est obsolète : Metricool n'est plus utilisé. Ces fichiers priment : publier via Indiepost (pipeline/PUBLICATION.md), vérifier les doublons avec `list_posts`, donner les `postGroupId` dans le résumé.
+> **CARROUSELS EN PAUSE (décision de Yohann, 10/12/2026)** : ne publier AUCUN carrousel Instagram jusqu'à nouvel ordre de Yohann. La pause venait d'un bug Indiepost (carrousels publiés en double) ; Buffer gère les carrousels, mais on ne les reprend que sur décision de Yohann. On continue à rendre et pousser les slides dans le dépôt. Dans le résumé de fin de run, écrire « carrousel non publié (pause) ».
 
-Décision de Yohann (8/12/2026) : Metricool (plan gratuit) refuse tout depuis le 8/12 à 12h30 (« You have reached your Metricool account limit »). **Toute publication passe désormais par Indiepost** (connecteur Indiepost MCP, outils `mcp__Indiepost_MCP__*`). Ne plus créer de post dans Metricool.
+Compte Buffer : organisation « My organization » (`organizationId` 6b114b61b22a5bc8aa06b173), fuseau Europe/Paris (UTC+1 en hiver, UTC+2 en été). Plan gratuit : 3 chaînes maximum, 10 posts programmés à l'avance. Pas de quota mensuel de publication. Un post Buffer = une chaîne : une vidéo vers 3 réseaux = 3 `create_post`.
 
-Compte Indiepost : workspace « Default », comptes reliés Instagram @worldcut_daily, TikTok @worldcut_daily, YouTube @worldcut_daily. Fuseau : Europe/Paris (UTC+1 en hiver, UTC+2 en été). Plan gratuit : 4 comptes maximum, **30 posts API/MCP par mois**, comptés par groupe de posts (un `create_post` vers 3 réseaux = 1 ; une relance = 1 de plus). D'où le rythme d'une publication par jour depuis le 12/12/2026 (voir CONSIGNES.md).
+## 0. Vérifier les chaînes (à chaque run)
+`list_channels` avec l'`organizationId` ci-dessus. Il faut **trois chaînes WorldCut Daily** connectées (`isDisconnected: false`) : `instagram` (@worldcut_daily), `tiktok` (WORLDCUT DAILY / worldcut_daily) et `youtube` (WorldCut Daily). Reconnaître chaque chaîne à son `service` ET à son nom (contient « worldcut »). Ne jamais deviner un `channelId` : reprendre ceux renvoyés par `list_channels`.
 
-## 0. Vérifier le connecteur (à chaque run)
-`list_accounts` : le workspace doit lister instagram, tiktok et youtube connectés (username worldcut_daily). Si la liste est vide ou s'il manque un réseau : **ne rien publier ailleurs** (ni Metricool, ni autre outil), terminer le rendu et le push, et écrire dans le fil que le connecteur Indiepost n'est pas relié au bon compte (Yohann doit mettre dans le connecteur une clé API créée dans Indiepost > AI & API).
+**Ne JAMAIS publier sur une chaîne qui n'est pas WorldCut Daily** (par exemple « Retiens Ce Nom » / retienscenom, vyral452, VYRALCLUB : autres projets de Yohann, ne pas y toucher). S'il manque une chaîne WorldCut Daily : publier sur celles qui sont présentes, ne rien publier ailleurs (ni Indiepost, ni Metricool), et écrire dans le fil quelle chaîne manque (Yohann doit la relier dans Buffer). Si aucune n'est présente : terminer le rendu et le push, et le signaler.
 
-## 1. Envoyer un fichier (vidéo ou image) dans la médiathèque
-Pour chaque fichier, dans l'ordre :
-1. `init_media_upload` avec `filename`, `mimeType` (`video/mp4` ou `image/png`) et `size` = taille exacte en octets (`stat -c %s <fichier>`).
-2. Envoyer les octets depuis le shell, dans les 10 minutes :
-   `curl -sS --fail -X PUT -H "Content-Type: <mimeType>" --upload-file <fichier> "<upload.url>"`
-   (l'hôte `*.r2.cloudflarestorage.com` est joignable ; `www.indiepost.app` ne l'est pas depuis le shell, tout le reste passe par le connecteur).
-3. `confirm_media_upload` avec le `mediaId`.
-Si le résultat de `init_media_upload` dit `"duplicate": true`, le fichier est déjà dans la médiathèque : réutiliser le `mediaId` sans renvoyer.
+## 1. Envoyer la vidéo (ou les images) dans Buffer
+Le dépôt est public : passer par l'URL raw, après le push sur main (vérifier qu'elle répond 200).
+- `upload_asset` avec `organizationId`, `url` = `https://raw.githubusercontent.com/Sephylol/worldcut-daily-visuels/main/<dossier>/reel.mp4` et `name` = `<dossier>.mp4`.
+- Si le statut est `processing`, rappeler `list_assets` avec l'`id` toutes les ~20 s jusqu'à `ready` (`failed` : renvoyer une fois).
+- Un seul envoi par fichier : le même `id` sert pour les 3 chaînes.
+- Solution de secours si l'URL ne passe pas : `upload_asset` avec `file` = `{name, size}` (`stat -c %s <fichier>`), puis `curl --fail-with-body -X PUT --data-binary "@<fichier>" "<upload.url>"`.
 
-## 2. Créer le post
-`create_post` avec `workspaceId` du §0, `caption`, `mediaIds`, `platforms`, et `scheduledAt` = heure du créneau en ISO avec décalage (ex. `2026-12-09T08:00:00+01:00`), ou `when: "now"` (publication sous ~5 min). Toujours passer un `idempotencyKey` stable, ex. `wcd-2026-12-09-flash-0800`, pour qu'une relance ne crée pas de doublon.
+## 2. Créer les posts
+Trois `create_post`, un par chaîne, avec `schedulingType: "automatic"`, `mode: "customScheduled"` et `dueAt` = heure du créneau avec décalage (ex. `2026-12-14T18:00:00+01:00`, toujours dans le futur : si l'heure est passée, programmer 10 min plus tard). Pour une alerte (VEILLE.md) : `mode: "shareNow"` sans `dueAt`.
+`assets` = `[{"video": {"id": "<id>"}}]`. `text` = légende complète (1re ligne = le hook ; le reste selon CONSIGNES.md étape 8 ; « Suis @worldcut_daily pour l'actu en quelques secondes » ; 3 à 5 hashtags).
 
-- **Vidéo (Journal, Focus, L'hebdo)** : un seul post vers les 3 réseaux. `idempotencyKey` = `wcd-<AAAA-MM-JJ>-<format>-<HHMM>`.
-  - `platforms`: `["instagram","tiktok","youtube"]`
-  - `caption` = légende Instagram complète (1re ligne = le hook ; 2-4 lignes de résumé ; « Source : <média> <lien complet> » ; « Suis @worldcut_daily pour l'actu en quelques secondes » ; 3 à 5 hashtags ciblés). Elle sert aussi de texte TikTok et de description YouTube.
-  - `instagram`: `{"format":"reel"}`
-  - `tiktok`: `{"privacyLevel":"PUBLIC_TO_EVERYONE","title":"<hook>","allowComment":true,"allowDuet":true,"allowStitch":true}`
-  - `youtube`: `{"format":"short","title":"<hook ≤ 90 car.> #shorts","privacyStatus":"public","madeForKids":false}`
-- **Carrousel (Journal, Focus, L'hebdo)** : Instagram seul.
-  - `platforms`: `["instagram"]`, `instagram`: `{"format":"post"}`, `mediaIds` = les PNG dans l'ordre (01, 02, …), `caption` = legende.txt.
-- **Alerte (VEILLE.md)** : comme un Flash, avec `when: "now"` et une légende qui commence par « 🔴 ».
+- **Instagram** : `metadata.instagram` = `{"type": "reel", "shouldShareToFeed": true}`.
+- **TikTok** : `metadata.tiktok` = `{"title": "<hook>"}`.
+- **YouTube** : `metadata.youtube` = `{"type": "short", "title": "<hook ≤ 90 car.> #shorts", "categoryId": "25", "privacy": "public", "madeForKids": false}` (25 = Actualités et politique).
+- **Carrousel** (en pause, voir plus haut) : Instagram seul, `assets` = les PNG dans l'ordre (`{"image": {"id": ..., "metadata": {"altText": "<titre de la slide>"}}}`), `metadata.instagram` = `{"type": "post", "shouldShareToFeed": true}`.
 
-Ensuite `get_post` avec le `postGroupId` : chaque réseau doit être `pending`/`scheduled` (ou `posted`). Si un réseau est en erreur, le signaler dans le fil ; si c'est YouTube seul, ne pas insister.
+Noter l'`id` de chaque post créé. Si une chaîne refuse, relancer une fois ce post seul (pas les autres). Si elle refuse encore, le signaler dans le fil ; si c'est YouTube seul, ne pas insister.
 
 ## 3. Anti-doublon
-Avant de créer : `list_posts` avec `from`/`to` = début et fin de la journée (Europe/Paris). La liste montre les posts programmés et publiés du jour. Ne pas recréer un créneau déjà présent (même heure, même format). Compléter avec les dossiers `<AAAA-MM-JJ>-*` du dépôt.
-Ne jamais supprimer (`delete_post`) un post qu'on n'a pas créé dans le run.
+Avant de créer : `list_posts` avec `organizationId`, les `channelIds` WorldCut Daily, `dueAt` = début et fin de la journée (Europe/Paris), `status` = `["scheduled","sending","sent","error"]`. Ne pas recréer un créneau déjà présent sur une chaîne (même heure, même format). Compléter avec les dossiers `<AAAA-MM-JJ>-*` du dépôt.
+Ne jamais modifier ni supprimer (`delete_post`) un post qu'on n'a pas créé dans le run.
+
+## 4. Résumé
+Donner, pour chaque réseau, l'`id` du post Buffer, l'heure programmée et son statut (`scheduled`, `sent` ou l'erreur).
 
 ## Historique
-- Jusqu'au 8/12/2026 à 12h : Metricool (blogId 8562142). Les posts Metricool du 8/12 à 18h et 18h30 ont été passés en brouillon et refaits dans Indiepost.
+- 4/12 au 8/12/2026 12h : Metricool (blogId 8562142), abandonné (limite du plan gratuit).
+- 8/12 au 13/12/2026 : Indiepost, abandonné (30 posts API par mois sur le plan gratuit, carrousels en double).
+- Depuis le 13/12/2026 : Buffer.
