@@ -1,0 +1,94 @@
+{
+ "format": "journal",
+ "kicker": "L'hebdo",
+ "date": "Dimanche 13 décembre 2026",
+ "hook": "Shana Mendes sacrée Miss France 2027",
+ "accroche_dite": "Shana Mendes, Miss Nord-Pas-de-Calais, est la nouvelle Miss France. Voici L'hebdo de ce dimanche, le week-end en une minute.",
+ "sommaire_dit": "Au sommaire : la grève de Noël levée chez Air France, Lisnard à Lyon, la Belgique sans Premier ministre, le derby parisien, Miss France, et Bercy piraté.",
+ "items": [
+  {
+   "rubrique": "Société",
+   "short": "Air France : grève de Noël levée",
+   "headline": "Air France : les pilotes lèvent leur préavis de grève de Noël",
+   "body": "Le Syndicat des pilotes d'Air France renonce à la grève prévue du 17 au 26 décembre. Le budget adopté vendredi à l'Assemblée maintient l'ancien régime d'impôt sur leurs indemnités de fin de carrière.",
+   "phrases": [
+    "Bonne nouvelle pour les vacances : les pilotes d'Air France lèvent leur préavis de grève de Noël.",
+    "Le budget voté vendredi maintient l'ancien régime d'impôt sur leurs indemnités de fin de carrière."
+   ],
+   "photos": [22635437, 18103084],
+   "source": "franceinfo",
+   "source_title": "Les pilotes d'Air France lèvent leur préavis de grève de Noël",
+   "url": "https://www.franceinfo.fr/france/14-juillet/les-pilotes-d-air-france-levent-leur-preavis-de-greve-de-noel-apres-l-abandon-de-la-fiscalisation-des-indemnites-de-fin-de-carriere_8326998.html"
+  },
+  {
+   "rubrique": "Politique",
+   "short": "Lisnard en meeting à Lyon",
+   "headline": "Présidentielle : David Lisnard tient son premier grand meeting à Lyon",
+   "body": "Plus de 10 000 personnes sont attendues ce dimanche à Lyon pour le premier grand meeting du candidat de la droite libérale, qui veut confirmer sa percée dans les sondages.",
+   "phrases": [
+    "Présidentielle : David Lisnard tient ce dimanche à Lyon son premier grand meeting.",
+    "Plus de 10 000 personnes sont attendues pour le candidat de la droite libérale."
+   ],
+   "photos": [60540205, 81703290],
+   "source": "franceinfo",
+   "source_title": "À Lyon, David Lisnard veut confirmer son envolée à droite",
+   "url": "https://www.franceinfo.fr/politique/david-lisnard/ca-peut-devenir-un-bulldozer-a-lyon-david-lisnard-veut-confirmer-son-envolee-a-droite_8327031.html"
+  },
+  {
+   "rubrique": "Monde",
+   "short": "Belgique : De Wever démissionne",
+   "headline": "Belgique : le roi accepte la démission du Premier ministre",
+   "body": "Le roi Philippe a accepté samedi la démission de Bart De Wever, faute d'accord sur le budget entre les 5 partis de sa coalition. En jeu : un effort de 10 milliards d'euros d'ici 2029.",
+   "phrases": [
+    "Belgique en crise : le roi Philippe a accepté la démission du Premier ministre Bart De Wever.",
+    "Sa coalition de 5 partis n'a pas trouvé d'accord sur le budget."
+   ],
+   "photos": [116531967, 62010029],
+   "source": "franceinfo",
+   "source_title": "En Belgique, le roi Philippe a accepté la démission de Bart De Wever",
+   "url": "https://www.franceinfo.fr/monde/europe/belgique/en-belgique-le-roi-philippe-a-accepte-la-demission-du-premier-ministre-bart-de-wever-apres-l-echec-de-discussions-budgetaires-plongeant-le-pays-dans-la-crise_8326737.html"
+  },
+  {
+   "rubrique": "Sport",
+   "short": "Derby : le PSG bat le Paris FC 2-0",
+   "headline": "Ligue 1 : le PSG remporte le derby contre le Paris FC",
+   "body": "2-0 samedi, sur un penalty de Vitinha et un but de Quentin Ndjantou. 11e victoire de suite en championnat pour le leader, qui compte 11 points d'avance sur Marseille.",
+   "phrases": [
+    "Le PSG a remporté le derby face au Paris FC, 2 à 0.",
+    "Onzième victoire de suite en Ligue 1 : Paris compte 11 points d'avance sur Marseille."
+   ],
+   "photos": [55564841],
+   "source": "franceinfo",
+   "source_title": "Le PSG étouffe son voisin le Paris FC",
+   "url": "https://www.franceinfo.fr/sports/foot/ligue-1/le-psg-etouffe-son-voisin-le-paris-fc-et-assoit-sa-domination-sur-la-ligue-1_8326983.html"
+  },
+  {
+   "rubrique": "Divertissement",
+   "short": "Shana Mendes, Miss France 2027",
+   "headline": "Miss France 2027 : Shana Mendes, Miss Nord-Pas-de-Calais, sacrée",
+   "body": "À 19 ans, elle a été couronnée à Poitiers. C'est la 5e Miss Nord-Pas-de-Calais sacrée lors des 12 dernières éditions, après Ève Gilles, Maëva Coucke, Iris Mittenaere et Camille Cerf.",
+   "phrases": [
+    "Shana Mendes, 19 ans, Miss Nord-Pas-de-Calais, a été élue Miss France 2027 à Poitiers.",
+    "Cinquième Miss de sa région couronnée en 12 éditions."
+   ],
+   "photos": [25041701, 34218280],
+   "source": "franceinfo",
+   "source_title": "Shana Mendes, Miss Nord-Pas-de-Calais, devient Miss France 2027",
+   "url": "https://www.franceinfo.fr/culture/tv/miss-france/shana-mendes-miss-nord-pas-de-calais-devient-miss-france-2027-a-19-ans_8327370.html"
+  },
+  {
+   "rubrique": "Vu sur le web",
+   "short": "Bercy de nouveau cyberattaqué",
+   "headline": "Cyberattaque : le ministère de l'Économie de nouveau visé",
+   "body": "Cette fois, c'est la direction générale du Trésor : une faille critique d'un logiciel Microsoft a été exploitée dans la nuit du 9 au 10 décembre. Des services ont été coupés par précaution.",
+   "phrases": [
+    "Nouvelle cyberattaque contre le ministère de l'Économie, cette fois à la direction du Trésor.",
+    "Une faille d'un logiciel Microsoft a été exploitée, des services ont été coupés par précaution."
+   ],
+   "photos": [71120720, 71120717],
+   "source": "franceinfo",
+   "source_title": "Le ministère de l'Économie de nouveau victime d'une cyberattaque",
+   "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-economie-de-nouveau-victime-d-une-cyberattaque-cette-fois-a-la-direction-generale-du-tresor_8326923.html"
+  }
+ ]
+}
