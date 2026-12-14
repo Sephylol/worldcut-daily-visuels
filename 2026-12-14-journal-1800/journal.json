@@ -1,0 +1,103 @@
+{
+ "format": "journal",
+ "kicker": "Le Journal · 18h",
+ "date": "Lundi 14 décembre 2026",
+ "hook": "Omar Sy condamné à 1 000 euros d'amende",
+ "accroche_dite": "Omar Sy condamné à 1 000 euros d'amende pour outrage. Voici le Journal de ce lundi soir.",
+ "sommaire_dit": "Au sommaire : la fin du ticket de métro, le budget de la Sécu, le séisme en Chine, Regragui à Rennes, Omar Sy, et les réseaux sociaux avant 15 ans.",
+ "items": [
+  {
+   "rubrique": "Société",
+   "short": "Fin du ticket de métro en carton",
+   "headline": "Paris : le ticket de métro en carton disparaît après plus d'un siècle",
+   "body": "Ce lundi était le dernier jour pour l'utiliser dans le métro parisien. Place au passe Navigo Easy, vendu 2 euros. Les tickets restants peuvent être échangés en guichet RATP ou SNCF jusqu'au 14 janvier 2027.",
+   "phrases": [
+    "Le ticket de métro en carton, c'est fini à Paris, après plus d'un siècle.",
+    "Ce lundi était son dernier jour : place au passe Navigo Easy, vendu 2 euros."
+   ],
+   "source": "franceinfo",
+   "source_title": "Le ticket de métro en papier disparaît à Paris",
+   "url": "https://www.franceinfo.fr/economie/transports/le-ticket-de-metro-en-papier-disparait-a-paris-apres-un-plus-d-un-siecle-d-existence_8328555.html"
+  },
+  {
+   "rubrique": "Politique",
+   "short": "Budget de la Sécu : censure rejetée",
+   "headline": "Budget de la Sécu : la censure échoue, la partie recettes adoptée",
+   "body": "Les 2 motions de la gauche ont obtenu 172 et 130 voix, loin des 288 nécessaires. Le texte réindexe les pensions sur l'inflation. Sébastien Lecornu a ensuite engagé le 49.3 sur la partie dépenses.",
+   "phrases": [
+    "Le gouvernement Lecornu échappe encore à la censure sur le budget de la Sécu.",
+    "Les motions de la gauche ont obtenu 172 et 130 voix, loin des 288 nécessaires."
+   ],
+   "photos": [
+    119149666,
+    119149673
+   ],
+   "source": "franceinfo avec AFP",
+   "source_title": "Budget de la Sécu : la partie recettes adoptée",
+   "url": "https://www.franceinfo.fr/economie/budget/la-partie-recettes-du-budget-de-la-secu-adoptee-a-l-assemblee-apres-le-rejet-de-deux-nouvelles-motions-de-censure_8328660.html"
+  },
+  {
+   "rubrique": "Monde",
+   "short": "Chine : un séisme fait 61 morts",
+   "headline": "Chine : un séisme de magnitude 5,8 fait 61 morts dans le Gansu",
+   "body": "Le tremblement de terre a frappé tôt lundi la province du Gansu, dans le nord-ouest du pays, et fait aussi une centaine de blessés, selon l'agence d'État Chine nouvelle. Les secours interviennent dans la neige et le froid.",
+   "phrases": [
+    "Un séisme de magnitude 5,8 a fait 61 morts dans le nord-ouest de la Chine.",
+    "On compte aussi une centaine de blessés dans la province du Gansu."
+   ],
+   "source": "Le Monde avec AFP",
+   "source_title": "Séisme de magnitude 5,8 en Chine : 61 morts",
+   "url": "https://www.lemonde.fr/international/article/2026/12/14/un-seisme-de-magnitude-5-8-fait-au-moins-39-morts-dans-le-nord-ouest-de-la-chine_6821500_3210.html"
+  },
+  {
+   "rubrique": "Sport",
+   "short": "Regragui nommé entraîneur de Rennes",
+   "headline": "Foot : Walid Regragui, ex-sélectionneur du Maroc, prend Rennes",
+   "body": "Il succède à l'intérimaire Sébastien Tambouret. En 2022, il avait mené le Maroc en demi-finale du Mondial, une première pour une sélection africaine. Olivier Cloarec quitte Toulouse pour présider le club breton.",
+   "phrases": [
+    "Walid Regragui devient l'entraîneur du Stade Rennais.",
+    "L'ancien sélectionneur avait mené le Maroc en demi-finale du Mondial 2022."
+   ],
+   "photos": [
+    114415213,
+    89412169
+   ],
+   "source": "franceinfo",
+   "source_title": "Walid Regragui nommé entraîneur du Stade Rennais",
+   "url": "https://www.franceinfo.fr/sports/foot/walid-regragui-l-ancien-selectionneur-du-maroc-nomme-entraineur-du-stade-rennais_8328492.html"
+  },
+  {
+   "rubrique": "Divertissement",
+   "short": "Omar Sy condamné à 1 000 € d'amende",
+   "headline": "Omar Sy condamné à 1 000 euros d'amende pour outrage",
+   "body": "En mai 2025, gare de Lyon, l'acteur de Lupin s'était emporté contre un contrôleur SNCF qui lui demandait de museler son chien. Le tribunal le relaxe des menaces et violences. Le parquet avait requis 3 mois avec sursis.",
+   "phrases": [
+    "Omar Sy est condamné à 1 000 euros d'amende pour outrage à un contrôleur SNCF.",
+    "L'acteur de Lupin est relaxé des faits de menaces et de violences."
+   ],
+   "photos": [
+    25731765,
+    147167263
+   ],
+   "source": "Le Parisien",
+   "source_title": "Omar Sy condamné à 1 000 euros d'amende",
+   "url": "https://www.leparisien.fr/faits-divers/omar-sy-condamne-a-1-000-euros-damende-pour-outrage-contre-un-controleur-sncf-14-12-2026-B4UKDJHRVZDEJIND3WGJS4RWM4.php"
+  },
+  {
+   "rubrique": "Vu sur le web",
+   "short": "Réseaux avant 15 ans : feu vert",
+   "headline": "Bruxelles laisse la France interdire les réseaux avant 15 ans",
+   "body": "Depuis octobre, l'UE gèle les lois nationales de ce type, mais pas le texte français, déposé avant. « Aucun report n'est requis », dit la Commission. Il prévoit des dérogations entre 13 et 15 ans avec l'accord des parents.",
+   "phrases": [
+    "Bruxelles laisse la France interdire les réseaux sociaux aux moins de 15 ans.",
+    "Le texte prévoit des exceptions entre 13 et 15 ans, avec l'accord des parents."
+   ],
+   "photos": [
+    53155970
+   ],
+   "source": "franceinfo avec AFP",
+   "source_title": "Bruxelles laisse la France interdire les réseaux aux moins de 15 ans",
+   "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/la-commission-europeenne-laisse-la-voie-libre-a-la-france-pour-interdire-les-reseaux-sociaux-aux-moins-de-15-ans_8328723.html"
+  }
+ ]
+}
