@@ -1,0 +1,91 @@
+{
+ "format": "journal",
+ "kicker": "Le Journal · 8h30",
+ "date": "Mardi 15 décembre 2026",
+ "hook": "Les futurs billets en euros dévoilés",
+ "accroche_dite": "Martin-pêcheur et cigogne : les futurs billets en euros sont dévoilés. Voici le Journal de ce mardi.",
+ "sommaire_dit": "Au sommaire : le Zoladex déremboursé, Attal sans primaire, Poutine au G20, Vasseur quitte Ferrari, les Victoires de la musique, et les nouveaux billets.",
+ "items": [
+  {
+   "rubrique": "Société",
+   "short": "Zoladex déremboursé dès ce mardi",
+   "headline": "Le Zoladex, traitement contre certains cancers, n'est plus remboursé",
+   "body": "Prescrit contre des cancers du sein et de la prostate, il sort ce mardi de la liste des médicaments remboursés, à la demande d'AstraZeneca. En 2025, 8 309 patients en ont bénéficié. La HAS juge qu'il existe des alternatives aussi efficaces.",
+   "phrases": [
+    "Dès ce mardi, le Zoladex, prescrit contre certains cancers du sein et de la prostate, n'est plus remboursé.",
+    "En 2025, 8 309 patients en ont bénéficié ; des alternatives remboursées existent."
+   ],
+   "source": "franceinfo",
+   "source_title": "Le Zoladex déremboursé à partir de mardi",
+   "url": "https://www.franceinfo.fr/sante/cancer/j-ai-construit-mon-quotidien-autour-du-zoladex-un-medicament-contre-les-cancers-du-sein-et-de-la-prostate-derembourse-a-partir-de-mardi_8328777.html"
+  },
+  {
+   "rubrique": "Politique",
+   "short": "Pas de primaire, Attal maintenu",
+   "headline": "Présidentielle : pas de primaire à droite et au centre, Attal reste candidat",
+   "body": "Après les refus répétés d'Édouard Philippe, Gabriel Attal prend acte dans Le Figaro qu'il n'y aura pas de primaire. Le candidat Renaissance dit avoir « toutes les raisons » de se battre « jusqu'au bout ». Premier tour prévu le 18 avril 2027.",
+   "phrases": [
+    "Il n'y aura pas de primaire de la droite et du centre pour la présidentielle.",
+    "Gabriel Attal en prend acte et maintient sa candidature jusqu'au bout."
+   ],
+   "source": "franceinfo",
+   "source_title": "Gabriel Attal acte l'impossibilité d'une primaire",
+   "url": "https://www.franceinfo.fr/elections/presidentielle-en-meeting-en-martinique-jean-luc-melenchon-accuse-david-lisnard-de-vouloir-saccager-la-securite-sociale_8328261.html"
+  },
+  {
+   "rubrique": "Monde",
+   "short": "Poutine défend sa guerre au G20",
+   "headline": "Au G20 de Miami, Poutine défend sa guerre, les Occidentaux le pressent d'arrêter",
+   "body": "En visioconférence, le président russe a justifié son offensive en Ukraine. Emmanuel Macron lui a répondu que la levée des sanctions passait par la fin de la guerre. Volodymyr Zelensky n'était pas invité au sommet.",
+   "phrases": [
+    "Au sommet du G20 à Miami, Vladimir Poutine a défendu sa guerre en Ukraine, en visioconférence.",
+    "Emmanuel Macron lui a répondu que la levée des sanctions passait par la fin de la guerre."
+   ],
+   "source": "franceinfo avec AFP",
+   "source_title": "Au G20, Poutine défend son offensive contre l'Ukraine",
+   "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/vladimir-poutine-defend-son-offensive-militaire-contre-l-ukraine-devant-le-g20-plusieurs-dirigeants-occidentaux-l-appellent-a-mettre-fin-au-conflit_8329305.html"
+  },
+  {
+   "rubrique": "Sport",
+   "short": "F1 : Vasseur quitte Ferrari",
+   "headline": "F1 : Frédéric Vasseur quitte la direction de Ferrari",
+   "body": "Le Français, patron de la Scuderia depuis 2023, part avec effet immédiat « pour raisons personnelles », après une saison marquée par les tensions entre Hamilton et Leclerc. Ferrari veut nommer son successeur avant la saison 2027.",
+   "phrases": [
+    "Formule 1 : le Français Frédéric Vasseur quitte la direction de Ferrari, avec effet immédiat.",
+    "Le patron de la Scuderia depuis 2023 invoque des raisons personnelles."
+   ],
+   "photos": [3384551, 152350964],
+   "source": "L'Équipe, AP",
+   "source_title": "Pourquoi Frédéric Vasseur quitte Ferrari",
+   "url": "https://www.lequipe.fr/Formule-1/Article/Pourquoi-frederic-vasseur-quitte-ferrari/1750856"
+  },
+  {
+   "rubrique": "Divertissement",
+   "short": "Victoires de la musique : les nommés",
+   "headline": "Victoires de la musique : Vianney, Adèle Castillon, Lavilliers parmi les nommés",
+   "body": "La 42e cérémonie aura lieu le 12 février à la Seine Musicale. Julien Clerc recevra une Victoire d'honneur, Renaud une Victoire spéciale pour ses 50 ans de carrière. Michel Polnareff sera président d'honneur.",
+   "phrases": [
+    "Vianney, Adèle Castillon et Bernard Lavilliers sont nommés aux Victoires de la musique.",
+    "Julien Clerc recevra une Victoire d'honneur, le 12 février à la Seine Musicale."
+   ],
+   "photos": [189866582, 83216721],
+   "source": "franceinfo",
+   "source_title": "Les nommés de la 42e édition des Victoires de la musique",
+   "url": "https://www.franceinfo.fr/culture/musique/victoires-de-la-musique/bernard-lavilliers-vianney-suzane-adele-castillon-parmi-les-nommes-de-la-42e-edition-des-victoires-de-la-musique-julien-clerc-recevra-une-victoire-d-honneur_8329191.html"
+  },
+  {
+   "rubrique": "Vu sur le web",
+   "short": "Billets en euros : le nouveau look",
+   "headline": "Oiseaux et rivières : la BCE dévoile les futurs billets en euros",
+   "body": "Martin-pêcheur, cigogne blanche, fou de Bassan : le design a été choisi après une consultation en ligne à laquelle plus de 10 millions d'Européens ont participé. Ces billets arriveront au début des années 2030.",
+   "phrases": [
+    "Martin-pêcheur, cigogne blanche : la BCE a dévoilé les futurs billets en euros.",
+    "Plus de 10 millions d'Européens avaient voté en ligne ; ils arriveront au début des années 2030."
+   ],
+   "photos": [29351592, 112511565],
+   "source": "franceinfo",
+   "source_title": "Découvrez les futurs billets en euros",
+   "url": "https://www.franceinfo.fr/economie/votre-argent/des-oiseaux-des-fleuves-et-des-institutions-europeennes-decouvrez-les-futurs-billets-en-euros-qui-seront-mis-en-circulation-au-debut-des-annees-2030_8329029.html"
+  }
+ ]
+}
