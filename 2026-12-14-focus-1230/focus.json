@@ -1,0 +1,66 @@
+{
+ "format": "focus",
+ "rubrique": "Politique",
+ "hook": "Budget : 4 motions de censure ce lundi",
+ "source": "franceinfo, AFP, ici",
+ "items": [
+  {
+   "label": "Ce qui s'est passé",
+   "headline": "Lecornu face à 4 motions de censure de la gauche",
+   "body": "Ce lundi à l'Assemblée, la gauche défend 4 motions de censure contre le 49.3, utilisé pour faire passer sans vote les recettes du budget de la Sécurité sociale et du budget de l'État.",
+   "source": "franceinfo",
+   "source_title": "Budget 2027 : Sébastien Lecornu affronte quatre motions de censure",
+   "url": "https://www.franceinfo.fr/economie/budget/direct-budget-2027-sebastien-lecornu-doit-affronter-quatre-motions-de-censure-de-la-gauche-lundi_8328189.html"
+  },
+  {
+   "label": "Pourquoi c'est important",
+   "headline": "Sans le RN, pas de majorité pour renverser le gouvernement",
+   "body": "Il faut 288 voix pour faire tomber le gouvernement. Le RN a annoncé qu'il ne voterait pas ces motions. Vendredi, les 2 premières n'avaient réuni que 125 et 172 voix.",
+   "source": "franceinfo, ici",
+   "source_title": "Budget 2027 : censure, 49.3, vote final, ce qui attend le gouvernement",
+   "url": "https://www.ici.fr/infos/politique/budget-2027-censure-49-3-vote-final-ce-qui-attend-le-gouvernement-a-l-assemblee-cette-semaine-1350525"
+  },
+  {
+   "label": "Et maintenant ?",
+   "headline": "De nouveaux 49.3, puis un vote final espéré le 18 décembre",
+   "body": "Le Premier ministre devrait utiliser à nouveau le 49.3 pour les dépenses. Selon Roland Lescure, l'effort sur les dépenses de l'État atteindra 11 milliards d'euros. Adoption définitive espérée vendredi 18 décembre.",
+   "source": "AFP via France 24",
+   "source_title": "Budget : quatre motions de censure pour le prix d'une, Lecornu attendu sur les dépenses",
+   "url": "https://www.france24.com/fr/info-en-continu/20261214-budget-quatre-motions-de-censure-pour-le-prix-d-une-lecornu-attendu-sur-les-d%C3%A9penses"
+  }
+ ],
+ "phrases": [
+  "Ce lundi, le gouvernement de Sébastien Lecornu affronte 4 motions de censure de la gauche.",
+  "Elles visent le 49.3, qui fait passer sans vote les recettes du budget de l'État et de la Sécurité sociale.",
+  "Pourquoi c'est important ? Si une motion obtenait la majorité absolue, le gouvernement serait renversé.",
+  "Mais le Rassemblement national a annoncé qu'il ne les voterait pas. Sans lui, impossible d'atteindre 288 voix.",
+  "Vendredi, les deux premières motions n'avaient réuni que 125 et 172 voix.",
+  "Et maintenant ? Le Premier ministre devrait encore utiliser le 49.3 pour faire adopter les dépenses.",
+  "Selon le ministre de l'Économie, l'effort sur les dépenses de l'État atteindra 11 milliards d'euros.",
+  "Le gouvernement espère une adoption définitive des budgets vendredi 18 décembre."
+ ],
+ "photos": [
+  198721785,
+  21054979,
+  32065265,
+  21054979,
+  128399340,
+  198721785,
+  167417834,
+  32065265
+ ],
+ "liste": {
+  "phrases": [0, 1],
+  "titre": "4 motions de censure",
+  "items": [
+   "Sécu · Écologistes, LFI, PCF",
+   "Sécu · Socialistes",
+   "État · Écologistes, LFI, PCF",
+   "État · Socialistes"
+  ]
+ },
+ "chiffres": {
+  "3": {"valeur": "288", "unite": "voix", "label": "la majorité absolue pour renverser le gouvernement"},
+  "6": {"valeur": "11", "unite": "milliards", "label": "d'euros d'effort sur les dépenses de l'État"}
+ }
+}
