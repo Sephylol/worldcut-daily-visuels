@@ -1,0 +1,91 @@
+{
+ "format": "journal",
+ "kicker": "Le Journal · 8h30",
+ "date": "Mercredi 16 décembre 2026",
+ "hook": "Tsunami de cocaïne : l'Europe submergée",
+ "accroche_dite": "Un tsunami de cocaïne submerge l'Europe, alerte une agence antidrogue. Voici le Journal de ce mercredi.",
+ "sommaire_dit": "Au sommaire : la fin de la 2G, Renaissance contre le budget, la cocaïne en Europe, l'arbitrage sanctionné, la fin d'Emily in Paris, et le mot de l'année.",
+ "items": [
+  {
+   "rubrique": "Société",
+   "short": "La 2G s'éteint en France",
+   "headline": "Le réseau 2G s'éteint : ascenseurs et téléassistance concernés",
+   "body": "Après Orange, Bouygues Telecom et SFR coupent leur 2G. Fin 2025, 230 000 ascenseurs sur 661 000 l'utilisaient encore pour leur alarme. Boîtiers de téléassistance et 1,7 million d'appareils 2G seulement sont aussi touchés.",
+   "phrases": [
+    "Le réseau mobile 2G s'est éteint définitivement mardi dans l'Hexagone.",
+    "Alarmes d'ascenseurs, boîtiers de téléassistance et vieux téléphones doivent être remplacés."
+   ],
+   "photos": [50975850, 106230425],
+   "source": "franceinfo avec AFP",
+   "source_title": "Ce que va changer la fin du réseau 2G",
+   "url": "https://www.franceinfo.fr/internet/telephonie/ascenseurs-teleassistance-pour-les-personnes-agees-vieux-telephones-ce-que-va-changer-la-fin-du-reseau-2g-qui-s-eteint-definitivement-mardi_8330277.html"
+  },
+  {
+   "rubrique": "Politique",
+   "short": "Renaissance saisit les Sages",
+   "headline": "Budget : Renaissance va saisir le Conseil constitutionnel",
+   "body": "Le groupe de Gabriel Attal dénonce des mesures « rétroactives », comme la taxation d'indemnités de rupture conventionnelle et la remise en cause de contrats photovoltaïques. Le budget doit être adopté vendredi.",
+   "phrases": [
+    "Le groupe de Gabriel Attal va saisir le Conseil constitutionnel sur le budget 2027.",
+    "Pourtant dans le camp du gouvernement, il dénonce des mesures fiscales rétroactives."
+   ],
+   "photos": [119149666, 119149673],
+   "source": "franceinfo avec AFP",
+   "source_title": "Les députés Renaissance veulent saisir le Conseil constitutionnel",
+   "url": "https://www.franceinfo.fr/economie/budget/les-deputes-renaissance-denoncent-des-mesures-retroactives-du-budget-2027-et-veulent-saisir-le-conseil-constitutionnel_8330679.html"
+  },
+  {
+   "rubrique": "Monde",
+   "short": "Un « tsunami de cocaïne » en Europe",
+   "headline": "700 tonnes de cocaïne ont échappé aux autorités européennes en 2025",
+   "body": "Le MAOC-N, centre de coopération antidrogue maritime, alerte : 92 tonnes saisies en 2025, mais 192 bateaux non interceptés faute de moyens. L'Europe a dépassé les États-Unis comme premier marché mondial de la cocaïne.",
+   "phrases": [
+    "Un tsunami de cocaïne submerge l'Europe, alerte une agence antidrogue internationale.",
+    "Selon elle, 700 tonnes ont échappé aux autorités en 2025, faute de moyens pour intercepter les bateaux."
+   ],
+   "source": "franceinfo avec AFP",
+   "source_title": "L'Europe submergée par un « tsunami de cocaïne »",
+   "url": "https://www.franceinfo.fr/societe/drogue/l-europe-est-submergee-par-un-tsunami-de-cocaine-alerte-une-agence-antidrogue-internationale_8330814.html"
+  },
+  {
+   "rubrique": "Sport",
+   "short": "Arbitrage : Bastien mis à pied",
+   "headline": "Arbitrage : la FFF met à pied Benoît Bastien et Philippe Jeanne",
+   "body": "Les deux responsables de l'arbitrage avaient critiqué Clément Turpin et l'assistant Brice Parinet dans une visio enregistrée à leur insu. La Fédération ouvre aussi une procédure disciplinaire.",
+   "phrases": [
+    "Suite du scandale de l'arbitrage : la Fédération met à pied Benoît Bastien et Philippe Jeanne.",
+    "Enregistrés à leur insu, ils avaient critiqué l'arbitre Clément Turpin, une procédure disciplinaire est ouverte."
+   ],
+   "source": "franceinfo",
+   "source_title": "Bastien et Jeanne mis à pied par la FFF",
+   "url": "https://www.franceinfo.fr/sports/foot/benoit-bastien-et-philippe-jeanne-deux-cadres-de-l-arbitrage-francais-mis-a-pied-a-titre-conservatoire-par-la-fff-apres-avoir-critique-des-arbitres_8330820.html"
+  },
+  {
+   "rubrique": "Divertissement",
+   "short": "Emily in Paris : dernière saison",
+   "headline": "Clap de fin pour « Emily in Paris » : la saison 6 sort le 24 décembre",
+   "body": "Lancée en 2020 sur Netflix avec Lily Collins, la série s'achève. Emily et sa patronne entrent au musée Grévin en statues de cire. Phénomène mondial, elle divise les réseaux entre fans et détracteurs.",
+   "phrases": [
+    "Clap de fin pour Emily in Paris : la sixième et dernière saison sort le 24 décembre sur Netflix.",
+    "Emily et sa patronne entrent aussi au musée Grévin, en statues de cire."
+   ],
+   "source": "franceinfo Culture avec AFP",
+   "source_title": "Clap de fin pour « Emily in Paris »",
+   "url": "https://www.franceinfo.fr/culture/series/clap-de-fin-pour-emily-in-paris-la-sixieme-et-ultime-saison-disponible-le-24-decembre_8330580.html"
+  },
+  {
+   "rubrique": "Vu sur le web",
+   "short": "« Aura », le mot de l'année",
+   "headline": "« Aura », mot le plus recherché de 2026 sur le Petit Robert",
+   "body": "C'est vrai : le dictionnaire en ligne place « aura » en tête de ses recherches, porté par les « battles d'aura » du mouvement lycéen. On trouve aussi « coercitif », « prompter » et « hantavirus ».",
+   "phrases": [
+    "Le mot le plus recherché de 2026 sur le Petit Robert en ligne est aura.",
+    "Il doit son succès aux battles d'aura des lycéens mobilisés."
+   ],
+   "photos": [158474707, 2585106],
+   "source": "franceinfo",
+   "source_title": "Le Petit Robert dévoile les 10 mots qui ont marqué 2026",
+   "url": "https://www.franceinfo.fr/culture/le-petit-robert-devoile-les-10-mots-qui-ont-marque-2026_8330283.html"
+  }
+ ]
+}
