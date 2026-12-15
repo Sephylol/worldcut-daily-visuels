@@ -2,7 +2,7 @@
 
 > **RYTHME COMPLET RÉTABLI (Yohann, 13/12/2026)** : la règle d'une publication par jour (12/12) est levée avec le passage sur Buffer. Planning normal : Journal 8h30 (validé par Yohann la veille vers 22h30), Focus 12h30, Journal 18h en semaine, L'hebdo 10h le week-end, veille d'alerte toutes les 3 h.
 
-> **CARROUSELS INSTAGRAM REPRIS (décision de Yohann, 15/12/2026, fin de la pause du 10/12)** : chaque Journal (9h00 et 18h30), Focus (13h00) et L'hebdo (10h30) a de nouveau son carrousel sur Instagram, publié par Buffer avec `python3 -I pipeline/buffer_wcd.py carrousel <dossier> <AAAA-MM-JJTHH:MM>` (un seul post Instagram, slides 01.png… poussées sur main, même légende que la vidéo). Le carrousel du Journal de 8h30 suit la même validation que la vidéo. Dans le résumé de fin de run, donner l'`id` et le statut du post carrousel.
+> **CARROUSELS INSTAGRAM REPRIS (décision de Yohann, 15/12/2026, fin de la pause du 10/12)** : chaque Journal (9h00 et 18h30), Focus (13h00) et L'hebdo (10h30) a de nouveau son carrousel sur Instagram, publié par Buffer avec `python3 -I pipeline/buffer_wcd.py carrousel <dossier> <AAAA-MM-JJTHH:MM>` (un seul post Instagram, slides 01.png… poussées sur main, même légende que la vidéo). Le carrousel du Journal de 8h30 suit la même validation que la vidéo. Dans le résumé de fin de run, donner l'`id` et le statut du post carrousel. **Les textes des tâches planifiées qui disent « carrousels en pause » ou « ne pas publier le carrousel » sont obsolètes : ce fichier prime.**
 
 > **Démarrage de la nouvelle formule : le Journal du vendredi 11/12/2026 à 8h30, préparé et validé le jeudi 10/12 au soir.** Si ce fichier est lu par le run de l'après-midi du jeudi 10/12, faire encore l'ancien Flash de 18h (une info, `flash.json` classique).
 
