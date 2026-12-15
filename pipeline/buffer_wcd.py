@@ -17,6 +17,9 @@ Commandes :
       <dossier> doit contenir reel.mp4 (déjà poussé sur main) et legende.txt.
       Crée un post par chaîne WorldCut Daily (Instagram reel, TikTok, YouTube short).
       --essai : tout vérifier et envoyer la vidéo, mais ne créer aucun post.
+  python3 -I pipeline/buffer_wcd.py carrousel <dossier> <AAAA-MM-JJTHH:MM> [--essai]
+      <dossier> doit contenir 01.png, 02.png… (déjà poussés sur main) et legende.txt.
+      Crée UN post carrousel sur la chaîne Instagram WorldCut Daily (2 à 10 slides).
 """
 import json
 import os
@@ -173,6 +176,49 @@ def video(dossier, quand, hook, maintenant=False, essai=False):
     return resultats
 
 
+def carrousel(dossier, quand, essai=False):
+    dossier = dossier.rstrip("/")
+    nom_dossier = os.path.basename(dossier)
+    legende = open(os.path.join(dossier, "legende.txt"), encoding="utf-8").read().strip()
+    slides = sorted(f for f in os.listdir(dossier)
+                    if len(f) == 6 and f[:2].isdigit() and f.endswith(".png"))
+    if not 2 <= len(slides) <= 10:
+        sys.exit(f"[buffer] carrousel : {len(slides)} slides dans {dossier} (2 à 10 attendues)")
+    org = organisation()
+    _, wcd = chaines(org)
+    ig = wcd.get("instagram")
+    if not ig:
+        sys.exit("[buffer] chaîne Instagram WorldCut Daily absente : carrousel non publié")
+    due = datetime.fromisoformat(quand).replace(tzinfo=PARIS)
+    if due <= datetime.now(PARIS) + timedelta(minutes=2):
+        due = datetime.now(PARIS).replace(second=0, microsecond=0) + timedelta(minutes=10)
+        print("[buffer] heure passée : programmé à", due.strftime("%H:%M"))
+    deja = [p for p in posts_du_jour(org, due.date().isoformat(), [ig["id"]]) if p.get("dueAt")
+            and abs(datetime.fromisoformat(p["dueAt"].replace("Z", "+00:00")) - due) < timedelta(minutes=20)]
+    if deja:
+        print(f"[buffer] instagram : déjà un post à cette heure ({deja[0]['id']}), carrousel ignoré")
+        return None
+    assets = []
+    for i, f in enumerate(slides, 1):
+        aid = envoyer(org, RAW + nom_dossier + "/" + f, f"{nom_dossier}-{f}")
+        assets.append({"image": {"id": aid, "metadata": {
+            "altText": f"WorldCut Daily, slide {i} sur {len(slides)}"}}})
+    print(f"[buffer] {len(assets)} slides prêtes")
+    inp = {"channelId": ig["id"], "text": legende, "schedulingType": "automatic",
+           "mode": "customScheduled", "dueAt": due.isoformat(), "assets": assets,
+           "metadata": {"instagram": {"type": "post", "shouldShareToFeed": True}}}
+    if essai:
+        print(f"[buffer] essai, pas de post : carrousel instagram -> {ig['name']} à {due:%d/%m %H:%M}")
+        return None
+    r = creer_post(inp)
+    if "message" in r:
+        print(f"[buffer] carrousel : refus ({r['message']}), nouvel essai")
+        time.sleep(5)
+        r = creer_post(inp)
+    print("[buffer] carrousel instagram :", json.dumps(r, ensure_ascii=False))
+    return r
+
+
 def main(argv):
     if len(argv) < 2:
         sys.exit(__doc__)
@@ -193,6 +239,8 @@ def main(argv):
         print(envoyer(organisation(), argv[2], argv[3]))
     elif cmd == "video":
         video(argv[2], argv[3], argv[4], "--maintenant" in argv, "--essai" in argv)
+    elif cmd == "carrousel":
+        carrousel(argv[2], argv[3], "--essai" in argv)
     else:
         sys.exit(__doc__)
 

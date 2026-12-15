@@ -4,7 +4,7 @@
 
 > **NE PAS utiliser le connecteur Buffer de Claude (`mcp__Buffer__*`)** : il est relié à un autre compte Buffer, celui de Retiens Ce Nom (autre projet de Yohann, ne jamais y publier ni y toucher). Pour WorldCut Daily, on passe **uniquement par le script `pipeline/buffer_wcd.py`** (API Buffer avec la clé du compte WorldCut Daily, fournie par l'environnement : secret réseau sur api.buffer.com et uploads.buffer.com, ou variable `BUFFER_WCD_KEY`). Ne jamais écrire la clé dans le dépôt ni dans le fil.
 
-> **CARROUSELS EN PAUSE (décision de Yohann, 10/12/2026)** : ne publier AUCUN carrousel Instagram jusqu'à nouvel ordre de Yohann. La pause venait d'un bug Indiepost (carrousels publiés en double) ; Buffer gère les carrousels, mais on ne les reprend que sur décision de Yohann. On continue à rendre et pousser les slides dans le dépôt. Dans le résumé de fin de run, écrire « carrousel non publié (pause) ».
+> **CARROUSELS INSTAGRAM REPRIS (Yohann, 15/12/2026)** : la pause du 10/12 est levée. Chaque Journal, Focus et L'hebdo a de nouveau son carrousel Instagram, 30 min après la vidéo (voir § 1 bis).
 
 Compte Buffer WorldCut Daily : plan gratuit, 3 chaînes (YouTube « WORLDCUT DAILY », TikTok worldcut_daily, Instagram worldcut_daily), 10 posts programmés à l'avance au maximum. Pas de quota mensuel de publication. Un post Buffer = une chaîne : une vidéo vers 3 réseaux = 3 posts (le script s'en charge). Fuseau Europe/Paris.
 
@@ -26,10 +26,17 @@ Il relance une fois un réseau refusé. Il affiche l'`id` et le statut de chaque
 - **Alerte (VEILLE.md)** : ajouter `--maintenant` (publication immédiate).
 - **Run du soir** (Journal 8h30 à valider) : `--essai` envoie la vidéo et vérifie tout sans créer de post ; après le « ok » de Yohann, relancer sans `--essai`.
 
+## 1 bis. Publier le carrousel (Instagram seul)
+Après le push sur main des slides `01.png`, `02.png`… (2 à 10) et de `legende.txt` :
+
+`python3 -I pipeline/buffer_wcd.py carrousel <dossier> <AAAA-MM-JJTHH:MM>` (30 min après la vidéo : Journal 9h00 / 18h30, Focus 13h00, L'hebdo 10h30)
+
+Le script envoie chaque slide dans Buffer depuis l'URL raw, vérifie qu'aucun post Instagram n'est déjà prévu à ±20 min, puis crée UN post Instagram (type `post` avec plusieurs images : Buffer refuse le type `carousel`). `--essai` envoie les slides sans créer le post (run du soir, avant le « ok » de Yohann). Recopier l'`id` et le statut dans le résumé. Plan gratuit : 10 posts programmés au maximum, le carrousel en compte un.
+
 ## 2. Anti-doublon
 `python3 -I pipeline/buffer_wcd.py posts <AAAA-MM-JJ>` liste les posts du jour sur les chaînes WorldCut Daily. Compléter avec les dossiers `<AAAA-MM-JJ>-*` du dépôt. Ne jamais modifier ni supprimer un post qu'on n'a pas créé dans le run (suppression : seulement à la main par Yohann dans Buffer).
 
 ## Historique
 - 4/12 au 8/12/2026 12h : Metricool (blogId 8562142), abandonné (limite du plan gratuit).
 - 8/12 au 13/12/2026 : Indiepost, abandonné (30 posts API par mois sur le plan gratuit, carrousels en double).
-- Depuis le 13/12/2026 : Buffer.
+- Depuis le 13/12/2026 : Buffer. Carrousels Instagram repris le 15/12/2026 (1er : Journal du 16/12 à 9h00).
