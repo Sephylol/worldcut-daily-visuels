@@ -1,0 +1,88 @@
+{
+ "format": "journal",
+ "kicker": "Le Journal · 18h",
+ "date": "Mardi 15 décembre 2026",
+ "hook": "Plus de morts que de naissances en France",
+ "accroche_dite": "Plus de morts que de naissances en France, une première depuis 1945. Voici le Journal de ce mardi soir.",
+ "sommaire_dit": "Au sommaire : la démographie, la date de la présidentielle, l'AfD en Allemagne, le scandale de l'arbitrage, Pagnol et les amateurs, et MrBeast au Colisée.",
+ "items": [
+  {
+   "rubrique": "Société",
+   "short": "Plus de morts que de naissances",
+   "headline": "Plus de morts que de naissances en France, une première depuis 1945",
+   "body": "Selon l'Ined, 651 000 décès pour 645 000 naissances en 2025. La population, 69,1 millions d'habitants, n'augmente plus que grâce aux migrations. La fécondité tombe à 1,6 enfant par femme.",
+   "phrases": [
+    "Pour la première fois depuis 1945, la France compte plus de morts que de naissances.",
+    "Selon l'Ined, 651 000 décès pour 645 000 naissances en 2025."
+   ],
+   "source": "franceinfo avec AFP",
+   "source_title": "L'Ined dresse le bilan démographique de la France en 2025",
+   "url": "https://www.franceinfo.fr/societe/plus-de-morts-que-de-naissances-moins-de-divorces-une-baisse-demographique-stagnante-l-ined-dresse-le-bilan-de-l-annee-2025_8330232.html"
+  },
+  {
+   "rubrique": "Politique",
+   "short": "Présidentielle : la date en débat",
+   "headline": "Présidentielle 2027 : les partis consultés sur la date du vote",
+   "body": "Le ministre de l'Intérieur Laurent Nuñez reçoit les partis ce mardi. Le 1er tour est fixé au 18 avril, le 2nd au 2 mai, au lendemain du 1er-Mai. Plusieurs candidats veulent avancer d'une semaine. Décision fin janvier ou début février.",
+   "phrases": [
+    "Le ministre de l'Intérieur consulte les partis sur la date de la présidentielle.",
+    "Prévu le 2 mai, au lendemain du 1er-Mai, le second tour est contesté par plusieurs candidats."
+   ],
+   "source": "franceinfo avec AFP",
+   "source_title": "Présidentielle : les partis divisés sur le calendrier",
+   "url": "https://www.franceinfo.fr/elections/vers-de-nouvelles-dates-pour-la-presidentielle-on-vous-explique-pourquoi-les-partis-recus-ce-mardi-par-laurent-nunez-sont-divises-sur-le-calendrier_8328471.html"
+  },
+  {
+   "rubrique": "Monde",
+   "short": "AfD : un office de la « remigration »",
+   "headline": "Allemagne : l'AfD crée un service de « remigration » en Saxe-Anhalt",
+   "body": "Une semaine après son élection, Ulrich Siegmund, premier dirigeant d'extrême droite d'une région allemande depuis 1945, annonce aussi une obligation de travail pour les demandeurs d'asile. La « remigration » désigne l'expulsion massive d'étrangers.",
+   "phrases": [
+    "En Allemagne, le nouveau dirigeant d'extrême droite de la Saxe-Anhalt crée un service de remigration.",
+    "Ce concept de l'AfD désigne une politique d'expulsion massive de personnes étrangères ou d'origine étrangère."
+   ],
+   "source": "franceinfo avec AFP",
+   "source_title": "Saxe-Anhalt : l'extrême droite annonce un service de la « remigration »",
+   "url": "https://www.franceinfo.fr/monde/europe/allemagne/a-peine-arrive-au-pouvoir-le-nouveau-dirigeant-d-extreme-droite-en-saxe-anhalt-annonce-la-creation-d-un-service-charge-de-la-remigration_8330295.html"
+  },
+  {
+   "rubrique": "Sport",
+   "short": "Arbitrage : le scandale Bastien",
+   "headline": "Arbitrage : Benoît Bastien enregistré en train de critiquer Turpin",
+   "body": "Responsables de l'arbitrage à la FFF, l'ex-arbitre et Philippe Jeanne jugent Clément Turpin et l'assistant Brice Parinet « très politiques » dans une visio enregistrée à leur insu, révélée par L'Équipe.",
+   "phrases": [
+    "Polémique dans l'arbitrage : Benoît Bastien, responsable à la Fédération, a été enregistré à son insu.",
+    "Il y qualifie l'arbitre Clément Turpin et un assistant de très politiques."
+   ],
+   "source": "franceinfo",
+   "source_title": "La polémique qui secoue l'arbitrage français",
+   "url": "https://www.franceinfo.fr/sports/foot/ligue-1/benoit-bastien-dans-la-tourmente-clement-turpin-juge-tres-politique-on-vous-explique-la-polemique-qui-secoue-l-arbitrage-francais_8330010.html"
+  },
+  {
+   "rubrique": "Divertissement",
+   "short": "Pagnol interdit aux troupes amateurs",
+   "headline": "Le petit-fils de Pagnol interdit aux amateurs de jouer ses pièces",
+   "body": "Nicolas Pagnol, qui gère les droits, veut protéger les compagnies professionnelles, concurrencées par des troupes moins chères. Des spectacles ont été annulés. Il se dit prêt à des dérogations pour les représentations caritatives.",
+   "phrases": [
+    "Le petit-fils de Marcel Pagnol interdit aux troupes amateurs de jouer les pièces de son grand-père.",
+    "Nicolas Pagnol veut protéger les compagnies professionnelles, mais promet des exceptions pour les spectacles caritatifs."
+   ],
+   "source": "franceinfo avec ICI Provence",
+   "source_title": "Le petit-fils de Pagnol interdit aux troupes amateurs de jouer ses pièces",
+   "url": "https://www.franceinfo.fr/culture/spectacles/theatre/le-petit-fils-de-marcel-pagnol-interdit-aux-troupes-de-theatre-amateurs-de-jouer-les-pieces-de-l-auteur-provencal_8329326.html"
+  },
+  {
+   "rubrique": "Vu sur le web",
+   "short": "MrBeast privatise le Colisée",
+   "headline": "MrBeast privatise le Colisée de Rome pour ses « Beast Games »",
+   "body": "C'est vrai : le youtubeur le plus suivi au monde a privatisé le monument romain pour la troisième saison de son jeu télévisé, connu pour ses épreuves spectaculaires.",
+   "phrases": [
+    "Le youtubeur MrBeast a privatisé le Colisée de Rome.",
+    "Le plus suivi au monde y tourne la troisième saison de ses Beast Games."
+   ],
+   "source": "franceinfo",
+   "source_title": "Le youtubeur MrBeast privatise le Colisée pour un jeu télévisé",
+   "url": "https://www.franceinfo.fr/internet/youtube/le-youtubeur-mrbeast-privatise-le-colisee-pour-un-jeu-televise_8329953.html"
+  }
+ ]
+}
