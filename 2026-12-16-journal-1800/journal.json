@@ -1,0 +1,96 @@
+{
+ "format": "journal",
+ "kicker": "Le Journal · 18h",
+ "date": "Mercredi 16 décembre 2026",
+ "hook": "Cdiscount piraté : des mots de passe volés",
+ "accroche_dite": "Cdiscount piraté : des mots de passe de clients ont été volés. Voici le Journal de ce mercredi soir.",
+ "sommaire_dit": "Au sommaire : Cdiscount piraté, le budget de la Sécu adopté, Zelensky à Paris, les Bleues du handball, Avengers, et l'IA contre un réseau russe.",
+ "items": [
+  {
+   "rubrique": "Société",
+   "short": "Cdiscount : mots de passe volés",
+   "headline": "Cdiscount piraté : adresses et mots de passe de clients volés",
+   "body": "Dans un courrier envoyé mardi, Cdiscount indique que des données saisies sur son site ont pu être captées par un tiers : noms, dates de naissance, adresses, e-mails et mots de passe. Ces derniers ont été réinitialisés.",
+   "phrases": [
+    "Cyberattaque chez Cdiscount : noms, adresses et mots de passe de clients ont pu être volés.",
+    "Le site a réinitialisé les mots de passe, changez-le aussi s'il sert ailleurs."
+   ],
+   "photos": [
+    30343877,
+    15152154
+   ],
+   "source": "franceinfo, Clubic",
+   "source_title": "Le site de Cdiscount visé par une cyberattaque",
+   "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-internet-de-cdiscount-vise-par-une-cyberattaque-des-donnees-personnelles-d-utilisateurs-derobees_8330928.html"
+  },
+  {
+   "rubrique": "Politique",
+   "short": "Budget de la Sécu adopté",
+   "headline": "Budget de la Sécu : deux motions de censure rejetées, le texte adopté",
+   "body": "Sans le soutien du RN, les motions de la gauche ont recueilli 169 et 145 voix, loin des 288 nécessaires. Le budget de la Sécurité sociale passe au Sénat, puis revient à l'Assemblée vendredi pour être définitivement approuvé.",
+   "phrases": [
+    "Le budget de la Sécu est adopté par les députés : deux motions de censure ont échoué."
+   ],
+   "photos": [
+    119149673
+   ],
+   "source": "franceinfo",
+   "source_title": "Les députés rejettent deux nouvelles motions de censure",
+   "url": "https://www.franceinfo.fr/economie/budget/direct-budget-2027-le-premier-ministre-sebastien-lecornu-fait-face-a-quatre-nouvelles-motions-de-censure-mercredi_8331321.html"
+  },
+  {
+   "rubrique": "Monde",
+   "short": "Zelensky à Paris pour Freyja",
+   "headline": "Zelensky à Paris pour un bouclier antimissile européen",
+   "body": "Le président ukrainien assiste mercredi à une réunion sur Freyja, un projet lancé en juillet avec neuf pays européens dont la France, pour protéger le ciel ukrainien des missiles balistiques russes.",
+   "phrases": [
+    "Volodymyr Zelensky est à Paris pour Freyja, un bouclier antimissile préparé avec neuf pays européens."
+   ],
+   "source": "franceinfo",
+   "source_title": "Qu'est-ce que le projet de défense antibalistique Freyja ?",
+   "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/qu-est-ce-que-le-projet-de-defense-antibalistique-freyja-sur-lequel-travaillent-l-ukraine-et-les-europeens_8331456.html"
+  },
+  {
+   "rubrique": "Sport",
+   "short": "Handball : les Bleues arrachent le nul",
+   "headline": "Euro de handball : les Bleues arrachent le nul à l'ultime seconde",
+   "body": "Grâce à un but de Chloé Valentini à la dernière seconde, l'équipe de France a fait match nul face à la Suède (28-28) mardi soir. Un résultat qui complique sa route vers les demi-finales.",
+   "phrases": [
+    "Euro de handball : à la dernière seconde, Chloé Valentini offre aux Bleues le nul face à la Suède."
+   ],
+   "source": "franceinfo: sport",
+   "source_title": "Le but égalisateur à l'ultime seconde de Chloé Valentini",
+   "url": "https://www.franceinfo.fr/sports/handball/championnat-d-europe/le-but-egalisateur-a-l-ultime-seconde-de-chloe-valentini-pour-offrir-aux-bleues-le-match-nul-face-a-la-suede-a-l-euro_8331534.html"
+  },
+  {
+   "rubrique": "Divertissement",
+   "short": "Avengers: Doomsday au cinéma",
+   "headline": "« Avengers: Doomsday » sort en salles, sept ans après Endgame",
+   "body": "Le film des frères Russo dure 2 h 31. Avengers, X-Men et Quatre Fantastiques s'allient contre le Docteur Doom, joué par Robert Downey Jr. La suite, « Secret Wars », est prévue le 17 décembre 2027.",
+   "phrases": [
+    "Avengers Doomsday sort au cinéma ce mercredi, sept ans après Endgame, avec Robert Downey Jr en Docteur Doom."
+   ],
+   "photos": [
+    118678899
+   ],
+   "source": "franceinfo Culture",
+   "source_title": "« Avengers: Doomsday », réunion XXL de super-héros",
+   "url": "https://www.franceinfo.fr/culture/cinema/avengers-doomsday-reunion-xxl-de-super-heros-pour-le-film-le-plus-attendu-de-cette-fin-d-annee_8330436.html"
+  },
+  {
+   "rubrique": "Vu sur le web",
+   "short": "L'IA contre un réseau russe",
+   "headline": "Meta, OpenAI et Anthropic démantèlent un réseau de recrutement russe",
+   "body": "Pour la première fois, les trois entreprises ont agi ensemble. Le réseau promettait sur WhatsApp et Facebook 2 500 euros par mois à de jeunes hommes, sans dire qu'il s'agissait de rejoindre l'armée russe.",
+   "phrases": [
+    "Meta, OpenAI et Anthropic ont démantelé ensemble un réseau qui recrutait en cachette pour l'armée russe."
+   ],
+   "photos": [
+    53155970
+   ],
+   "source": "franceinfo / Radio France",
+   "source_title": "Meta, Anthropic et OpenAI contre un réseau de recrutement russe",
+   "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/pour-la-premiere-fois-meta-anthropic-et-openai-ont-travaille-ensemble-pour-demanteler-un-reseau-de-recrutement-militaire-russe_8331552.html"
+  }
+ ]
+}
