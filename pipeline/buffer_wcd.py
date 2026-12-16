@@ -17,9 +17,13 @@ Commandes :
       <dossier> doit contenir reel.mp4 (déjà poussé sur main) et legende.txt.
       Crée un post par chaîne WorldCut Daily (Instagram reel, TikTok, YouTube short).
       --essai : tout vérifier et envoyer la vidéo, mais ne créer aucun post.
+      --sans-youtube : pas de post YouTube (Buffer gratuit = 1 Short par jour, réservé au Focus en semaine).
   python3 -I pipeline/buffer_wcd.py carrousel <dossier> <AAAA-MM-JJTHH:MM> [--essai]
       <dossier> doit contenir 01.png, 02.png… (déjà poussés sur main) et legende.txt.
       Crée UN post carrousel sur la chaîne Instagram WorldCut Daily (2 à 10 slides).
+  python3 -I pipeline/buffer_wcd.py story <dossier> <AAAA-MM-JJTHH:MM> [--essai]
+      <dossier> doit contenir story.png (pipeline/story.py, déjà poussée sur main).
+      Crée UNE story Instagram (publication automatique, sans sticker).
 """
 import json
 import os
@@ -122,7 +126,7 @@ def creer_post(inp):
     return gql(q, {"input": inp})["createPost"]
 
 
-def video(dossier, quand, hook, maintenant=False, essai=False):
+def video(dossier, quand, hook, maintenant=False, essai=False, sans_youtube=False):
     dossier = dossier.rstrip("/")
     nom_dossier = os.path.basename(dossier)
     legende = open(os.path.join(dossier, "legende.txt"), encoding="utf-8").read().strip()
@@ -147,6 +151,9 @@ def video(dossier, quand, hook, maintenant=False, essai=False):
         "youtube": {"youtube": {"type": "short", "title": titre_yt, "categoryId": "25",
                                 "privacy": "public", "madeForKids": False}},
     }
+    if sans_youtube:
+        meta.pop("youtube")
+        print("[buffer] youtube laissé libre (--sans-youtube) : créneau YouTube du jour réservé à une autre vidéo")
     resultats = {}
     for service, c in wcd.items():
         if service not in meta:
@@ -219,6 +226,38 @@ def carrousel(dossier, quand, essai=False):
     return r
 
 
+def story(dossier, quand, essai=False):
+    """Story Instagram (une image 1080x1920, story.png poussée sur main) : publication automatique par Buffer."""
+    dossier = dossier.rstrip("/")
+    nom_dossier = os.path.basename(dossier)
+    if not os.path.exists(os.path.join(dossier, "story.png")):
+        sys.exit(f"[buffer] story : {dossier}/story.png absent (python3 -I pipeline/story.py <json> <dossier>/story.png)")
+    org = organisation()
+    _, wcd = chaines(org)
+    ig = wcd.get("instagram")
+    if not ig:
+        sys.exit("[buffer] chaîne Instagram WorldCut Daily absente : story non publiée")
+    due = datetime.fromisoformat(quand).replace(tzinfo=PARIS)
+    if due <= datetime.now(PARIS) + timedelta(minutes=2):
+        due = datetime.now(PARIS).replace(second=0, microsecond=0) + timedelta(minutes=10)
+        print("[buffer] heure passée : programmé à", due.strftime("%H:%M"))
+    aid = envoyer(org, RAW + nom_dossier + "/story.png", f"{nom_dossier}-story.png")
+    inp = {"channelId": ig["id"], "text": "", "schedulingType": "automatic",
+           "mode": "customScheduled", "dueAt": due.isoformat(),
+           "assets": [{"image": {"id": aid, "metadata": {"altText": "Story WorldCut Daily"}}}],
+           "metadata": {"instagram": {"type": "story", "shouldShareToFeed": False}}}
+    if essai:
+        print(f"[buffer] essai, pas de post : story instagram -> {ig['name']} à {due:%d/%m %H:%M}")
+        return None
+    r = creer_post(inp)
+    if "message" in r:
+        print(f"[buffer] story : refus ({r['message']}), nouvel essai")
+        time.sleep(5)
+        r = creer_post(inp)
+    print("[buffer] story instagram :", json.dumps(r, ensure_ascii=False))
+    return r
+
+
 def main(argv):
     if len(argv) < 2:
         sys.exit(__doc__)
@@ -238,9 +277,11 @@ def main(argv):
     elif cmd == "envoyer":
         print(envoyer(organisation(), argv[2], argv[3]))
     elif cmd == "video":
-        video(argv[2], argv[3], argv[4], "--maintenant" in argv, "--essai" in argv)
+        video(argv[2], argv[3], argv[4], "--maintenant" in argv, "--essai" in argv, "--sans-youtube" in argv)
     elif cmd == "carrousel":
         carrousel(argv[2], argv[3], "--essai" in argv)
+    elif cmd == "story":
+        story(argv[2], argv[3], "--essai" in argv)
     else:
         sys.exit(__doc__)
 
