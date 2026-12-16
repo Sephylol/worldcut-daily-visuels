@@ -32,6 +32,7 @@ Après le push sur main des slides `01.png`, `02.png`… (2 à 10) et de `legend
 `python3 -I pipeline/buffer_wcd.py carrousel <dossier> <AAAA-MM-JJTHH:MM>` (30 min après la vidéo : Journal 9h00 / 18h30, Focus 13h00, L'hebdo 10h30)
 
 Le script envoie chaque slide dans Buffer depuis l'URL raw, vérifie qu'aucun post Instagram n'est déjà prévu à ±20 min, puis crée UN post Instagram (type `post` avec plusieurs images : Buffer refuse le type `carousel`). `--essai` envoie les slides sans créer le post (run du soir, avant le « ok » de Yohann). Recopier l'`id` et le statut dans le résumé. Plan gratuit : 10 posts programmés au maximum, le carrousel en compte un.
+- **Légende du carrousel différente de celle de la vidéo (depuis le 16/12/2026)** : le 16/12, Instagram a refusé les deux carrousels du jour (« Instagram flagged this post as potential spam ») ; ils reprenaient mot pour mot la légende du reel publié 30 min avant, avec ses liens. Écrire `<dossier>/legende-carrousel.txt` : autre 1re ligne (« Le Journal du soir, <date> : les 6 infos à retenir en 8 slides 👉 »), les lignes de rubriques, les sources **par nom de média sans lien** (« liens complets sous la vidéo »), 3-4 hashtags. Le script la prend si elle existe, sinon `legende.txt`.
 
 ## 2. Anti-doublon
 `python3 -I pipeline/buffer_wcd.py posts <AAAA-MM-JJ>` liste les posts du jour sur les chaînes WorldCut Daily. Compléter avec les dossiers `<AAAA-MM-JJ>-*` du dépôt. Ne jamais modifier ni supprimer un post qu'on n'a pas créé dans le run (suppression : seulement à la main par Yohann dans Buffer).

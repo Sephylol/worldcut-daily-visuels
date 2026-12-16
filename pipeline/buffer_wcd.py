@@ -179,7 +179,12 @@ def video(dossier, quand, hook, maintenant=False, essai=False):
 def carrousel(dossier, quand, essai=False):
     dossier = dossier.rstrip("/")
     nom_dossier = os.path.basename(dossier)
-    legende = open(os.path.join(dossier, "legende.txt"), encoding="utf-8").read().strip()
+    # Légende propre au carrousel si elle existe : Instagram a classé « spam » (16/12/2026) deux carrousels
+    # qui reprenaient mot pour mot la légende (avec liens) du reel publié 30 min plus tôt.
+    f_leg = os.path.join(dossier, "legende-carrousel.txt")
+    if not os.path.exists(f_leg):
+        f_leg = os.path.join(dossier, "legende.txt")
+    legende = open(f_leg, encoding="utf-8").read().strip()
     slides = sorted(f for f in os.listdir(dossier)
                     if len(f) == 6 and f[:2].isdigit() and f.endswith(".png"))
     if not 2 <= len(slides) <= 10:
