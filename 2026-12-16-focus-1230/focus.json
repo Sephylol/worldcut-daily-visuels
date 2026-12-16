@@ -1,0 +1,61 @@
+{
+ "format": "focus",
+ "rubrique": "Société",
+ "hook": "Licenciement par IA : l'UE veut l'interdire",
+ "source": "franceinfo, AFP, Radio France",
+ "items": [
+  {
+   "label": "Ce qui s'est passé",
+   "headline": "Bruxelles veut interdire les licenciements décidés par une IA",
+   "body": "La Commission européenne a présenté mardi son projet de loi pour des emplois de qualité. « Seul un être humain pourra décider de licencier ou de sanctionner un salarié », a déclaré la commissaire Roxana Minzatu.",
+   "source": "franceinfo, AFP",
+   "source_title": "L'UE veut interdire aux employeurs de se reposer sur l'IA pour licencier ou sanctionner des salariés",
+   "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/l-union-europeenne-veut-interdire-aux-employeurs-de-se-reposer-sur-l-ia-pour-licencier-ou-sanctionner-des-salaries_8330487.html"
+  },
+  {
+   "label": "Pourquoi c'est important",
+   "headline": "Les algorithmes gèrent déjà de nombreux salariés",
+   "body": "Entrepôts, chauffeurs VTC : un salarié noté par un algorithme pourra contester son score et demander un réexamen par un humain. Le texte interdit aussi de surveiller les « données cérébrales » des employés pour mesurer leur productivité.",
+   "source": "franceinfo, Radio France",
+   "source_title": "« Seul un être humain pourra décider de licencier » : l'UE veut interdire les licenciements décidés par IA",
+   "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/seul-un-etre-humain-pourra-decider-de-licencier-l-union-europeenne-veut-interdire-les-licenciements-decides-par-intelligence-artificielle_8331306.html"
+  },
+  {
+   "label": "Et maintenant ?",
+   "headline": "Un texte qui doit encore être adopté",
+   "body": "Le projet doit être adopté par les États membres et les eurodéputés. Il prévoit aussi un droit à la déconnexion, défini par chaque pays. Certains élus le jugent déjà trop limité, avec trop d'exceptions.",
+   "source": "franceinfo, AFP",
+   "source_title": "L'UE veut interdire aux employeurs de se reposer sur l'IA pour licencier ou sanctionner des salariés",
+   "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/l-union-europeenne-veut-interdire-aux-employeurs-de-se-reposer-sur-l-ia-pour-licencier-ou-sanctionner-des-salaries_8330487.html"
+  }
+ ],
+ "phrases": [
+  "Être licencié par une intelligence artificielle, l'Union européenne veut l'interdire.",
+  "La Commission européenne a présenté mardi son projet de loi pour des emplois de qualité.",
+  "Seul un être humain pourra décider de licencier ou de sanctionner un salarié, selon la commissaire Roxana Minzatu.",
+  "Pourquoi c'est important ? Les algorithmes notent déjà de nombreux salariés, dans les entrepôts ou chez les chauffeurs VTC.",
+  "Un salarié pourra contester son score et demander un réexamen par un humain.",
+  "Le texte veut aussi interdire de surveiller les données cérébrales des employés pour mesurer leur productivité.",
+  "Il prévoit enfin un droit à la déconnexion : 1 travailleur sur 5 est contacté pendant ses heures de repos.",
+  "Et maintenant ? Le projet doit encore être adopté par les États membres et les eurodéputés.",
+  "Certains élus le jugent déjà trop limité, avec trop d'exceptions."
+ ],
+ "photos": [
+  15152154,
+  91781296,
+  191799123,
+  65122033,
+  30343877,
+  129470457,
+  53155970,
+  178580761,
+  10517791
+ ],
+ "chiffres": {
+  "6": {
+   "valeur": "1",
+   "unite": "sur 5",
+   "label": "travailleurs de l'UE contactés pendant leur repos"
+  }
+ }
+}
