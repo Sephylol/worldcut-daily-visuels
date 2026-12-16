@@ -1,0 +1,97 @@
+{
+ "format": "journal",
+ "kicker": "Le Journal · 8h30",
+ "date": "Jeudi 17 décembre 2026",
+ "hook": "Le PSG garde la Coupe intercontinentale",
+ "accroche_dite": "Le PSG garde la Coupe intercontinentale. Voici le Journal de ce jeudi.",
+ "sommaire_dit": "Au sommaire : le procès Bolloré, l'hommage à Ginette Kolinka, l'échange de prisonniers en Ukraine, le PSG, l'IA privée d'aides, et un faux journaliste.",
+ "items": [
+  {
+   "rubrique": "Société",
+   "short": "Bolloré : 4 ans avec sursis requis",
+   "headline": "Procès Bolloré : quatre ans de prison avec sursis requis",
+   "body": "Le parquet national financier accuse le milliardaire d'avoir corrompu le président togolais pour obtenir le port de Lomé. Il demande aussi 5 ans d'interdiction de gérer des sociétés, applicables même en cas d'appel.",
+   "phrases": [
+    "Procès pour corruption au Togo : 4 ans de prison avec sursis requis contre Vincent Bolloré.",
+    "Le parquet demande aussi 5 ans d'interdiction de gérer des sociétés, même en cas d'appel."
+   ],
+   "source": "franceinfo",
+   "source_title": "Procès de Vincent Bolloré pour corruption : les réquisitions",
+   "url": "https://www.franceinfo.fr/societe/justice/proces-de-vincent-bollore-pour-corruption-quatre-ans-de-prison-avec-sursis-et-cinq-ans-d-interdiction-de-gerer-des-societes-avec-execution-provisoire-requis-contre-le-milliardaire_8332368.html"
+  },
+  {
+   "rubrique": "Politique",
+   "short": "Hommage à Ginette Kolinka",
+   "headline": "Hommage national à Ginette Kolinka : sa famille sera bien là",
+   "body": "Rescapée d'Auschwitz-Birkenau, morte le 9 décembre à 101 ans, elle est honorée ce jeudi aux Invalides. Opposée à la venue du RN, sa famille avait envisagé de ne pas venir. L'Élysée a confirmé mercredi sa présence.",
+   "phrases": [
+    "Hommage national ce jeudi aux Invalides à Ginette Kolinka, rescapée d'Auschwitz, morte à 101 ans.",
+    "Malgré la venue annoncée du RN, sa famille sera bien présente, confirme l'Élysée."
+   ],
+   "source": "franceinfo, Libération, France 24",
+   "source_title": "La famille de Ginette Kolinka confirme sa présence à l'hommage",
+   "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/la-famille-de-ginette-kolinka-confirme-sa-presence-a-l-hommage-national-de-jeudi_8331876.html"
+  },
+  {
+   "rubrique": "Monde",
+   "short": "Échange record de prisonniers",
+   "headline": "Ukraine et Russie : le plus grand échange de prisonniers de la guerre",
+   "body": "Mercredi au Bélarus, 502 prisonniers ont été libérés de chaque côté, après 500 mardi. Les émissaires américains Steve Witkoff et Jared Kushner y assistaient. Au total, 3 404 personnes doivent être échangées.",
+   "phrases": [
+    "Ukraine et Russie ont échangé 502 prisonniers chacune mercredi au Bélarus, après 500 la veille.",
+    "Le plus grand échange de la guerre, en présence des émissaires de Donald Trump."
+   ],
+   "source": "TV5Monde, AP, Libération",
+   "source_title": "Ukraine et Russie échangent 502 prisonniers de guerre",
+   "url": "https://information.tv5monde.com/international/ukraine-et-russie-echangent-502-prisonniers-de-guerre-en-presence-des-emissaires-americains-2849140"
+  },
+  {
+   "rubrique": "Sport",
+   "short": "Le PSG garde son titre mondial",
+   "headline": "Coupe intercontinentale : le PSG bat Mamelodi Sundowns 2-0",
+   "body": "Au Qatar, Ferran Torres a ouvert le score à la 44e minute et Quentin Ndjantou a doublé la mise à la 87e. Le club de Luis Enrique conserve son titre et décroche son cinquième trophée de 2026.",
+   "phrases": [
+    "Le PSG conserve la Coupe intercontinentale : 2-0 contre les Sud-Africains de Mamelodi Sundowns au Qatar.",
+    "Buts de Ferran Torres et Quentin Ndjantou : c'est le 5e trophée parisien de l'année."
+   ],
+   "photos": [
+    55564841
+   ],
+   "source": "Euronews",
+   "source_title": "Le PSG conserve la Coupe intercontinentale",
+   "url": "https://fr.euronews.com/2026/12/16/le-psg-conserve-la-coupe-intercontinentale-en-battant-mamelodi-sundowns-2-0"
+  },
+  {
+   "rubrique": "Divertissement",
+   "short": "Œuvres 100 % IA : plus d'aides",
+   "headline": "Culture : les œuvres entièrement faites par IA privées d'aides",
+   "body": "Dès le 1er janvier 2027, cinéma, musique, livres ou jeux vidéo entièrement générés par IA ne pourront plus toucher d'aides publiques. Les œuvres hybrides restent éligibles, sur simple déclaration.",
+   "phrases": [
+    "Films, musique ou jeux vidéo faits à 100 pour cent par IA : plus d'aides publiques dès janvier.",
+    "Le ministère de la Culture garde les aides pour les œuvres en partie faites par IA."
+   ],
+   "photos": [
+    146414591
+   ],
+   "source": "franceinfo Culture",
+   "source_title": "Le ministère de la Culture veut exclure les œuvres créées par IA des aides",
+   "url": "https://www.franceinfo.fr/culture/le-ministere-de-la-culture-veut-exclure-les-uvres-creees-par-ia-des-aides-publiques_8332026.html"
+  },
+  {
+   "rubrique": "Vu sur le web",
+   "short": "Faux journaliste, vrai piège",
+   "headline": "Présidentielle : des candidats visés par de faux journalistes",
+   "body": "Début décembre, au moins quatre équipes de candidats ont reçu des e-mails se faisant passer pour Libération, avec un lien piégé. Aucune boîte mail n'a été piratée. L'auteur reste inconnu.",
+   "phrases": [
+    "Vrai : de faux journalistes de Libération ont visé par e-mail au moins 4 équipes de campagne présidentielle.",
+    "Aucune boîte mail n'a été piratée, l'auteur reste inconnu."
+   ],
+   "photos": [
+    146310518
+   ],
+   "source": "Libération (CheckNews)",
+   "source_title": "Une opération d'hameçonnage cible des candidats à la présidentielle",
+   "url": "https://www.liberation.fr/checknews/comment-une-operation-dhameconnage-a-cible-des-equipes-de-candidats-a-la-presidentielle-en-usurpant-lidentite-de-journalistes-de-liberation-20261216_ZRA2FXI7PBFK5NSK3IB6LWV4OU/"
+  }
+ ]
+}
