@@ -17,7 +17,8 @@ Objectif : gagner des abonnés sans toucher à la charte (6 rubriques dans l'ord
 - **Semaine du 16 au 22/12/2026**
 - **Le créneau YouTube du jour (Buffer gratuit = 1 Short/jour) va au Focus de 12h30 en semaine**, plus au Journal de 8h30 : une vidéo à une seule info, plus courte, qui marche mieux sur YouTube. Le run du soir publie donc le Journal de 8h30 avec `--sans-youtube` (Instagram + TikTok). Le Journal de 18h reste Instagram + TikTok. Le week-end, L'hebdo garde YouTube. Si le Focus n'est pas fait un jour, rien ne part sur YouTube ce jour-là (ne pas reprogrammer le Journal). Le 16/12, le Journal de 8h30 était déjà programmé sur YouTube : le changement joue à partir du Journal du 17/12.
 - **Story Instagram** après chaque Journal et Focus (voir § 5).
-- Expérience en cours : YouTube Focus contre Journal. À comparer dans le bilan du 20/12.
+- **Journal à 60 s maximum** (décision de Yohann du 16/12, CONSIGNES.md), dès le Journal du soir du 16/12.
+- Expérience en cours : YouTube Focus contre Journal, et Journal de 60 s contre 75-88 s. À comparer dans le bilan du 20/12.
 <!-- REGLAGES:FIN -->
 
 ## 3. Accroches (hook, accroche_dite, écran d'accroche)
@@ -29,7 +30,7 @@ Objectif : gagner des abonnés sans toucher à la charte (6 rubriques dans l'ord
 ## 4. Titres, légendes et hashtags (recherche YouTube et TikTok)
 Les gens tapent des mots-clés : le titre et la 1re ligne doivent contenir **les mots exacts qu'on chercherait** (nom propre, objet, année).
 - **Titre YouTube et TikTok (= hook passé à buffer_wcd.py)** : mot-clé principal au début, ≤ 70 caractères, avec l'année ou la date si la recherche s'y prête (« Prime de Noël 2026 : versée dès mardi »). Pas d'emoji dans le hook.
-- **1re ligne de la légende** = le hook ; **2e ligne** = une phrase de recherche avec la date en toutes lettres, ex. « Les infos du lundi 14 décembre 2026 en 75 secondes 👇 » (dire la vraie durée, jamais « en une minute » si la vidéo dure plus).
+- **1re ligne de la légende** = le hook ; **2e ligne** = une phrase de recherche avec la date en toutes lettres, ex. « Les infos du lundi 14 décembre 2026 en 60 secondes 👇 » (dire la vraie durée, jamais « en une minute » si la vidéo dure plus).
 - Puis les lignes de rubriques et les sources (CONSIGNES.md § 8), et **une question simple pour faire réagir** en fin de légende, sur le sujet du hook (« Vous partez en vacances pendant la grève ? »). Jamais de question sur un sujet sensible.
 - **Hashtags : 4 à 5**, en fin de légende : `#actu` + `#infos` + 2 ou 3 hashtags du sujet du hook (nom propre ou mot recherché : `#airfrance`, `#greve`, `#budget2027`). Pas de hashtags génériques à rallonge (`#fyp`, `#viral`).
 - TikTok lit le texte de la légende pour la recherche : les mots-clés doivent y être écrits en clair, pas seulement en hashtag.

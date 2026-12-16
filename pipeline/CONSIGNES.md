@@ -40,13 +40,13 @@ Un média structuré, plus un fil d'infos en vrac. Chaque Journal couvre **6 rub
 ## Le Journal : UN fichier `journal.json` pour le carrousel et la vidéo
 Modèle complet : **pipeline/exemple-journal.json**. Champs :
 - `"format": "journal"`, `"kicker"`, `"date"` (« Jeudi 10 décembre 2026 »), `"hook"` (≤ 45 caractères, strictement factuel, jamais sur un sujet sensible).
-- `"accroche_dite"` : la 1re phrase de la vidéo, dite pendant l'écran d'accroche : le hook à l'oral + « Voici le Journal de ce jeudi. » (≤ 20 mots).
+- `"accroche_dite"` : la 1re phrase de la vidéo, dite pendant l'écran d'accroche : le hook à l'oral + « Voici le Journal de ce jeudi. » (≤ 16 mots).
 - `"sommaire_dit"` : **écran « Au sommaire » au début de chaque vidéo du Journal (demande de Yohann, 11/12/2026)**, juste après l'accroche : la liste des rubriques du jour s'affiche ligne par ligne (numéro, rubrique en couleur, `short`) pendant que la voix dit cette phrase. Une phrase courte (≤ 25 mots) qui cite chaque info en 2-4 mots, dans l'ordre des rubriques, ex. « Au sommaire : la cocaïne aux Antilles, Lecornu et la censure, l'appel de Netanyahou, Marcel Hirscher, Don McLean et Punch, le petit singe. » Absent : construit à partir des `short` (moins naturel à l'oral).
 - `"items"` : une info par rubrique (l'ordre est remis tout seul) :
   - `"rubrique"` : exactement un des 6 noms ;
   - carrousel : `"short"` (≤ 38 caractères, sommaire), `"headline"` (≤ 70), `"body"` (≤ 260), `"source"`, `"source_title"`, `"url"` ;
-  - vidéo : `"phrases"` = **1 ou 2 phrases** (≤ 18 mots chacune, ~20-25 mots par rubrique), écrites pour l'oral ; `"photos"` = pageids Wikimedia Commons, une par phrase (voir plus bas). Sujet sensible : pas de `"photos"`.
-- Total visé : accroche + sommaire (~10 s) + 6 rubriques × ~10 s ≈ 70-80 s. Plus long = raccourcir les phrases.
+  - vidéo : `"phrases"` = **1 phrase** (≤ 16 mots, ~6-7 s), écrite pour l'oral, qui va droit à la conséquence ; `"photos"` = pageids Wikimedia Commons, une par phrase (voir plus bas). Sujet sensible : pas de `"photos"`.
+- **Durée : 60 s MAXIMUM, outro comprise (décision de Yohann du 16/12/2026, les vidéos courtes font plus de vues)** : accroche + sommaire ≈ 10 s, 6 rubriques × ~7 s, outro 3,5 s. Après le rendu, vérifier `ffprobe -v error -show_entries format=duration -of csv=p=0 <dossier>/reel.mp4` : au-dessus de 60 s, raccourcir les phrases (ou le `sommaire_dit`), supprimer `reel-voix.*` et relancer. Le sommaire et les 6 rubriques restent.
 
 ## Le Focus : un sujet, tout ce qu'il faut savoir
 UN fichier `focus.json` pour le carrousel et la vidéo (modèle : **pipeline/exemple-focus.json**) :
