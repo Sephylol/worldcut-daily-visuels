@@ -1,0 +1,97 @@
+{
+ "format": "journal",
+ "kicker": "Le Journal · 18h",
+ "date": "Jeudi 17 décembre 2026",
+ "hook": "TikTok : 1,91 milliard d'euros d'amende",
+ "accroche_dite": "TikTok écope d'une amende de 1,91 milliard d'euros. Voici le Journal de ce jeudi soir.",
+ "sommaire_dit": "Au sommaire : la taxe sur les indemnités, Bayrou relaxé, Trump et l'affaire Epstein, les Bleues du handball, Harry Potter, et TikTok.",
+ "items": [
+  {
+   "rubrique": "Société",
+   "short": "Licenciement : indemnités taxées",
+   "headline": "Licenciements : le gouvernement veut taxer les grosses indemnités",
+   "body": "Le budget 2027 prévoit de taxer les indemnités de licenciement ou de rupture conventionnelle au-delà de 48 000 euros, y compris celles déjà versées en 2026. Les syndicats dénoncent une mesure « injuste » ; le gouvernement dit viser 5 % des indemnités.",
+   "phrases": [
+    "Indemnités de licenciement : taxe prévue au-delà de 48 000 euros, même pour celles versées en 2026."
+   ],
+   "source": "franceinfo",
+   "source_title": "Le gouvernement veut instaurer une taxe sur les indemnités et la rendre rétroactive",
+   "url": "https://www.franceinfo.fr/economie/budget/mauvaise-surprise-pour-les-salaries-en-situation-de-licenciement-ou-de-rupture-conventionnelle-le-gouvernement-veut-instaurer-une-taxe-sur-les-indemnites-et-la-rendre-retroactive_8333109.html"
+  },
+  {
+   "rubrique": "Politique",
+   "short": "Bayrou relaxé en appel",
+   "headline": "Assistants du MoDem : François Bayrou de nouveau relaxé en appel",
+   "body": "Jugé en appel à Paris, l'ancien Premier ministre a été relaxé jeudi, comme en première instance en 2024. L'accusation avait requis deux ans de prison avec sursis, 50 000 euros d'amende et trois ans d'inéligibilité avec sursis.",
+   "phrases": [
+    "François Bayrou est de nouveau relaxé en appel dans l'affaire des assistants parlementaires du MoDem."
+   ],
+   "photos": [
+    31704285
+   ],
+   "source": "franceinfo avec AFP",
+   "source_title": "François Bayrou à nouveau relaxé en appel",
+   "url": "https://www.franceinfo.fr/politique/modem/assistants-parlementaires-du-modem/francois-bayrou-a-nouveau-relaxe-en-appel-dans-l-affaire-des-assistants-parlementaires-d-eurodeputes-du-modem_8333589.html"
+  },
+  {
+   "rubrique": "Monde",
+   "short": "Epstein : le veto de Trump",
+   "headline": "Affaire Epstein : Trump met son veto à la loi sur la transparence",
+   "body": "Adopté à la quasi-unanimité par le Congrès début décembre, le texte obligeait le ministère de la Justice à publier davantage de documents. Des élus promettent de passer outre, ce qui exige une majorité des deux tiers dans chaque chambre.",
+   "phrases": [
+    "Donald Trump bloque par veto une loi imposant la publication de documents de l'affaire Epstein."
+   ],
+   "photos": [
+    36788775
+   ],
+   "source": "franceinfo avec AFP",
+   "source_title": "Donald Trump met son veto à une loi sur l'affaire Epstein",
+   "url": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/donald-trump-met-son-veto-a-une-loi-contraignant-le-ministere-de-la-justice-a-publier-des-documents-dans-l-affaire-epstein_8332989.html"
+  },
+  {
+   "rubrique": "Sport",
+   "short": "Handball : les Bleues en demies",
+   "headline": "Euro de handball : les Bleues qualifiées pour les demi-finales",
+   "body": "Victorieuses de la Croatie (23-15) mercredi à Katowice, les Françaises ont ensuite profité de la victoire de l'Allemagne sur les Pays-Bas (31-29). Elles affronteront la Norvège en demi-finales.",
+   "phrases": [
+    "Euro de handball : victorieuses de la Croatie, les Bleues affronteront la Norvège en demi-finales."
+   ],
+   "photos": [
+    1533672
+   ],
+   "source": "franceinfo: sport",
+   "source_title": "Les handballeuses françaises qualifiées pour les demi-finales de l'Euro",
+   "url": "https://www.franceinfo.fr/sports/handball/les-handballeuses-francaises-remplissent-leur-part-du-contrat-mais-ne-sont-pas-encore-qualifiees-pour-les-demi-finales-de-l-euro_8332128.html"
+  },
+  {
+   "rubrique": "Divertissement",
+   "short": "Harry Potter : la série arrive",
+   "headline": "Série Harry Potter : avant-première à Londres, sans les fans",
+   "body": "HBO a présenté mercredi soir à Leicester Square les deux premiers épisodes, sous la pluie. Les fans avaient été priés de ne pas venir, pour des raisons de sécurité, et J.K. Rowling était absente. Lancement le 25 décembre.",
+   "phrases": [
+    "Avant-première à Londres pour la série Harry Potter, sans les fans : lancement le 25 décembre."
+   ],
+   "photos": [
+    118678899
+   ],
+   "source": "franceinfo Culture",
+   "source_title": "Avant-première de la série Harry Potter à Londres, sans les fans",
+   "url": "https://www.franceinfo.fr/culture/series/avant-premiere-mondiale-d-harry-potter-a-londres-en-grande-pompe-mais-sans-les-fans_8333154.html"
+  },
+  {
+   "rubrique": "Vu sur le web",
+   "short": "TikTok : amende record de l'UE",
+   "headline": "TikTok : 1,91 milliard d'euros d'amende de l'Union européenne",
+   "body": "Bruxelles reproche au réseau des fonctionnalités « addictives » qui nuisent au bien-être des utilisateurs, notamment des mineurs. Un montant jamais vu au titre du règlement sur les services numériques. TikTok conteste fermement la décision.",
+   "phrases": [
+    "L'Europe inflige à TikTok 1,91 milliard d'euros d'amende pour ses fonctionnalités jugées addictives."
+   ],
+   "photos": [
+    53155970
+   ],
+   "source": "franceinfo avec AFP",
+   "source_title": "L'UE inflige une amende de près de 2 milliards à TikTok",
+   "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/tiktok/l-union-europeenne-inflige-une-amende-de-pres-de-2-milliards-a-tiktok-pour-atteinte-au-bien-etre-des-utilisateurs_8333604.html"
+  }
+ ]
+}
