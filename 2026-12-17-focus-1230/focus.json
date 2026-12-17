@@ -1,0 +1,61 @@
+{
+ "format": "focus",
+ "rubrique": "Politique",
+ "hook": "Le Pen fixée sur son sort avant le 1er tour",
+ "source": "franceinfo, AFP, RFI",
+ "items": [
+  {
+   "label": "Ce qui s'est passé",
+   "headline": "La Cour de cassation rejette les QPC de Marine Le Pen",
+   "body": "Mercredi, la Cour de cassation a refusé de transmettre au Conseil constitutionnel les questions de constitutionnalité de la candidate RN, jugées « irrecevables » ou « pas sérieuses ». Son pourvoi sera examiné le 4 mars 2027.",
+   "source": "franceinfo",
+   "source_title": "Affaire des assistants d'eurodéputés du FN : le pourvoi de Marine Le Pen sera examiné le 4 mars",
+   "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/tout-comprendre-au-proces-des-assistants-parlementaires-fn/affaire-des-assistants-d-eurodeputes-du-fn-le-pourvoi-de-marine-le-pen-sera-examine-le-4-mars-la-cour-de-cassation-ayant-decide-de-ne-pas-transmettre-de-qpc-au-conseil-constitutionnel_8330304.html"
+  },
+  {
+   "label": "Pourquoi c'est important",
+   "headline": "Une décision attendue quelques jours avant le 1er tour",
+   "body": "La Cour se prononcera environ quatre semaines après le 4 mars, soit début avril. Condamnée en appel pour détournement de fonds publics européens, Marine Le Pen a été laissée éligible pour 2027, avec 15 mois d'inéligibilité ferme.",
+   "source": "AFP, TV5Monde",
+   "source_title": "La Cour de cassation rejette la QPC de Marine Le Pen, audience au fond le 4 mars",
+   "url": "https://information.tv5monde.com/france/la-cour-de-cassation-rejette-la-qpc-de-marine-le-pen-audience-au-fond-le-4-mars-2849133"
+  },
+  {
+   "label": "Et maintenant ?",
+   "headline": "Condamnation définitive ou nouveau procès",
+   "body": "Si le pourvoi est rejeté, la condamnation devient définitive. Si l'arrêt d'appel est cassé, un nouveau procès sera ordonné, et le jugement de première instance, avec 5 ans d'inéligibilité, retrouverait ses droits d'ici là.",
+   "source": "RFI, AFP",
+   "source_title": "France : la QPC de Marine Le Pen rejetée, son pourvoi examiné le 4 mars 2027",
+   "url": "https://www.rfi.fr/fr/france/20261216-france-la-cour-de-cassation-rejette-la-qpc-de-marine-le-pen-audience-au-fond-le-4-mars"
+  }
+ ],
+ "phrases": [
+  "Marine Le Pen saura quelques jours avant le premier tour si sa condamnation devient définitive.",
+  "Mercredi, la Cour de cassation a rejeté les questions de constitutionnalité soulevées par la candidate du Rassemblement national.",
+  "Son pourvoi sera donc examiné le 4 mars 2027, avec une décision environ 4 semaines plus tard.",
+  "Pourquoi c'est important ? La candidate a été condamnée en appel pour détournement de fonds publics européens.",
+  "Sa peine : 3 ans de prison, dont 1 an sous bracelet électronique, et 100 000 euros d'amende.",
+  "La cour d'appel l'a laissée éligible pour 2027, avec 15 mois d'inéligibilité ferme.",
+  "Et maintenant ? Si la Cour rejette son pourvoi, sa condamnation deviendra définitive.",
+  "Si l'arrêt d'appel est cassé, un nouveau procès sera ordonné.",
+  "D'ici là, le jugement de première instance, avec 5 ans d'inéligibilité, retrouverait ses droits."
+ ],
+ "photos": [
+  31704285,
+  163568762,
+  38027380,
+  167417834,
+  2792142,
+  18839824,
+  32065265,
+  21054979,
+  198721785
+ ],
+ "chiffres": {
+  "4": {
+   "valeur": "3",
+   "unite": "ans",
+   "label": "de prison, dont 1 an sous bracelet électronique"
+  }
+ }
+}
