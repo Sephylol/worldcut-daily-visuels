@@ -1,0 +1,97 @@
+{
+ "format": "journal",
+ "kicker": "Le Journal · 8h30",
+ "date": "Vendredi 18 décembre 2026",
+ "hook": "Hausse des taux BCE : crédits plus chers",
+ "accroche_dite": "Votre crédit va coûter plus cher : la BCE relève ses taux. Voici le Journal de ce vendredi.",
+ "sommaire_dit": "Au sommaire : les taux de la BCE, les armes des policiers, Trump et l'affaire Epstein, Cristiano Ronaldo, Serge Moati, et les réseaux sociaux avant 15 ans.",
+ "items": [
+  {
+   "rubrique": "Société",
+   "short": "Crédit immo : environ 50 € de plus",
+   "headline": "Taux de la BCE : votre crédit immobilier pourrait coûter 50 € de plus",
+   "body": "La BCE relève de nouveau ses taux d'un quart de point, sa troisième hausse de l'année. Pour une mensualité de 1 000 euros, la hausse serait de l'ordre de 50 euros par mois, selon le patron de SeLoger. Les prêts seront aussi plus durs à obtenir.",
+   "phrases": [
+    "Taux de la BCE en hausse : une mensualité de 1 000 euros pourrait coûter 50 euros de plus."
+   ],
+   "source": "franceinfo (France Inter)",
+   "source_title": "La hausse des taux de la BCE pèse sur le crédit immobilier",
+   "url": "https://www.franceinfo.fr/economie/inflation/avec-la-hausse-des-taux-de-la-bce-votre-credit-immobilier-pourrait-vous-couter-50-euros-de-plus-par-mois_8334006.html",
+   "photos": [
+    68347130
+   ]
+  },
+  {
+   "rubrique": "Politique",
+   "short": "Armes des policiers : loi validée",
+   "headline": "Usage des armes : les Sages valident la présomption pour les policiers",
+   "body": "Le Conseil constitutionnel a validé jeudi, avec deux réserves, la loi qui présume que policiers et gendarmes ont agi légalement quand ils font usage de leur arme. La gauche, qui l'avait saisi, parle de « permis de tuer » ; Laurent Nuñez salue la décision.",
+   "phrases": [
+    "Le Conseil constitutionnel valide la loi qui présume légal l'usage des armes par policiers et gendarmes."
+   ],
+   "photos": [
+    181167376
+   ],
+   "source": "franceinfo avec AFP",
+   "source_title": "Le Conseil constitutionnel valide la présomption d'usage légal des armes",
+   "url": "https://www.franceinfo.fr/faits-divers/police/le-conseil-constitutionnel-valide-la-loi-instaurant-une-presomption-d-usage-legal-des-armes-par-les-forces-de-l-ordre_8334117.html"
+  },
+  {
+   "rubrique": "Monde",
+   "short": "Epstein : le Congrès défie Trump",
+   "headline": "Affaire Epstein : le Congrès passe outre le veto de Donald Trump",
+   "body": "Les députés (415 voix contre 5) puis les sénateurs (98 contre 1) ont annulé jeudi le veto du président. La loi, qui oblige le ministère de la Justice à publier davantage de documents du dossier Epstein, prend donc force de loi.",
+   "phrases": [
+    "Le Congrès américain annule le veto de Donald Trump : la loi sur les documents Epstein s'applique."
+   ],
+   "photos": [
+    17772530
+   ],
+   "source": "franceinfo avec AFP",
+   "source_title": "Epstein : le Congrès contourne le veto de Donald Trump",
+   "url": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/le-congres-americain-contourne-a-la-quasi-unanimite-le-veto-de-donald-trump-qui-s-opposait-a-une-loi-visant-plus-de-transparence-dans-l-affaire-epstein_8334078.html"
+  },
+  {
+   "rubrique": "Sport",
+   "short": "Ronaldo à 9 buts des 1 000",
+   "headline": "Cristiano Ronaldo n'est plus qu'à neuf buts des 1 000 en carrière",
+   "body": "Auteur d'un doublé mercredi avec Al-Nassr face à Al-Fayha (4-2), le Portugais de 41 ans compte 991 buts en matchs officiels. Il serait le premier à atteindre cette barre, mais il ne lui reste que trois matchs à jouer d'ici la fin de l'année.",
+   "phrases": [
+    "Cristiano Ronaldo marque un doublé et n'est plus qu'à 9 buts des 1 000 buts en carrière."
+   ],
+   "photos": [
+    114415213
+   ],
+   "source": "franceinfo",
+   "source_title": "Cristiano Ronaldo se rapproche des 1 000 buts",
+   "url": "https://www.franceinfo.fr/sports/foot/cristiano-ronaldo/apres-un-double-avec-al-nassr-cristiano-ronaldo-se-rapproche-encore-un-peu-plus-des-1-000-buts-en-carriere_8333388.html"
+  },
+  {
+   "rubrique": "Divertissement",
+   "short": "Serge Moati est mort à 80 ans",
+   "headline": "Le journaliste Serge Moati, figure de « Ripostes », est mort à 80 ans",
+   "body": "Documentariste et ancien conseiller audiovisuel de François Mitterrand, il avait animé l'émission politique « Ripostes » au début des années 2000 et dirigé FR3. Il est mort jeudi d'un infarctus, a annoncé sa famille.",
+   "phrases": [
+    "Le journaliste et documentariste Serge Moati, qui présentait l'émission Ripostes, est mort à 80 ans."
+   ],
+   "source": "franceinfo avec AFP",
+   "source_title": "Le journaliste Serge Moati est mort à 80 ans",
+   "url": "https://www.franceinfo.fr/economie/medias/le-journaliste-et-documentariste-serge-moati-presentateur-de-l-emission-politique-ripostes-est-mort-a-l-age-de-80-ans_8333943.html"
+  },
+  {
+   "rubrique": "Vu sur le web",
+   "short": "Réseaux interdits aux -15 ans en août",
+   "headline": "Réseaux sociaux interdits aux moins de 15 ans : le calendrier fixé",
+   "body": "Le projet de loi présenté jeudi en Conseil des ministres vise les plateformes aux fonctionnalités jugées addictives. Entrée en vigueur visée le 1er avril pour les nouveaux comptes, puis le 1er août pour tous. Examen à l'Assemblée le 18 janvier.",
+   "phrases": [
+    "Interdiction des réseaux sociaux aux moins de 15 ans : nouveaux comptes au 1er avril, tous en août."
+   ],
+   "photos": [
+    53155970
+   ],
+   "source": "franceinfo",
+   "source_title": "Réseaux sociaux avant 15 ans : généralisation visée en août",
+   "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-le-gouvernement-vise-une-generalisation-de-la-mesure-en-aout_8333667.html"
+  }
+ ]
+}
