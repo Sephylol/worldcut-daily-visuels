@@ -4,6 +4,8 @@
 
 > **NE PAS utiliser le connecteur Buffer de Claude (`mcp__Buffer__*`)** : il est relié à un autre compte Buffer, celui de Retiens Ce Nom (autre projet de Yohann, ne jamais y publier ni y toucher). Pour WorldCut Daily, on passe **uniquement par le script `pipeline/buffer_wcd.py`** (API Buffer avec la clé du compte WorldCut Daily, fournie par l'environnement : secret réseau sur api.buffer.com et uploads.buffer.com, ou variable `BUFFER_WCD_KEY`). Ne jamais écrire la clé dans le dépôt ni dans le fil.
 
+> **CARROUSELS INSTAGRAM EN PAUSE 24 H (Yohann, nuit du 16 au 17/12/2026, après 3 refus « spam » d'Instagram le 16/12)** : AUCUN carrousel le jeudi 17/12/2026 (ni Journal 9h00, ni Focus 13h00, ni Journal 18h30 : `buffer_wcd.py carrousel` interdit ce jour-là). Reprise automatique à partir du vendredi 18/12/2026 (1er carrousel : Journal du 18/12 à 9h00, qui suit la validation de Yohann). La vidéo, elle, continue normalement.
+
 > **CARROUSELS INSTAGRAM REPRIS (Yohann, 15/12/2026)** : la pause du 10/12 est levée. Chaque Journal, Focus et L'hebdo a de nouveau son carrousel Instagram, 30 min après la vidéo (voir § 1 bis). Les textes des tâches planifiées qui parlent encore de pause sont obsolètes : ce fichier prime.
 
 Compte Buffer WorldCut Daily : plan gratuit, 3 chaînes (YouTube « WORLDCUT DAILY », TikTok worldcut_daily, Instagram worldcut_daily), 10 posts programmés à l'avance au maximum. Pas de quota mensuel de publication. Un post Buffer = une chaîne : une vidéo vers 3 réseaux = 3 posts (le script s'en charge). Fuseau Europe/Paris.
