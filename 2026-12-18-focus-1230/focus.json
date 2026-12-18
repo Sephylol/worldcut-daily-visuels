@@ -1,0 +1,63 @@
+{
+ "format": "focus",
+ "rubrique": "Société",
+ "hook": "Paris-Toulouse : ligne coupée jusqu'au 29/12",
+ "source": "franceinfo, AFP, France 3 Occitanie",
+ "items": [
+  {
+   "label": "Ce qui s'est passé",
+   "headline": "Une rame d'essai Oxygène a déraillé près de Montauban",
+   "body": "Le 10 décembre, une rame d'essai du futur Intercités Oxygène a quitté les rails 3 km avant la gare de Montauban. Elle roulait à vide ; les 11 personnes à bord n'ont pas été blessées.",
+   "source": "France 3 Occitanie",
+   "source_title": "Les 5 conséquences importantes du déraillement du nouveau train Intercités Oxygène",
+   "url": "https://france3-regions.franceinfo.fr/occitanie/tarn-et-garonne/montauban/un-incident-majeur-les-5-consequences-importantes-du-deraillement-du-nouveau-train-intercites-oxygene-pres-de-montauban-3467714.html"
+  },
+  {
+   "label": "Pourquoi c'est important",
+   "headline": "Noël sans train entre Cahors et Montauban",
+   "body": "Jean Castex, PDG de la SNCF, parle de « dégâts très importants » sur 200 km. Le trafic reprendra le 22 décembre entre Brive et Cahors, puis le 29 décembre entre Cahors et Montauban.",
+   "source": "franceinfo / AFP",
+   "source_title": "Jean Castex parle de « dégâts très importants » sur 200 km de voies",
+   "url": "https://www.franceinfo.fr/economie/transports/sncf/apres-le-deraillement-d-une-rame-d-essai-sur-la-ligne-paris-toulouse-jean-castex-parle-de-degats-tres-importants-sur-200-km-de-voies_8334219.html"
+  },
+  {
+   "label": "Et maintenant ?",
+   "headline": "Les nouveaux Intercités risquent un nouveau retard",
+   "body": "Trois enquêtes sont ouvertes et les essais sont suspendus. Les rames Oxygène, attendues à l'été 2027, pourraient encore être retardées ; les vieilles voitures Corail devront continuer à rouler.",
+   "source": "France 3 Occitanie",
+   "source_title": "Les 5 conséquences importantes du déraillement du nouveau train Intercités Oxygène",
+   "url": "https://france3-regions.franceinfo.fr/occitanie/tarn-et-garonne/montauban/un-incident-majeur-les-5-consequences-importantes-du-deraillement-du-nouveau-train-intercites-oxygene-pres-de-montauban-3467714.html"
+  }
+ ],
+ "phrases": [
+  "Pas de train entre Toulouse et Cahors pour Noël : la ligne Paris-Toulouse est coupée jusqu'au 29 décembre.",
+  "Le 10 décembre, une rame d'essai du futur Intercités Oxygène a déraillé près de Montauban.",
+  "Elle roulait à vide et les 11 personnes à bord n'ont pas été blessées.",
+  "Pourquoi c'est important ? Le PDG de la SNCF, Jean Castex, parle de dégâts très importants sur 200 kilomètres.",
+  "Le trafic reprendra le 22 décembre entre Brive et Cahors, puis le 29 décembre jusqu'à Montauban.",
+  "Et maintenant ? Trois enquêtes sont ouvertes et les essais des nouveaux trains sont suspendus.",
+  "Leur mise en service, prévue à l'été 2027, pourrait encore être retardée.",
+  "En attendant, les vieilles voitures Corail vont devoir continuer à rouler sur la ligne."
+ ],
+ "photos": [
+  42558918,
+  81031220,
+  41752796,
+  173549903,
+  65869519,
+  202956401,
+  65869517,
+  25697331
+ ],
+ "chiffres": {
+  "3": {
+   "valeur": "200",
+   "unite": "km",
+   "label": "de voies touchées par les dégâts"
+  }
+ },
+ "saviez_vous": {
+  "texte": "Les 28 rames Oxygène ont été financées par l'État à hauteur de 715 millions d'euros.",
+  "source": "France 3 Occitanie"
+ }
+}
