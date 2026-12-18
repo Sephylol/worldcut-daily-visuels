@@ -9,7 +9,7 @@ Objectif : gagner des abonnés sans toucher à la charte (6 rubriques dans l'ord
 - **YouTube = notre meilleur réseau** : 654 vues en moyenne par Short, contre 279 sur TikTok et 94 sur Instagram (carrousels compris).
 - **Les vidéos courtes à une seule info font plus de vues partout** : YouTube 720 vues (Flash/alerte, 20-40 s) contre 435 (Journal, 60-88 s) ; TikTok 302 contre 228 ; Instagram 154 contre 84.
 - **Ce qui marche : l'info pratique qui change le quotidien.** Grève Air France à Noël = 1 224 vues et 28 partages sur Instagram (notre seul post vraiment partagé), places à la fac, rachat de M6, changement de Premier ministre en Israël. Ce qui marche moins : climat/science (banquise : 211 vues TikTok), sujets sans conséquence directe.
-- **Carrousels Instagram : 2 vues en moyenne** (11 publiés). Ils ne touchent presque personne ; on les garde (choix de Yohann du 15/12), le bilan hebdo continue de les mesurer.
+- **Carrousels Instagram : 2 vues en moyenne** (11 publiés). Ils ne touchent presque personne ; **supprimés le 18/12/2026 par Yohann** (« ça fait 0 vues ») : sur Instagram on ne publie plus que la vidéo (reel) et la story. Ne pas les reproposer dans les réglages hebdo.
 - **Horaires** : pas d'écart net sur YouTube et TikTok ; sur Instagram, le soir (18h) fait 142 vues contre 60 le matin. On garde le planning.
 
 ## 2. Réglages appliqués (mis à jour chaque semaine par le bilan du dimanche)

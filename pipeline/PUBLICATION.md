@@ -4,9 +4,7 @@
 
 > **NE PAS utiliser le connecteur Buffer de Claude (`mcp__Buffer__*`)** : il est relié à un autre compte Buffer, celui de Retiens Ce Nom (autre projet de Yohann, ne jamais y publier ni y toucher). Pour WorldCut Daily, on passe **uniquement par le script `pipeline/buffer_wcd.py`** (API Buffer avec la clé du compte WorldCut Daily, fournie par l'environnement : secret réseau sur api.buffer.com et uploads.buffer.com, ou variable `BUFFER_WCD_KEY`). Ne jamais écrire la clé dans le dépôt ni dans le fil.
 
-> **CARROUSELS INSTAGRAM EN PAUSE 24 H (Yohann, nuit du 16 au 17/12/2026, après 3 refus « spam » d'Instagram le 16/12)** : AUCUN carrousel le jeudi 17/12/2026 (ni Journal 9h00, ni Focus 13h00, ni Journal 18h30 : `buffer_wcd.py carrousel` interdit ce jour-là). Reprise automatique à partir du vendredi 18/12/2026 (1er carrousel : Journal du 18/12 à 9h00, qui suit la validation de Yohann). La vidéo, elle, continue normalement.
-
-> **CARROUSELS INSTAGRAM REPRIS (Yohann, 15/12/2026)** : la pause du 10/12 est levée. Chaque Journal, Focus et L'hebdo a de nouveau son carrousel Instagram, 30 min après la vidéo (voir § 1 bis). Les textes des tâches planifiées qui parlent encore de pause sont obsolètes : ce fichier prime.
+> **CARROUSELS INSTAGRAM SUPPRIMÉS (décision de Yohann, 18/12/2026 au soir : « ça ne prend pas, ça fait 0 vues »)** : plus AUCUN carrousel, pour aucun format (Journal, Focus, L'hebdo, alerte), à partir du samedi 19/12/2026 et sans date de reprise. `buffer_wcd.py carrousel` est bloqué. Sur Instagram, c'est la **vidéo récap** qui part (reel, même vidéo que TikTok/YouTube), plus la story. Le rendu `render.py` reste utile pour la couverture `01.png` (aperçu montré à Yohann), mais les slides ne sont plus publiées. **Tout texte de tâche planifiée ou paragraphe plus bas qui parle de carrousel à publier est obsolète : ce bandeau prime.** Ne reprendre les carrousels que sur demande explicite de Yohann.
 
 Compte Buffer WorldCut Daily : plan gratuit, 3 chaînes (YouTube « WORLDCUT DAILY », TikTok worldcut_daily, Instagram worldcut_daily), 10 posts programmés à l'avance au maximum. Pas de quota mensuel de publication. Un post Buffer = une chaîne : une vidéo vers 3 réseaux = 3 posts (le script s'en charge). Fuseau Europe/Paris.
 
@@ -29,7 +27,7 @@ Il relance une fois un réseau refusé. Il affiche l'`id` et le statut de chaque
 - **`--sans-youtube`** : pas de post YouTube. Buffer gratuit n'accepte qu'**1 Short par jour** sur YouTube : depuis le 16/12/2026 il est réservé au Focus de 12h30 en semaine (pipeline/CROISSANCE.md § 2). Le Journal de 8h30 et celui de 18h partent avec `--sans-youtube` ; L'hebdo du week-end garde YouTube.
 - **Run du soir** (Journal 8h30 à valider) : `--essai` envoie la vidéo et vérifie tout sans créer de post ; après le « ok » de Yohann, relancer sans `--essai`.
 
-## 1 bis. Publier le carrousel (Instagram seul)
+## 1 bis. ~~Publier le carrousel~~ (SUPPRIMÉ le 18/12/2026, ne plus faire)
 Après le push sur main des slides `01.png`, `02.png`… (2 à 10) et de `legende.txt` :
 
 `python3 -I pipeline/buffer_wcd.py carrousel <dossier> <AAAA-MM-JJTHH:MM>` (30 min après la vidéo : Journal 9h00 / 18h30, Focus 13h00, L'hebdo 10h30)
@@ -47,4 +45,4 @@ Après le push sur main de `story.png` (rendue par `python3 -I pipeline/story.py
 ## Historique
 - 4/12 au 8/12/2026 12h : Metricool (blogId 8562142), abandonné (limite du plan gratuit).
 - 8/12 au 13/12/2026 : Indiepost, abandonné (30 posts API par mois sur le plan gratuit, carrousels en double).
-- Depuis le 13/12/2026 : Buffer. Carrousels Instagram repris le 15/12/2026 (1er : Journal du 16/12 à 9h00).
+- Depuis le 13/12/2026 : Buffer. Carrousels Instagram repris le 15/12/2026, en pause le 17/12 (refus « spam »), supprimés définitivement le 18/12/2026 au soir (Yohann : 0 vues, il préfère la vidéo récap).
