@@ -21,6 +21,7 @@ Commandes :
   python3 -I pipeline/buffer_wcd.py carrousel <dossier> <AAAA-MM-JJTHH:MM> [--essai]
       <dossier> doit contenir 01.png, 02.png… (déjà poussés sur main) et legende.txt.
       Crée UN post carrousel sur la chaîne Instagram WorldCut Daily (2 à 10 slides).
+      BLOQUÉ depuis le 18/12/2026 (carrousels supprimés par Yohann) : --force requis.
   python3 -I pipeline/buffer_wcd.py story <dossier> <AAAA-MM-JJTHH:MM> [--essai]
       <dossier> doit contenir story.png (pipeline/story.py, déjà poussée sur main).
       Crée UNE story Instagram (publication automatique, sans sticker).
@@ -184,6 +185,9 @@ def video(dossier, quand, hook, maintenant=False, essai=False, sans_youtube=Fals
 
 
 def carrousel(dossier, quand, essai=False):
+    if "--force" not in sys.argv:
+        sys.exit("[buffer] carrousels Instagram supprimés par Yohann le 18/12/2026 : rien publié "
+                 "(seule la vidéo récap part). --force pour passer outre, seulement sur sa demande explicite.")
     dossier = dossier.rstrip("/")
     nom_dossier = os.path.basename(dossier)
     legende = open(os.path.join(dossier, "legende.txt"), encoding="utf-8").read().strip()
