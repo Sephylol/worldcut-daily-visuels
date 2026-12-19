@@ -1,0 +1,100 @@
+{
+ "format": "journal",
+ "kicker": "L'hebdo",
+ "date": "Samedi 19 décembre 2026",
+ "hook": "Réseaux interdits aux -15 ans : le calendrier",
+ "accroche_dite": "Réseaux sociaux avant 15 ans : le calendrier de l'interdiction est fixé. Voici L'hebdo de ce samedi.",
+ "sommaire_dit": "Au sommaire : les taux de la BCE, Marine Le Pen, Trump et l'affaire Epstein, le PSG, Harry Potter, et les réseaux sociaux avant 15 ans.",
+ "items": [
+  {
+   "rubrique": "Société",
+   "short": "Crédit immo : environ 50 € de plus",
+   "headline": "Taux de la BCE : votre crédit immobilier pourrait coûter 50 € de plus",
+   "body": "La BCE relève de nouveau ses taux d'un quart de point, sa troisième hausse de l'année. Pour une mensualité de 1 000 euros, la hausse serait de l'ordre de 50 euros par mois, selon le patron de SeLoger. Les prêts seront aussi plus durs à obtenir.",
+   "phrases": [
+    "Taux de la BCE en hausse : une mensualité de 1 000 euros pourrait coûter 50 euros de plus."
+   ],
+   "source": "franceinfo (France Inter)",
+   "source_title": "La hausse des taux de la BCE pèse sur le crédit immobilier",
+   "url": "https://www.franceinfo.fr/economie/inflation/avec-la-hausse-des-taux-de-la-bce-votre-credit-immobilier-pourrait-vous-couter-50-euros-de-plus-par-mois_8334006.html",
+   "photos": [
+    68347130
+   ]
+  },
+  {
+   "rubrique": "Politique",
+   "short": "Le Pen fixée avant le 1er tour",
+   "headline": "Marine Le Pen saura avant le 1er tour si sa condamnation est définitive",
+   "body": "La Cour de cassation a rejeté mercredi ses questions de constitutionnalité. Son pourvoi sera examiné le 4 mars 2027, avec une décision environ 4 semaines plus tard, quelques jours avant le premier tour.",
+   "phrases": [
+    "Marine Le Pen saura quelques jours avant le premier tour si sa condamnation devient définitive."
+   ],
+   "photos": [
+    31704285
+   ],
+   "source": "franceinfo",
+   "source_title": "Affaire des assistants d'eurodéputés du FN : le pourvoi de Marine Le Pen sera examiné le 4 mars",
+   "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/tout-comprendre-au-proces-des-assistants-parlementaires-fn/affaire-des-assistants-d-eurodeputes-du-fn-le-pourvoi-de-marine-le-pen-sera-examine-le-4-mars-la-cour-de-cassation-ayant-decide-de-ne-pas-transmettre-de-qpc-au-conseil-constitutionnel_8330304.html"
+  },
+  {
+   "rubrique": "Monde",
+   "short": "Epstein : le Congrès défie Trump",
+   "headline": "Affaire Epstein : le Congrès passe outre le veto de Donald Trump",
+   "body": "Les députés (415 voix contre 5) puis les sénateurs (98 contre 1) ont annulé jeudi le veto du président. La loi, qui oblige le ministère de la Justice à publier davantage de documents du dossier Epstein, prend donc force de loi.",
+   "phrases": [
+    "Le Congrès américain annule le veto de Donald Trump : la loi sur les documents Epstein s'applique."
+   ],
+   "photos": [
+    17772530
+   ],
+   "source": "franceinfo avec AFP",
+   "source_title": "Epstein : le Congrès contourne le veto de Donald Trump",
+   "url": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/le-congres-americain-contourne-a-la-quasi-unanimite-le-veto-de-donald-trump-qui-s-opposait-a-une-loi-visant-plus-de-transparence-dans-l-affaire-epstein_8334078.html"
+  },
+  {
+   "rubrique": "Sport",
+   "short": "Le PSG garde son titre mondial",
+   "headline": "Coupe intercontinentale : le PSG bat Mamelodi Sundowns 2-0",
+   "body": "Au Qatar, Ferran Torres a ouvert le score à la 44e minute et Quentin Ndjantou a doublé la mise à la 87e. Le club de Luis Enrique conserve son titre et décroche son cinquième trophée de 2026.",
+   "phrases": [
+    "Le PSG conserve la Coupe intercontinentale : 2-0 contre Mamelodi Sundowns, son 5e trophée de 2026."
+   ],
+   "photos": [
+    55564841
+   ],
+   "source": "Euronews",
+   "source_title": "Le PSG conserve la Coupe intercontinentale",
+   "url": "https://fr.euronews.com/2026/12/16/le-psg-conserve-la-coupe-intercontinentale-en-battant-mamelodi-sundowns-2-0"
+  },
+  {
+   "rubrique": "Divertissement",
+   "short": "Harry Potter : la série arrive",
+   "headline": "Série Harry Potter : avant-première à Londres, sans les fans",
+   "body": "HBO a présenté mercredi soir à Leicester Square les deux premiers épisodes, sous la pluie. Les fans avaient été priés de ne pas venir, pour des raisons de sécurité, et J.K. Rowling était absente. Lancement le 25 décembre.",
+   "phrases": [
+    "Avant-première à Londres pour la série Harry Potter, sans les fans : lancement le 25 décembre."
+   ],
+   "photos": [
+    118678899
+   ],
+   "source": "franceinfo Culture",
+   "source_title": "Avant-première de la série Harry Potter à Londres, sans les fans",
+   "url": "https://www.franceinfo.fr/culture/series/avant-premiere-mondiale-d-harry-potter-a-londres-en-grande-pompe-mais-sans-les-fans_8333154.html"
+  },
+  {
+   "rubrique": "Vu sur le web",
+   "short": "Réseaux interdits aux -15 ans en août",
+   "headline": "Réseaux sociaux interdits aux moins de 15 ans : le calendrier fixé",
+   "body": "Le projet de loi présenté jeudi en Conseil des ministres vise les plateformes aux fonctionnalités jugées addictives. Entrée en vigueur visée le 1er avril pour les nouveaux comptes, puis le 1er août pour tous. Examen à l'Assemblée le 18 janvier.",
+   "phrases": [
+    "Réseaux sociaux avant 15 ans : interdiction visée en avril pour les nouveaux comptes, en août pour tous."
+   ],
+   "photos": [
+    53155970
+   ],
+   "source": "franceinfo",
+   "source_title": "Réseaux sociaux avant 15 ans : généralisation visée en août",
+   "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-le-gouvernement-vise-une-generalisation-de-la-mesure-en-aout_8333667.html"
+  }
+ ]
+}
