@@ -1,0 +1,87 @@
+{
+ "format": "journal",
+ "kicker": "L'hebdo",
+ "date": "Dimanche 20 décembre 2026",
+ "hook": "Euro de hand : les Bleues en finale à 18h",
+ "accroche_dite": "Euro de handball : les Bleues en finale ce soir. Voici L'hebdo de ce dimanche.",
+ "sommaire_dit": "Au sommaire : la tempête Diane, la loi casseurs-payeurs, Tel-Aviv sous tension, la finale des Bleues, François Walthéry, et une IA qui devine vos codes.",
+ "items": [
+  {
+   "rubrique": "Société",
+   "short": "Tempête Diane : vagues de 10 mètres",
+   "headline": "Tempête Diane : rafales et vagues géantes sur la façade atlantique",
+   "body": "Rafales jusqu'à 100 km/h samedi soir sur le littoral, du sud de la Bretagne à l'Aquitaine. Selon Météo-France, les vagues peuvent atteindre 8 à 9 mètres ce week-end, et localement 10 mètres dimanche au fond du golfe de Gascogne.",
+   "phrases": [
+    "Tempête Diane : jusqu'à 10 mètres de vagues attendues dimanche au fond du golfe de Gascogne."
+   ],
+   "photos": [16245041],
+   "source": "franceinfo (Météo-France)",
+   "source_title": "La tempête Diane déferle sur le littoral atlantique",
+   "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/la-tempete-diane-deferle-sur-le-littoral-atlantique-des-rafales-de-100-km-h-attendues-samedi-soir-sur-l-ouest-de-la-france_8336622.html"
+  },
+  {
+   "rubrique": "Politique",
+   "short": "Loi casseurs-payeurs en février",
+   "headline": "Après les heurts de samedi, Lecornu annonce la loi « casseurs-payeurs » en février",
+   "body": "Le Premier ministre a annoncé samedi que le projet de loi, adopté fin octobre au Sénat, sera examiné à l'Assemblée en février. Il prévoit notamment de faire payer les dégâts aux casseurs, y compris par la saisie de prestations sociales.",
+   "phrases": [
+    "Sébastien Lecornu annonce l'examen de la loi casseurs-payeurs à l'Assemblée en février."
+   ],
+   "photos": [21054979],
+   "source": "franceinfo avec AFP",
+   "source_title": "Le projet de loi casseurs-payeurs examiné en février à l'Assemblée",
+   "url": "https://www.franceinfo.fr/societe/loi-anti-casseurs/le-projet-de-loi-casseurs-payeurs-examine-en-fevrier-a-l-assemblee-annonce-sebastien-lecornu_8337210.html"
+  },
+  {
+   "rubrique": "Monde",
+   "short": "Tel-Aviv : 29 policiers blessés",
+   "headline": "Israël : une manifestation pro-Nétanyahou dégénère à Tel-Aviv",
+   "body": "Samedi soir, des partisans de l'ancien Premier ministre se sont heurtés à la police sur une autoroute : 29 policiers blessés et plus de 20 interpellations. Nétanyahou conteste la légitimité du nouveau gouvernement de Gadi Eisenkot.",
+   "phrases": [
+    "Manifestation pro-Nétanyahou à Tel-Aviv : 29 policiers blessés et plus de 20 interpellations."
+   ],
+   "photos": [120055197],
+   "source": "franceinfo avec AFP",
+   "source_title": "Une manifestation pro-Nétanyahou dégénère en Israël",
+   "url": "https://www.franceinfo.fr/monde/israel/une-manifestation-pro-netanyahou-degenere-en-israel-29-policiers-blesses_8337204.html"
+  },
+  {
+   "rubrique": "Sport",
+   "short": "Les Bleues en finale de l'Euro",
+   "headline": "Euro de handball : les Bleues défient l'Allemagne en finale ce dimanche",
+   "body": "Deux jours après leur exploit contre la Norvège, les Françaises jouent la finale à Katowice, ce dimanche à 18h, en direct sur France 2. Revanche à prendre : l'Allemagne les avait battues 23-22 au tour principal.",
+   "phrases": [
+    "Finale de l'Euro de handball : les Bleues défient l'Allemagne ce dimanche à 18 heures."
+   ],
+   "photos": [110715042],
+   "source": "franceinfo Sport",
+   "source_title": "Pourquoi la finale des Bleues à l'Euro est un tournant",
+   "url": "https://www.franceinfo.fr/sports/handball/championnat-d-europe/revanche-a-prendre-perspective-de-titre-pourquoi-la-finale-des-bleues-a-l-euro-est-un-tournant-pour-le-handball-francais_8336355.html"
+  },
+  {
+   "rubrique": "Divertissement",
+   "short": "Mort de Walthéry, père de Natacha",
+   "headline": "Le dessinateur François Walthéry, créateur de Natacha, est mort à 80 ans",
+   "body": "Figure du Journal Spirou, le dessinateur belge s'est éteint samedi à Liège, ont annoncé sa famille et les Éditions Dupuis. Son héroïne Natacha, hôtesse de l'air libre et audacieuse, était apparue en 1970.",
+   "phrases": [
+    "Le dessinateur belge François Walthéry, créateur de Natacha, est mort à 80 ans."
+   ],
+   "source": "franceinfo Culture",
+   "source_title": "François Walthéry, créateur de Natacha, est mort à 80 ans",
+   "url": "https://www.franceinfo.fr/culture/bd/le-dessinateur-francois-walthery-createur-de-natacha-et-figure-majeure-de-l-histoire-du-journal-spirou-est-mort-a-l-age-de-80-ans_8336715.html"
+  },
+  {
+   "rubrique": "Vu sur le web",
+   "short": "L'IA qui devine vos codes ?",
+   "headline": "Vrai ou faux : l'IA d'OpenAI peut-elle deviner le code de votre téléphone ?",
+   "body": "Une vidéo vue plus de 11 millions de fois montre GPT-6.3 Astra retrouver un code à partir des mouvements du pouce. Possible, selon un expert en cybersécurité, mais pas encore une menace majeure : il faut vérifier le taux de réussite.",
+   "phrases": [
+    "Une IA qui devine votre code ? Possible, mais pas encore une menace majeure, selon un expert."
+   ],
+   "photos": [62246488],
+   "source": "franceinfo",
+   "source_title": "Vrai ou faux : l'IA d'OpenAI peut-elle deviner le code de votre smartphone ?",
+   "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/vrai-ou-faux-la-nouvelle-ia-d-openai-peut-elle-deviner-le-code-de-votre-smartphone-en-analysant-les-mouvements-de-vos-doigts_8332197.html"
+  }
+ ]
+}
