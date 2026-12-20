@@ -1,3 +1,5 @@
+> **LUNDI 21/12/2026 SEULEMENT (Yohann, 20/12)** : L'hebdo du 20/12 a été renvoyé sur YouTube à 14h44 (refusé à 10h, limite Buffer). Buffer semble compter 1 Short par 24 h glissantes, donc **ce lundi le Focus de 12h30 part avec `--sans-youtube`** et c'est le **Journal de 18h qui part sur YouTube** (sans `--sans-youtube`). Le Journal de 8h30 reste sans YouTube. Instagram et TikTok inchangés. Dès le mardi 22/12, règle normale (YouTube = Focus 12h30).
+
 # Croissance @worldcut_daily (autopilote, validé par Yohann le 16/12/2026)
 
 Objectif : gagner des abonnés sans toucher à la charte (6 rubriques dans l'ordre, DA rouge/noir, sommaire, outro, fond « ambiance TV », pas d'image sur les sujets sensibles, voix vérifiée, aucune info inventée). Ce fichier règle **l'emballage et la diffusion** : accroches, titres, légendes, hashtags, horaires, réseau par vidéo, stories. Il s'applique à **tous les runs** (Journal, Focus, L'hebdo, veille) en complément de CONSIGNES.md et PUBLICATION.md.

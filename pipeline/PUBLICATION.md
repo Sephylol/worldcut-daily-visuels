@@ -1,5 +1,7 @@
 # Publication via Buffer (à partir du 13/12/2026)
 
+> **LUNDI 21/12/2026 SEULEMENT (Yohann, 20/12)** : L'hebdo du 20/12 a été renvoyé sur YouTube à 14h44 (refusé à 10h, limite Buffer). Buffer semble compter 1 Short par 24 h glissantes, donc **ce lundi le Focus de 12h30 part avec `--sans-youtube`** et c'est le **Journal de 18h qui part sur YouTube** (sans `--sans-youtube`). Le Journal de 8h30 reste sans YouTube. Instagram et TikTok inchangés. Dès le mardi 22/12, règle normale (YouTube = Focus 12h30).
+
 > **Décision de Yohann (13/12/2026)** : toute la publication passe par **Buffer**, sur le compte Buffer **WorldCut Daily**. **Indiepost et Metricool ne sont plus utilisés** : ne plus y créer, modifier ni supprimer de post. Les textes des tâches planifiées qui parlent de Metricool ou d'Indiepost sont obsolètes : ce fichier prime.
 
 > **NE PAS utiliser le connecteur Buffer de Claude (`mcp__Buffer__*`)** : il est relié à un autre compte Buffer, celui de Retiens Ce Nom (autre projet de Yohann, ne jamais y publier ni y toucher). Pour WorldCut Daily, on passe **uniquement par le script `pipeline/buffer_wcd.py`** (API Buffer avec la clé du compte WorldCut Daily, fournie par l'environnement : secret réseau sur api.buffer.com et uploads.buffer.com, ou variable `BUFFER_WCD_KEY`). Ne jamais écrire la clé dans le dépôt ni dans le fil.

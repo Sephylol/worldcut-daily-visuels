@@ -1,5 +1,7 @@
 # Autopilote @worldcut_daily
 
+> **LUNDI 21/12/2026 SEULEMENT (Yohann, 20/12)** : L'hebdo du 20/12 a été renvoyé sur YouTube à 14h44 (refusé à 10h, limite Buffer). Buffer semble compter 1 Short par 24 h glissantes, donc **ce lundi le Focus de 12h30 part avec `--sans-youtube`** et c'est le **Journal de 18h qui part sur YouTube** (sans `--sans-youtube`). Le Journal de 8h30 reste sans YouTube. Instagram et TikTok inchangés. Dès le mardi 22/12, règle normale (YouTube = Focus 12h30).
+
 > **RYTHME COMPLET RÉTABLI (Yohann, 13/12/2026)** : la règle d'une publication par jour (12/12) est levée avec le passage sur Buffer. Planning normal : Journal 8h30 (validé par Yohann la veille vers 22h30), Focus 12h30, Journal 18h en semaine, L'hebdo 10h le week-end, veille d'alerte toutes les 3 h.
 
 > **CARROUSELS INSTAGRAM SUPPRIMÉS (décision de Yohann, 18/12/2026 au soir : « ça ne prend pas, ça fait 0 vues »)** : plus AUCUN carrousel, pour aucun format (Journal, Focus, L'hebdo, alerte), à partir du samedi 19/12/2026 et sans date de reprise. `buffer_wcd.py carrousel` est bloqué. Sur Instagram, c'est la **vidéo récap** qui part (reel, même vidéo que TikTok/YouTube), plus la story. Le rendu `render.py` reste utile pour la couverture `01.png` (aperçu montré à Yohann), mais les slides ne sont plus publiées. **Tout texte de tâche planifiée ou paragraphe plus bas qui parle de carrousel à publier est obsolète : ce bandeau prime.** Ne reprendre les carrousels que sur demande explicite de Yohann.
