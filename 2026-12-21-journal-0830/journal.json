@@ -1,0 +1,91 @@
+{
+ "format": "journal",
+ "kicker": "Le Journal · 8h30",
+ "date": "Lundi 21 décembre 2026",
+ "hook": "Handball : les Bleues championnes d'Europe",
+ "accroche_dite": "Les Bleues sont championnes d'Europe de handball ! Voici le Journal de ce lundi.",
+ "sommaire_dit": "Au sommaire : un projet d'attentat déjoué, les dates de la présidentielle, Macron au Liban, le sacre des Bleues, Dune contre Avengers, et une adolescente iranienne devenue virale.",
+ "items": [
+  {
+   "rubrique": "Société",
+   "short": "Projet d'attentat déjoué",
+   "headline": "Projet d'attentat : deux jeunes de 17 et 18 ans mis en examen",
+   "body": "Ils visaient des personnalités de LFI « et de tout autre bord politique » et des médias, selon Laurent Nuñez. Le parquet antiterroriste les a fait placer en détention provisoire ; ils nient. Une imprimante 3D et de la ricine ont été trouvées en perquisition.",
+   "phrases": [
+    "Deux jeunes de 17 et 18 ans sont mis en examen pour un projet d'attentat visant des politiques."
+   ],
+   "source": "franceinfo",
+   "source_title": "Projet d'attentat : deux jeunes mis en examen",
+   "url": "https://www.franceinfo.fr/faits-divers/terrorisme/deux-jeunes-hommes-mis-en-examen-pour-un-projet-d-attentat-dejoue-visant-des-personnalites-de-lfi-et-de-tout-autre-bord-politique-annonce-laurent-nunez-dans-franc-jeu_8337534.html"
+  },
+  {
+   "rubrique": "Politique",
+   "short": "Présidentielle : dates tranchées",
+   "headline": "Présidentielle 2027 : la décision sur les dates attendue « dans les jours qui viennent »",
+   "body": "Le scrutin est prévu les 18 avril et 2 mai. Selon Laurent Nuñez, une majorité de partis veut l'avancer d'une semaine, aux 11 et 25 avril. Emmanuel Macron tranchera dans les prochains jours.",
+   "phrases": [
+    "Présidentielle 2027 : Emmanuel Macron décidera bientôt si le vote est avancé aux 11 et 25 avril."
+   ],
+   "source": "franceinfo avec AFP",
+   "source_title": "Dates de la présidentielle : décision « dans les jours qui viennent »",
+   "url": "https://www.franceinfo.fr/elections/la-decision-de-changer-les-dates-de-la-presidentielle-sera-prise-dans-les-jours-qui-viennent-selon-laurent-nunez_8337624.html"
+  },
+  {
+   "rubrique": "Monde",
+   "short": "Macron en visite au Liban",
+   "headline": "Emmanuel Macron attendu ce lundi au Liban pour une visite officielle",
+   "body": "Le déplacement intervient dans un contexte tendu : dimanche, une personne a été tuée par des tirs en marge d'une manifestation d'au moins 150 000 partisans du Hezbollah à Beyrouth. Paris demande le retrait des forces israéliennes du sud du pays.",
+   "phrases": [
+    "Emmanuel Macron se rend ce lundi au Liban, au lendemain d'une manifestation géante à Beyrouth."
+   ],
+   "photos": [
+    93339321
+   ],
+   "source": "franceinfo",
+   "source_title": "Emmanuel Macron attendu lundi au Liban",
+   "url": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-attendu-lundi-au-liban-pour-une-visite-officielle_8337612.html"
+  },
+  {
+   "rubrique": "Sport",
+   "short": "Hand : les Bleues sacrées",
+   "headline": "Euro de handball : les Bleues écrasent l'Allemagne et sont championnes d'Europe",
+   "body": "Victoire 28-18 en finale à Katowice, en Pologne, avec 16 arrêts de la gardienne Laura Glauser. C'est le deuxième titre européen de l'histoire des Bleues, après celui de 2018.",
+   "phrases": [
+    "Les Bleues battent l'Allemagne 28 à 18 et décrochent le 2e titre européen de leur histoire."
+   ],
+   "photos": [
+    110715042
+   ],
+   "source": "franceinfo",
+   "source_title": "Les Bleues sacrées championnes d'Europe de handball",
+   "url": "https://www.franceinfo.fr/sports/handball/championnat-d-europe/l-equipe-de-france-sacree-championne-d-europe-de-handball-apres-un-recital-contre-l-allemagne-en-finale_8337648.html"
+  },
+  {
+   "rubrique": "Divertissement",
+   "short": "Dune contre Avengers au cinéma",
+   "headline": "Box-office : Avengers devant Dune dans la bataille de Noël",
+   "body": "Sortis le même jour, le 16 décembre, « Avengers : Doomsday » a dépassé le million d'entrées vendredi, « Dune : Troisième partie » un peu plus de 500 000. Les deux films pourraient faire passer les cinémas au-delà de 190 millions d'entrées en 2026.",
+   "phrases": [
+    "Box-office : Avengers dépasse le million d'entrées, Dune en compte un peu plus de 500 000."
+   ],
+   "photos": [
+    118678899
+   ],
+   "source": "franceinfo",
+   "source_title": "Entre Dune et Avengers, la bataille du box-office est lancée",
+   "url": "https://www.franceinfo.fr/culture/cinema/il-fallait-choisir-entre-les-deux-entre-dune-et-avengers-la-bataille-du-box-office-est-lancee_8337330.html"
+  },
+  {
+   "rubrique": "Vu sur le web",
+   "short": "Iran : une ado tête nue au stade",
+   "headline": "Iran : la course tête nue d'une adolescente dans un stade devient virale",
+   "body": "Arefeh Azimi, 13 ans, a traversé sans voile un terrain de football près de Téhéran pour enlacer son joueur préféré avant d'être emmenée par la police des mœurs. La vidéo, vraie, a été partagée des millions de fois.",
+   "phrases": [
+    "En Iran, une ado de 13 ans court tête nue sur un terrain de foot : la vidéo devient virale."
+   ],
+   "source": "franceinfo (France 2)",
+   "source_title": "En Iran, la vidéo d'une adolescente sans voile dans un stade devient virale",
+   "url": "https://www.franceinfo.fr/monde/iran/en-iran-le-courage-d-une-jeune-fille-dans-un-stade-de-football-bouleverse-le-pays_8337876.html"
+  }
+ ]
+}
