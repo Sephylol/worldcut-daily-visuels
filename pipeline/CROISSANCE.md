@@ -6,21 +6,24 @@ Objectif : gagner des abonnés sans toucher à la charte (6 rubriques dans l'ord
 
 **Interdits absolus** : aucun like, follow, commentaire ou message automatisé depuis le compte (Instagram a déjà restreint l'activité le 8/12, TikTok bloque la navigation automatisée). Pour les réponses aux commentaires et les messages de collaboration : préparer des textes pour Yohann, qu'il envoie lui-même. Jamais le connecteur Buffer de Claude (autre compte) : seulement `pipeline/buffer_wcd.py`.
 
-## 1. Ce que disent les chiffres (bilan du 16/12/2026, `bilans/2026-12-16.md`)
-- **Abonnés au 15/12** : YouTube 19, TikTok 13, Instagram 6. YouTube a apporté la moitié des abonnés (+18 du 9 au 12/12).
-- **YouTube = notre meilleur réseau** : 654 vues en moyenne par Short, contre 279 sur TikTok et 94 sur Instagram (carrousels compris).
-- **Les vidéos courtes à une seule info font plus de vues partout** : YouTube 720 vues (Flash/alerte, 20-40 s) contre 435 (Journal, 60-88 s) ; TikTok 302 contre 228 ; Instagram 154 contre 84.
-- **Ce qui marche : l'info pratique qui change le quotidien.** Grève Air France à Noël = 1 224 vues et 28 partages sur Instagram (notre seul post vraiment partagé), places à la fac, rachat de M6, changement de Premier ministre en Israël. Ce qui marche moins : climat/science (banquise : 211 vues TikTok), sujets sans conséquence directe.
-- **Carrousels Instagram : 2 vues en moyenne** (11 publiés). Ils ne touchent presque personne ; **supprimés le 18/12/2026 par Yohann** (« ça fait 0 vues ») : sur Instagram on ne publie plus que la vidéo (reel) et la story. Ne pas les reproposer dans les réglages hebdo.
-- **Horaires** : pas d'écart net sur YouTube et TikTok ; sur Instagram, le soir (18h) fait 142 vues contre 60 le matin. On garde le planning.
+## 1. Ce que disent les chiffres (bilan du 20/12/2026, `bilans/2026-12-20.md` ; bilan initial : `bilans/2026-12-16.md`)
+- **Abonnés** : YouTube 21 (19 au 13/12), TikTok 18 au 17/12 (13 au 13/12), Instagram 12 (5 au 13/12). Au 15/12 : YouTube 19, TikTok 13, Instagram 6. Cette semaine, Instagram et TikTok gagnent plus que YouTube.
+- **YouTube : le Focus gagne nettement** (semaine du 13 au 19/12) : Focus 680 vues en moyenne, L'hebdo 210, Journal 54. Expérience « YouTube au Focus » confirmée. Meilleur post de la semaine : Focus Le Pen fixée sur son sort avant le 1er tour (1 071 vues YouTube, 7 commentaires). Bilan initial : vidéos à une info 720 vues contre 435 pour le Journal.
+- **TikTok stable** : 244 vues en moyenne (279 au bilan initial) ; Focus 258, Journal 239, L'hebdo 229. Les Focus font presque tous les commentaires (15 sur 17).
+- **Instagram : les reels progressent** depuis le Journal à 60 s : Journal 117 vues (84 au bilan initial), Focus 104 (80), L'hebdo 113. Cette semaine le matin (87) fait mieux que le soir (46), l'inverse du bilan initial : pas de conclusion, on garde le planning.
+- **Ce qui marche : l'info pratique et les décisions qui touchent la vie des gens** (grève Air France à Noël, places à la fac, Le Pen et la présidentielle, budget et censure, tsunami de cocaïne : 371 vues Instagram). Ce qui marche moins : climat/science, sujets sans conséquence directe.
+- **Carrousels Instagram** : 2 vues en moyenne puis 0 ; **supprimés le 18/12/2026 par Yohann** (« ça fait 0 vues ») : sur Instagram on ne publie plus que la vidéo (reel) et la story. Ne pas les reproposer.
+- **Stories** : Buffer ne remonte pas leurs vues (≈ 2 vues affichées, posts sans légende classés « flash/alerte » par bilan.py). Les juger dans l'appli Instagram, pas dans le bilan.
 
 ## 2. Réglages appliqués (mis à jour chaque semaine par le bilan du dimanche)
 <!-- REGLAGES:DEBUT : seule partie que la tâche hebdo modifie toute seule -->
-- **Semaine du 16 au 22/12/2026**
-- **Le créneau YouTube du jour (Buffer gratuit = 1 Short/jour) va au Focus de 12h30 en semaine**, plus au Journal de 8h30 : une vidéo à une seule info, plus courte, qui marche mieux sur YouTube. Le run du soir publie donc le Journal de 8h30 avec `--sans-youtube` (Instagram + TikTok). Le Journal de 18h reste Instagram + TikTok. Le week-end, L'hebdo garde YouTube. Si le Focus n'est pas fait un jour, rien ne part sur YouTube ce jour-là (ne pas reprogrammer le Journal). Le 16/12, le Journal de 8h30 était déjà programmé sur YouTube : le changement joue à partir du Journal du 17/12.
-- **Story Instagram** après chaque Journal et Focus (voir § 5).
-- **Journal à 60 s maximum** (décision de Yohann du 16/12, CONSIGNES.md), dès le Journal du soir du 16/12.
-- Expérience en cours : YouTube Focus contre Journal, et Journal de 60 s contre 75-88 s. À comparer dans le bilan du 20/12.
+- **Semaine du 21 au 27/12/2026** (bilan du 20/12)
+- **YouTube reste au Focus de 12h30 en semaine** (680 vues contre 54 pour le Journal la semaine passée). Le Journal de 8h30 et celui de 18h partent avec `--sans-youtube` (Instagram + TikTok). Le week-end, L'hebdo garde YouTube. Si le Focus n'est pas fait un jour, rien ne part sur YouTube ce jour-là. **Exception du lundi 21/12 seulement** (bandeau en tête de fichier) : Focus 12h30 en `--sans-youtube`, Journal de 18h sur YouTube. Buffer compte 1 Short par 24 h glissantes : ne jamais programmer deux posts YouTube à moins de 24 h d'écart.
+- **Story Instagram** après chaque Journal et Focus (voir § 5), au plus un « Le saviez-vous ? » par jour, sur le Focus.
+- **Journal à 60 s maximum** (décision de Yohann du 16/12, CONSIGNES.md) : gardé, les reels Journal Instagram sont passés de 84 à 117 vues.
+- **Choix du sujet du Focus, semaine de Noël** : à force égale, préférer l'info pratique des fêtes (trafic et grèves des 23-24/12 et du 31/12, météo, prix, ce qui change au 1er janvier 2027) ou une décision politique/judiciaire qui touche la vie des gens. Le hook dit la conséquence et la date (« Trains du 23 décembre : … »). Le Focus « ce qui change au 1er janvier 2027 » est à garder pour le 29, 30 ou 31/12 (sources officielles : service-public.fr, economie.gouv.fr).
+- **Titres Focus** : garder « FOCUS · » en tête de la légende, mais le hook (titre YouTube/TikTok) commence par le mot-clé recherché, pas par un emoji (§ 4).
+- **Expérience de la semaine (21-27/12)** : Focus « pratique des fêtes » contre Focus « politique/justice ». Noter dans le JSON du Focus `"experience": "pratique"` ou `"politique"` (champ ignoré par le rendu) et comparer les vues YouTube et TikTok au bilan du 27/12. Expérience précédente (YouTube au Focus, Journal 60 s) : conclue, réglages gardés.
 <!-- REGLAGES:FIN -->
 
 ## 3. Accroches (hook, accroche_dite, écran d'accroche)
@@ -46,7 +49,7 @@ Après chaque Journal (8h30 et 18h) et chaque Focus :
 - Sondages et quiz : les stickers interactifs ne passent pas par l'API. Les proposer à Yohann dans le résumé hebdo s'il veut en poser à la main.
 
 ## 6. Ce que Yohann fait à la main (proposé, jamais automatisé)
-- **Épingler 3 publications** sur Instagram et TikTok : la vidéo la plus vue de la semaine (aujourd'hui : grève Air France), le dernier Journal, et un Focus fort. Le bilan hebdo dit lesquelles.
+- **Épingler 3 publications** sur Instagram et TikTok : la vidéo la plus vue de la semaine (au 20/12 : Focus Le Pen du 17/12), le dernier Journal, et un Focus fort. Le bilan hebdo dit lesquelles.
 - Répondre aux commentaires : le bilan hebdo prépare des réponses courtes s'il y a des commentaires.
 
 ## 7. Veille des tendances (à chaque bilan hebdo)
