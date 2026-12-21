@@ -1,0 +1,61 @@
+{
+ "format": "focus",
+ "rubrique": "Politique",
+ "experience": "politique",
+ "hook": "Réseaux sociaux, police : les lois avant 2027",
+ "source": "franceinfo",
+ "items": [
+  {
+   "label": "Ce qui s'est passé",
+   "headline": "Budget adopté : place aux dernières lois avant la présidentielle",
+   "body": "Le budget 2027 a été adopté vendredi sans censure. Le gouvernement Lecornu a inscrit plusieurs projets de loi à l'Assemblée, dont la session s'arrête le 28 février pour laisser place à la campagne.",
+   "source": "franceinfo",
+   "source_title": "Quels textes reste-t-il à examiner avant la présidentielle ?",
+   "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-lutte-contre-le-racisme-et-l-antisemitisme-quels-textes-reste-t-il-a-examiner-avant-la-presidentielle_8336586.html"
+  },
+  {
+   "label": "Pourquoi c'est important",
+   "headline": "Réseaux sociaux interdits aux moins de 15 ans : examen le 18 janvier",
+   "body": "Le texte vise les plateformes au défilement infini ou aux vidéos automatiques. Objectif : les nouveaux comptes au 1er avril, tous les comptes au 1er août. Les 13-14 ans pourront y aller avec l'accord des parents.",
+   "source": "franceinfo",
+   "source_title": "Interdiction des réseaux sociaux aux moins de 15 ans : le gouvernement vise une généralisation en août",
+   "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-le-gouvernement-vise-une-generalisation-de-la-mesure-en-aout_8333667.html"
+  },
+  {
+   "label": "Et maintenant ?",
+   "headline": "Police municipale, racisme, casseurs : un calendrier serré",
+   "body": "Police municipale dès le 11 janvier, racisme et antisémitisme le 19 janvier, casseurs-payeurs en février. Une réforme de la Constitution reste possible, sans décision à ce stade.",
+   "source": "franceinfo",
+   "source_title": "Le projet de loi « casseurs-payeurs » examiné en février à l'Assemblée",
+   "url": "https://www.franceinfo.fr/societe/loi-anti-casseurs/le-projet-de-loi-casseurs-payeurs-examine-en-fevrier-a-l-assemblee-annonce-sebastien-lecornu_8337210.html"
+  }
+ ],
+ "phrases": [
+  "Avant la présidentielle, l'Assemblée doit encore voter sur les réseaux sociaux, la police municipale et les casseurs.",
+  "Le budget est adopté, et la session s'arrête le 28 février pour laisser place à la campagne.",
+  "Dès le 11 janvier, les députés examinent plus de pouvoirs pour les 28 000 policiers municipaux.",
+  "Pourquoi c'est important ? Le 18 janvier, place à l'interdiction des réseaux sociaux aux moins de 15 ans.",
+  "Sont visées les plateformes avec défilement infini, vidéos automatiques ou notifications pour retenir l'attention.",
+  "Le gouvernement vise les nouveaux comptes le 1er avril, puis tous les comptes le 1er août.",
+  "Et maintenant ? Le texte contre le racisme et l'antisémitisme arrive le 19 janvier à l'Assemblée.",
+  "Enfin, la loi casseurs-payeurs, qui veut faire payer les dégâts aux casseurs, sera examinée en février."
+ ],
+ "photos": [198721785, 21054979, 128399340, 119015398, 53155970, 32065265, 21054979, 119149666],
+ "liste": {
+  "phrases": [1],
+  "titre": "Le calendrier",
+  "items": [
+   "11 janvier · Police municipale",
+   "18 janvier · Réseaux sociaux",
+   "19 janvier · Racisme et antisémitisme",
+   "Février · Casseurs-payeurs"
+  ]
+ },
+ "chiffres": {
+  "2": {"valeur": "28000", "unite": "", "label": "policiers municipaux concernés"}
+ },
+ "saviez_vous": {
+  "texte": "Les plateformes qui ne respectent pas l'interdiction risquent jusqu'à 6 % de leur chiffre d'affaires mondial.",
+  "source": "franceinfo"
+ }
+}
