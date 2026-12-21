@@ -1,5 +1,7 @@
 # Veille « grosse actu » @worldcut_daily
 
+> **21/12/2026 : formule « l'actu en 20 secondes » (CONSIGNES.md).** L'alerte est un Focus de 30 à 40 s au nouveau format (`"titre"`, `"voix_fin"`, 1re phrase = le fait), publié avec `--maintenant --sans-youtube` (YouTube est réservé au Flash de 18h30). Si l'alerte tombe entre 16h et 18h, elle peut devenir la vidéo de 18h30 à la place (le run du soir la verra dans `buffer_wcd.py posts`).
+
 > **Priorité (13/12/2026)** : les textes des tâches planifiées parlent encore de Metricool ou d'Indiepost. C'est obsolète : tout passe par **Buffer** via `pipeline/buffer_wcd.py` (pipeline/PUBLICATION.md ; jamais le connecteur Buffer), anti-doublon avec `buffer_wcd.py posts`, `id` des posts Buffer dans le résumé.
 
 Demande de Yohann (8/12/2026) : même si le planning est fixé, quand un très gros sujet d'actualité tombe, on publie un **Flash en priorité**, hors planning, sur Instagram (Reel), TikTok et YouTube Shorts. Publié sans validation (Yohann, 6/12).

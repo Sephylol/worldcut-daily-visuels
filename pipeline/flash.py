@@ -41,7 +41,10 @@ else:
     ITEMS = []; phrases = [p.strip() for p in B["phrases"] if p.strip()]; meta = [None] * len(phrases)
     if FMT == "focus": B["tag"] = render._norm_rub(B["rubrique"])
 TAGCOL = render.couleur(B["tag"]) if FMT == "focus" else RED
-v_end = B.get("voix_fin") or "Abonne-toi à WorldCut Daily pour ne rien rater de l'actu."
+# Formule « 20 secondes » (21/12/2026) : plus d'écran de fin ni d'outro sur le Flash et le Focus (≈ 6 s sans info où les gens partaient).
+# La dernière phrase dite (voix_fin) passe sur la dernière photo avec un bandeau ABONNE-TOI. Le Journal garde l'ancien déroulé.
+COURT = FMT in ("flash", "focus")
+v_end = B.get("voix_fin") or ("Abonne-toi pour l'actu en 20 secondes." if COURT else "Abonne-toi à WorldCut Daily pour ne rien rater de l'actu.")
 
 # --- voix : UNE seule synthèse pour tout le texte (quota gratuit Gemini ~10 requêtes/jour/modèle),
 #     puis découpage aux pauses pour caler chaque phrase (changement de photo + sous-titres) ---
@@ -54,7 +57,7 @@ else:
     import shutil; shutil.copy(raw, cache_w); open(cache_t, "w").write(texte)
 vw = os.path.join(tmp, "voix_sr.wav")
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-af", "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
-                "silenceremove=start_periods=1:start_threshold=-45dB,areverse", "-ar", str(SR), "-ac", "1", vw], check=True)
+                "silenceremove=start_periods=1:start_threshold=-45dB,areverse" + (",atempo=1.08" if COURT else ""), "-ar", str(SR), "-ac", "1", vw], check=True)
 with wave.open(vw) as w: VO = np.frombuffer(w.readframes(w.getnframes()), "<i2").astype(float) / 32767
 fr = int(0.02 * SR); en = np.array([np.sqrt(np.mean(VO[i:i + fr] ** 2)) for i in range(0, len(VO) - fr, fr)])
 quiet = en < max(en) * 0.06; gaps = []; i = 0  # pauses >= 0,14 s : (début, fin) en s
@@ -168,7 +171,7 @@ for gs in groups_of: first.append(i); i += len(gs)
 bounds = [ts[i] for i in first] + [dur_vo]
 LEAD = 0.1
 starts = [LEAD + b for b in bounds[:-2]]; spans = [(LEAD + bounds[k], LEAD + bounds[k + 1]) for k in range(len(phrases))]
-t_end = LEAD + bounds[-2]; total = LEAD + dur_vo + 1.0
+t_end = LEAD + bounds[-2]; total = LEAD + dur_vo + (0.5 if COURT else 1.0)
 voices = [None] * len(phrases)
 caps = []  # (début, fin, texte)
 for k in range(len(phrases)):
@@ -254,7 +257,8 @@ def caption(d, text):
             col = "#FF2D37" if re.search(r"\d", wd) else "#FFFFFF"
             d.text((x, y), wd, font=f, fill=col, stroke_width=8, stroke_fill="#000000"); x += d.textlength(wd + " ", font=f)
         y += 104
-def hook_card(bg):
+HOOK_STEPS = 4  # images par ligne du titre-choc qui entre (Flash/Focus) : du mouvement dès la 1re image
+def hook_card(bg, shown=None):
     im = bg.copy().point(lambda v: v * 0.55); d = ImageDraw.Draw(im)
     logo(d, 64, 96, 40)
     hk = B["hook"].upper(); size = 150
@@ -266,9 +270,27 @@ def hook_card(bg):
     f2 = font("eb", 34); lab = B.get("kicker", "Le Journal").upper() if FMT == "journal" else ("FOCUS · " + B["tag"].upper() if FMT == "focus" else "FLASH INFO")
     d.rectangle([84, y - 92, 84 + d.textlength(lab, font=f2) + 36, y - 38], fill=RED)
     d.text((102, y - 87), lab, font=f2, fill="#FFFFFF")
-    for l in lines:
-        d.text((84, y), l, font=f, fill="#FFFFFF", stroke_width=4, stroke_fill="#000000"); y += lh
-    d.rectangle([84, y + 24, 264, 36 + y], fill=RED)
+    if shown is None: shown = (len(lines), HOOK_STEPS)
+    for j, l in enumerate(lines):
+        if j >= shown[0]: break
+        a = 1.0 if j < shown[0] - 1 else shown[1] / HOOK_STEPS; off = int((1 - a) * 160)
+        col = tuple(int(255 * (0.25 + 0.75 * a)) for _ in range(3))
+        d.text((84 + off, y), l, font=f, fill=col, stroke_width=4, stroke_fill="#000000"); y += lh
+    d.rectangle([84, y + 24, 84 + int(180 * min(1, shown[0] / len(lines))), 36 + y], fill=RED)
+    return im
+def n_hook_lines():
+    d = ImageDraw.Draw(Image.new("RGB", (W, 10))); hk = B["hook"].upper(); size = 150
+    while size > 80:
+        f = font("bi", size); lines = wrap(d, hk, f, W - 168)
+        if len(lines) <= 4 and all(d.textlength(l, font=f) <= W - 168 for l in lines): break
+        size -= 6
+    return len(lines)
+def cta_card(k):
+    """Dernière phrase (Flash/Focus) : dernière photo, bandeau ABONNE-TOI + @worldcut_daily, sources en petit."""
+    im = bgs[k][0].copy(); d = ImageDraw.Draw(im); chrome(d, bgs[k][1], k)
+    f = font("bi", 64); tw = d.textlength("ABONNE-TOI", font=f)
+    d.rectangle([(W - tw - 50) / 2, 560, (W + tw + 50) / 2, 660], fill=RED); d.text(((W - tw) / 2, 570), "ABONNE-TOI", font=f, fill="#FFFFFF")
+    h = "@worldcut_daily"; fh = font("eb", 46); d.text(((W - d.textlength(h, font=fh)) / 2, 680), h, font=fh, fill="#FFFFFF", stroke_width=3, stroke_fill="#000000")
     return im
 def rub_card(k):
     """Écran de passage d'une rubrique dans le Journal (1 s, la voix continue)."""
@@ -358,9 +380,13 @@ def num_card(k, step):
     fl = font("eb", 50)
     for l in wrap(d, c["label"], fl, W - 200)[:2]: d.text(((W - d.textlength(l, font=fl)) / 2, y), l, font=fl, fill=(220, 220, 220)); y += 62
     return im
+NHL = n_hook_lines()
 def frame_at(tt):
-    if tt >= t_end: return ("end",)
-    if tt < HOOK_T: return ("hook",)
+    if tt >= t_end: return ("cta",) if COURT else ("end",)
+    if tt < HOOK_T:
+        if not COURT: return ("hook",)
+        n = min(NHL, int(tt * FPS) // HOOK_STEPS + 1); step = min(HOOK_STEPS, int(tt * FPS) - (n - 1) * HOOK_STEPS + 1)
+        return ("hook", n, step) if n < NHL or step < HOOK_STEPS else ("hook",)
     if SOM_K is not None and tt < starts[SOM_K + 1]:  # sommaire : une ligne par rubrique, réparties sur la phrase dite
         l0, l1 = spans[SOM_K]; per = max(0.25, (l1 - l0 - 0.5) * 0.85 / NIT); x = (tt - l0 - 0.4) / per
         n = max(0, min(NIT, int(x) + 1)) if x >= 0 else 0
@@ -382,8 +408,9 @@ def frame_at(tt):
     return ("ph", k, cap[2] if cap else "")
 def draw(key):
     if key in cache: return cache[key]
-    if key[0] == "hook": im = hook_card(bgs[0][0])
+    if key[0] == "hook": im = hook_card(bgs[0][0], key[1:] or None)
     elif key[0] == "end": im = end_card()
+    elif key[0] == "cta": im = cta_card(len(phrases) - 1)
     elif key[0] == "rub": im = rub_card(key[1])
     elif key[0] == "list": im = list_card(key[1], key[2])
     elif key[0] == "som": im = som_card(key[1], key[2])
@@ -411,14 +438,15 @@ proc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo",
 XF = 0.25; nf = int(total * FPS); bar = np.array([229, 9, 20], np.uint8)
 keys = [frame_at(i / FPS) for i in range(nf)]; last_change = 0; before = keys[0]
 bgk = lambda key: key[:-1] if key[0] in ("ph", "list", "num") else key  # image de fond, sans le sous-titre
-grp = lambda key: (key[0],) if key[0] in ("list", "som") else key[:2]  # un changement de groupe déclenche le fondu
+grp = lambda key: (key[0],) if key[0] in ("list", "som", "hook") else key[:2]  # un changement de groupe déclenche le fondu
 for i in range(nf):
     key = keys[i]
     if i and grp(key) != grp(keys[i - 1]): last_change = i; before = bgk(keys[i - 1])  # le fond change : fondu
     fr = draw(bgk(key))  # ("rub", k) : écran de passage, sans sous-titre
     a = (i - last_change + 1) / (XF * FPS)
     if last_change and a < 1: fr = (draw(before) * (1 - a) + fr * a).astype(np.uint8)
-    if key[0] in ("ph", "list", "num") and key[-1]:  # sous-titre posé APRÈS le fondu : toujours net
+    if key[0] == "cta": key = key + (v_end,)
+    if key[0] in ("ph", "list", "num", "cta") and key[-1]:  # sous-titre posé APRÈS le fondu : toujours net
         ck = ("cap", key[-1])
         if ck not in cache:
             ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); caption(ImageDraw.Draw(ov), key[-1]); cache[ck] = ov
@@ -428,7 +456,7 @@ for i in range(nf):
 proc.stdin.close(); proc.wait()
 # --- outro WorldCut Daily (pipeline/outro.mp4, 3,5 s) collée à la fin ; WCD_SANS_OUTRO=1 pour s'en passer ---
 OUTRO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "outro.mp4")
-if os.path.exists(OUTRO) and not os.environ.get("WCD_SANS_OUTRO"):
+if os.path.exists(OUTRO) and not os.environ.get("WCD_SANS_OUTRO") and (not COURT or B.get("outro")):
     corps = os.path.join(tmp, "corps.mp4"); os.replace(out, corps)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", corps, "-i", OUTRO, "-filter_complex",
                     "[0:v]fps=30,setsar=1[a];[1:v]fps=30,setsar=1[b];[0:a]aresample=48000,aformat=channel_layouts=stereo[x];"
