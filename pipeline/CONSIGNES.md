@@ -23,6 +23,9 @@
 ### Le Focus (une grosse actu, 30 à 40 s)
 Pour LE sujet du jour qui mérite plus que 20 s (décision qui change la vie des gens, grand procès, événement historique). `focus.json`, `"format": "focus"`, `"rubrique"`, `"hook"`, `"titre"`, **6 à 7 phrases** : le fait (dès la 1re phrase), pourquoi c'est important, et maintenant ? Options `"liste"` et `"chiffres"` (listes et compteurs animés, voir pipeline/exemple-focus.json). Même fin que le Flash (`voix_fin`). Au plus un Focus par jour ; s'il n'y a pas de sujet de ce niveau, on fait un Flash.
 
+### Le Buzz (clip viral, demande de Yohann du 21/12/2026)
+Un clip qui fait le buzz, repris en court extrait avec notre contexte vérifié (procédure : pipeline/BUZZ.md, rendu pipeline/buzz.py, arrivés avec la PR 19). 1 par jour au plus, publié par la veille, Instagram + TikTok (`--sans-youtube`). C'est le format le plus partageable : le privilégier dès qu'un clip vérifié tourne.
+
 ## Planning (heure de Paris)
 | Créneau | Vidéo | Réseaux | Préparée par |
 |---|---|---|---|
@@ -65,5 +68,6 @@ Pour LE sujet du jour qui mérite plus que 20 s (décision qui change la vie des
 
 ## Interdits
 - Jamais d'info non vérifiée ni inventée, jamais de faux suspense (le hook doit être vrai tel quel).
-- Aucune photo de presse ni image protégée : seulement les visuels du pipeline et les photos libres Wikimedia Commons créditées à l'écran.
+- Aucune photo de presse ni image protégée : seulement les visuels du pipeline et les photos libres Wikimedia Commons créditées à l'écran. Seule exception : l'extrait vidéo d'un Buzz (pipeline/BUZZ.md), crédité à l'écran.
+- Musique : fond « ambiance TV » (style `tv` de music.py, choix de Yohann du 12/12/2026), douce et basse.
 - Aucun like, follow, commentaire ou message automatisé depuis les comptes. Jamais le connecteur Buffer de Claude (`mcp__Buffer__*`, autre compte) : seulement `pipeline/buffer_wcd.py`.
