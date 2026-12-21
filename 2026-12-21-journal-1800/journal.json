@@ -1,0 +1,84 @@
+{
+ "format": "journal",
+ "kicker": "Le Journal · 18h",
+ "date": "Lundi 21 décembre 2026",
+ "hook": "Eurostar : fuite possible de données clients",
+ "accroche_dite": "Cyberattaque chez Eurostar, des données de voyageurs ont pu fuiter. Voici le Journal de ce lundi.",
+ "sommaire_dit": "Au sommaire : la cyberattaque chez Eurostar, La France insoumise contre Nuñez, Barrot à Gaza, le geste d'Antoine Azzolin, Frankie Valli, et Deezer contre la musique artificielle.",
+ "items": [
+  {
+   "rubrique": "Société",
+   "short": "Cyberattaque chez Eurostar",
+   "headline": "Eurostar victime d'une cyberattaque : des données de voyageurs exposées",
+   "body": "Noms, e-mails, téléphones, dates de naissance, trajets et numéros de siège ont pu être compromis via l'application d'un fournisseur. Aucune donnée de paiement ni de passeport, selon Eurostar, qui appelle à se méfier des faux messages.",
+   "phrases": [
+    "Eurostar piraté : noms, téléphones et trajets de voyageurs ont pu être volés, méfiez-vous des faux messages."
+   ],
+   "photos": [48512574],
+   "source": "franceinfo avec AFP",
+   "source_title": "Eurostar ciblé par une cyberattaque via l'application d'un fournisseur",
+   "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-compagnie-ferroviaire-eurostar-a-ete-ciblee-par-une-cyberattaque-via-l-application-d-un-fournisseurs_8338371.html"
+  },
+  {
+   "rubrique": "Politique",
+   "short": "LFI accuse Nuñez de minimiser",
+   "headline": "Projet d'attentat : LFI accuse Laurent Nuñez de « minimiser » les menaces",
+   "body": "Le parti n'avait pas été prévenu du projet visant son siège. Le procureur antiterroriste assure que LFI n'était pas « ciblée en tant que telle » et va créer un protocole pour informer candidats et partis cités dans une enquête.",
+   "phrases": [
+    "La France insoumise accuse le ministre de l'Intérieur de minimiser les menaces visant le parti."
+   ],
+   "source": "Le Monde avec AFP",
+   "source_title": "Projet d'attentat : LFI accuse Laurent Nuñez de « minimiser » les menaces",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/21/projet-d-attentat-ciblant-notamment-le-siege-de-lfi-le-parti-accuse-le-ministre-de-l-interieur-laurent-nunez-de-minimiser-les-menaces-la-visant_6824066_823448.html"
+  },
+  {
+   "rubrique": "Monde",
+   "short": "Jean-Noël Barrot entre à Gaza",
+   "headline": "Jean-Noël Barrot brièvement entré à Gaza, une première depuis la guerre",
+   "body": "Le ministre des Affaires étrangères est entré par le point de passage de Kerem Shalom. Une première pour un chef de la diplomatie depuis le 7 octobre 2023. « La porte de Gaza s'est entrouverte », a-t-il déclaré.",
+   "phrases": [
+    "Jean-Noël Barrot entre brièvement à Gaza, une première pour un chef de la diplomatie depuis 2023."
+   ],
+   "source": "franceinfo",
+   "source_title": "Jean-Noël Barrot est brièvement entré dans Gaza",
+   "url": "https://www.franceinfo.fr/monde/palestine/gaza/jean-noel-barrot-est-brievement-entre-dans-gaza-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-le-debut-de-la-guerre_8338296.html"
+  },
+  {
+   "rubrique": "Sport",
+   "short": "Ski : Azzolin renonce à son podium",
+   "headline": "Ski : harcelé en ligne, Antoine Azzolin demande son propre déclassement",
+   "body": "Accusé sur les réseaux d'avoir enfourché un piquet, le Français a demandé à la FIS de lui retirer sa 2e place du slalom de Val d'Isère, son premier podium en Coupe du monde. Ni la FIS ni les équipes n'avaient contesté le résultat.",
+   "phrases": [
+    "Harcelé sur les réseaux, le skieur Antoine Azzolin renonce à sa 2e place de Val d'Isère."
+   ],
+   "photos": [23336730],
+   "source": "franceinfo",
+   "source_title": "Pourquoi Antoine Azzolin a demandé son propre déclassement",
+   "url": "https://www.franceinfo.fr/sports/sports-d-hiver/ski-alpin/coupe-du-monde/on-vous-explique-pourquoi-le-skieur-antoine-azzolin-a-demande-son-propre-declassement-apres-sa-deuxieme-place-sur-le-slalom-de-val-d-isere_8338610.html"
+  },
+  {
+   "rubrique": "Divertissement",
+   "short": "Mort de Frankie Valli",
+   "headline": "Frankie Valli, la voix de « Can't Take My Eyes Off You », est mort à 92 ans",
+   "body": "Le chanteur des Four Seasons est mort chez lui, entouré de ses proches, ont annoncé sa famille et son groupe. Son tube de 1967 reste l'un des plus repris au monde, avec « Sherry » et « December '63 ».",
+   "phrases": [
+    "Le chanteur Frankie Valli, voix de Can't Take My Eyes Off You, est mort à 92 ans."
+   ],
+   "source": "franceinfo",
+   "source_title": "Le chanteur Frankie Valli est mort à 92 ans",
+   "url": "https://www.franceinfo.fr/culture/musique/le-chanteur-frankie-valli-connu-pour-le-tube-can-t-take-my-eyes-off-you-est-mort-a-l-age-de-92-ans_8338155.html"
+  },
+  {
+   "rubrique": "Vu sur le web",
+   "short": "Deezer : un bouton anti-musique IA",
+   "headline": "Deezer permet désormais d'exclure toute la musique générée par IA",
+   "body": "Un simple bouton, disponible depuis ce lundi. La plateforme dit recevoir près de 90 000 titres entièrement générés par IA chaque jour, et en avoir écarté plus de 42 millions de ses recommandations depuis janvier 2025.",
+   "phrases": [
+    "Deezer lance un bouton pour exclure toute la musique générée par intelligence artificielle."
+   ],
+   "source": "franceinfo",
+   "source_title": "Deezer propose d'exclure la musique générée par IA",
+   "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/l-option-pour-exclure-totalement-la-musique-generee-par-ia-est-desormais-disponible-sur-l-application-deezer_8338505.html"
+  }
+ ]
+}
