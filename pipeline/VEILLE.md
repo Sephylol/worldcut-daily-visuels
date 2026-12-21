@@ -6,6 +6,8 @@ Demande de Yohann (8/12/2026) : même si le planning est fixé, quand un très g
 
 Une tâche planifiée lance une passe de veille **toutes les 3 heures de 7h17 à 22h17 (heure de Paris), 7 jours sur 7**. Chaque passe doit être courte : dans 95 % des cas, la bonne réponse est « rien de majeur, on ne publie rien ».
 
+> **BUZZ (Yohann, 21/12/2026)** : à chaque passe, en plus de la grosse actu, chercher **un clip viral du moment** à reprendre en court extrait (format « Buzz », procédure complète : **pipeline/BUZZ.md**). 1 Buzz maximum par jour, Instagram + TikTok seulement. Une passe peut donc publier : rien (cas le plus fréquent), une alerte, un Buzz, ou les deux. Le seuil et les interdits de BUZZ.md s'appliquent ; pour un Buzz, la règle « aucune image sur les sujets sensibles » est remplacée par les garde-fous de BUZZ.md § 3-4 (avertissement, extrait court, flous).
+
 ## 1. Regarder (5 minutes maximum)
 Avec Firecrawl (`firecrawl_scrape`, `maxAge: 0`) :
 - https://www.franceinfo.fr/en-direct/ (le Live : les entrées les plus récentes, mots-clés en `#`, mentions « ALERTE » / « INFO FRANCEINFO ») ;
@@ -47,5 +49,6 @@ Via Buffer, procédure pipeline/PUBLICATION.md : `python3 -I pipeline/buffer_wcd
 
 ## 6. Résumé de fin de passe
 - Rien de majeur : une ligne (« Veille 14h : rien au-dessus du seuil ; sujet le plus fort vu : … »). Ne rien committer.
+- Buzz : une ligne même quand rien n'est publié (« Buzz : rien de viral et vérifié » ou « Buzz : <sujet> écarté, raison »). Buzz publié : le sujet, le post X repris, les sources, les `id` Buffer et l'état de chaque réseau.
 - Alerte publiée : le sujet, les sources, l'heure, les `id` des posts Buffer et l'état de chaque réseau.
 - Blocage (connecteur, rendu, push) : ne rien publier de bancal et expliquer ce qui a bloqué.
