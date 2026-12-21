@@ -1,12 +1,13 @@
-> **LUNDI 21/12/2026 SEULEMENT (Yohann, 20/12)** : L'hebdo du 20/12 a été renvoyé sur YouTube à 14h44 (refusé à 10h, limite Buffer). Buffer semble compter 1 Short par 24 h glissantes, donc **ce lundi le Focus de 12h30 part avec `--sans-youtube`** et c'est le **Journal de 18h qui part sur YouTube** (sans `--sans-youtube`). Le Journal de 8h30 reste sans YouTube. Instagram et TikTok inchangés. Dès le mardi 22/12, règle normale (YouTube = Focus 12h30).
-
 # Croissance @worldcut_daily (autopilote, validé par Yohann le 16/12/2026)
 
-Objectif : gagner des abonnés sans toucher à la charte (6 rubriques dans l'ordre, DA rouge/noir, sommaire, outro, fond « ambiance TV », pas d'image sur les sujets sensibles, voix vérifiée, aucune info inventée). Ce fichier règle **l'emballage et la diffusion** : accroches, titres, légendes, hashtags, horaires, réseau par vidéo, stories. Il s'applique à **tous les runs** (Journal, Focus, L'hebdo, veille) en complément de CONSIGNES.md et PUBLICATION.md.
+Objectif : gagner des abonnés. **Depuis le 21/12/2026, la charte est la formule « l'actu en 20 secondes » de CONSIGNES.md** (Flash d'une info, 15-25 s, Focus 30-40 s, DA rouge/noir, fond « ambiance TV », pas d'image sur les sujets sensibles, voix vérifiée, aucune info inventée), décidée par Claude sur carte blanche de Yohann. Ce fichier règle **l'emballage et la diffusion** : accroches, titres, légendes, hashtags, horaires, réseau par vidéo, stories. Il s'applique à **tous les runs** (Flash, Focus, veille) en complément de CONSIGNES.md et PUBLICATION.md.
 
 **Interdits absolus** : aucun like, follow, commentaire ou message automatisé depuis le compte (Instagram a déjà restreint l'activité le 8/12, TikTok bloque la navigation automatisée). Pour les réponses aux commentaires et les messages de collaboration : préparer des textes pour Yohann, qu'il envoie lui-même. Jamais le connecteur Buffer de Claude (autre compte) : seulement `pipeline/buffer_wcd.py`.
 
-## 1. Ce que disent les chiffres (bilan du 20/12/2026, `bilans/2026-12-20.md` ; bilan initial : `bilans/2026-12-16.md`)
+## 1. Ce que disent les chiffres
+- **Diagnostic du 21/12/2026 (refonte)** : durée moyenne de visionnage 4 à 7 s sur TikTok et Instagram, quelle que soit la longueur ; TikTok bloqué à ~250 vues par vidéo (le groupe de test) ; les 3 premières secondes du Journal étaient fixes, puis le sommaire ; ~6 s de fin sans info. Les vidéos à une info faisaient ~1 000 vues sur YouTube (9-11/12) contre 22 à 249 pour le Journal. D'où la formule 20 s (CONSIGNES.md). **Indicateur n° 1 à suivre chaque semaine : `averageTimeWatched` divisé par la durée de la vidéo** (objectif > 50 %), puis vues TikTok au-dessus de 300.
+
+### Bilan du 20/12/2026 (ancienne formule, `bilans/2026-12-20.md` ; bilan initial : `bilans/2026-12-16.md`)
 - **Abonnés** : YouTube 21 (19 au 13/12), TikTok 18 au 17/12 (13 au 13/12), Instagram 12 (5 au 13/12). Au 15/12 : YouTube 19, TikTok 13, Instagram 6. Cette semaine, Instagram et TikTok gagnent plus que YouTube.
 - **YouTube : le Focus gagne nettement** (semaine du 13 au 19/12) : Focus 680 vues en moyenne, L'hebdo 210, Journal 54. Expérience « YouTube au Focus » confirmée. Meilleur post de la semaine : Focus Le Pen fixée sur son sort avant le 1er tour (1 071 vues YouTube, 7 commentaires). Bilan initial : vidéos à une info 720 vues contre 435 pour le Journal.
 - **TikTok stable** : 244 vues en moyenne (279 au bilan initial) ; Focus 258, Journal 239, L'hebdo 229. Les Focus font presque tous les commentaires (15 sur 17).
@@ -17,16 +18,14 @@ Objectif : gagner des abonnés sans toucher à la charte (6 rubriques dans l'ord
 
 ## 2. Réglages appliqués (mis à jour chaque semaine par le bilan du dimanche)
 <!-- REGLAGES:DEBUT : seule partie que la tâche hebdo modifie toute seule -->
-- **Semaine du 21 au 27/12/2026** (bilan du 20/12)
-- **YouTube reste au Focus de 12h30 en semaine** (680 vues contre 54 pour le Journal la semaine passée). Le Journal de 8h30 et celui de 18h partent avec `--sans-youtube` (Instagram + TikTok). Le week-end, L'hebdo garde YouTube. Si le Focus n'est pas fait un jour, rien ne part sur YouTube ce jour-là. **Exception du lundi 21/12 seulement** (bandeau en tête de fichier) : Focus 12h30 en `--sans-youtube`, Journal de 18h sur YouTube. Buffer compte 1 Short par 24 h glissantes : ne jamais programmer deux posts YouTube à moins de 24 h d'écart.
-- **Story Instagram** après chaque Journal et Focus (voir § 5), au plus un « Le saviez-vous ? » par jour, sur le Focus.
-- **Journal à 60 s maximum** (décision de Yohann du 16/12, CONSIGNES.md) : gardé, les reels Journal Instagram sont passés de 84 à 117 vues.
-- **Choix du sujet du Focus, semaine de Noël** : à force égale, préférer l'info pratique des fêtes (trafic et grèves des 23-24/12 et du 31/12, météo, prix, ce qui change au 1er janvier 2027) ou une décision politique/judiciaire qui touche la vie des gens. Le hook dit la conséquence et la date (« Trains du 23 décembre : … »). Le Focus « ce qui change au 1er janvier 2027 » est à garder pour le 29, 30 ou 31/12 (sources officielles : service-public.fr, economie.gouv.fr).
-- **Titres Focus** : garder « FOCUS · » en tête de la légende, mais le hook (titre YouTube/TikTok) commence par le mot-clé recherché, pas par un emoji (§ 4).
-- **Expérience de la semaine (21-27/12)** : Focus « pratique des fêtes » contre Focus « politique/justice ». Noter dans le JSON du Focus `"experience": "pratique"` ou `"politique"` (champ ignoré par le rendu) et comparer les vues YouTube et TikTok au bilan du 27/12. Expérience précédente (YouTube au Focus, Journal 60 s) : conclue, réglages gardés.
+- **Semaine du 22 au 27/12/2026 : lancement de la formule « l'actu en 20 secondes »** (refonte du 21/12, CONSIGNES.md). Planning : Flash 7h45, Focus/Flash 12h30 (lun-ven), Flash 11h (sam-dim), Flash 18h30 (7 j/7, seule vidéo YouTube), Flash 21h. Plus de Journal, de sommaire, d'outro, de story, de carrousel, de validation du soir.
+- **Expérience de la semaine** : la `voix_fin` alterne « Abonne-toi pour l'actu en 20 secondes. » et une question qui fait commenter. Noter dans le JSON `"experience": "abonne"` ou `"question"` ; comparer au bilan du 27/12 les commentaires et la durée moyenne de visionnage.
+- **Choix des sujets, semaine de Noël** : à force égale, l'info pratique des fêtes (trains, grèves, météo, prix, ce qui change au 1er janvier 2027 à garder pour le 29, 30 ou 31/12) et ce qui est dans Google Trends.
+- **Au bilan du 27/12** : comparer `averageTimeWatched / durée` et les vues TikTok avant/après le 22/12. Si une heure de publication fait nettement moins que les autres sur 2 semaines, la déplacer (proposer, pas imposer).
 <!-- REGLAGES:FIN -->
 
 ## 3. Accroches (hook, accroche_dite, écran d'accroche)
+- **Le hook se lit en moins de 2 secondes** (≤ 40 caractères, 4 à 8 mots) et la 1re phrase dite donne le fait tout de suite : pas de « Voici », pas de date, pas de nom d'émission.
 - **L'info qui touche le plus de monde en premier**, dite avec sa conséquence concrète : « Grève Air France du 17 au 26 décembre : vos vols de Noël menacés » plutôt que « Air France : préavis de grève ».
 - Formules qui marchent en actu courte : chiffre fort en tête (« 7 tonnes de cocaïne… »), « ce qui change pour vous », date ou échéance (« dès mardi », « au 1er janvier »), nom connu + verbe d'action. Toujours strictement factuel, jamais de faux suspense ni de question piège.
 - Sujet sensible (décès, attentat, catastrophe) : accroche sobre, sans effet.
@@ -40,7 +39,7 @@ Les gens tapent des mots-clés : le titre et la 1re ligne doivent contenir **les
 - **Hashtags : 4 à 5**, en fin de légende : `#actu` + `#infos` + 2 ou 3 hashtags du sujet du hook (nom propre ou mot recherché : `#airfrance`, `#greve`, `#budget2027`). Pas de hashtags génériques à rallonge (`#fyp`, `#viral`).
 - TikTok lit le texte de la légende pour la recherche : les mots-clés doivent y être écrits en clair, pas seulement en hashtag.
 
-## 5. Story Instagram (nouveau format, automatique)
+## 5. ~~Story Instagram~~ (ARRÊTÉE le 21/12/2026 : 12 abonnés, elle ne touche personne et prend une place dans les 10 posts programmés)
 Après chaque Journal (8h30 et 18h) et chaque Focus :
 1. `python3 -I pipeline/story.py <dossier>/journal.json <dossier>/story.png` (ou `focus.json`), regarder l'image, la pousser sur main avec le reste.
 2. `python3 -I pipeline/buffer_wcd.py story <dossier> <heure de la vidéo + 5 min>` (Journal 8h30 : après le « ok » de Yohann, comme la vidéo ; `--essai` avant).
@@ -49,7 +48,7 @@ Après chaque Journal (8h30 et 18h) et chaque Focus :
 - Sondages et quiz : les stickers interactifs ne passent pas par l'API. Les proposer à Yohann dans le résumé hebdo s'il veut en poser à la main.
 
 ## 6. Ce que Yohann fait à la main (proposé, jamais automatisé)
-- **Épingler 3 publications** sur Instagram et TikTok : la vidéo la plus vue de la semaine (au 20/12 : Focus Le Pen du 17/12), le dernier Journal, et un Focus fort. Le bilan hebdo dit lesquelles.
+- **Épingler 3 publications** sur Instagram et TikTok : les 3 vidéos les plus vues. Le bilan hebdo dit lesquelles.
 - Répondre aux commentaires : le bilan hebdo prépare des réponses courtes s'il y a des commentaires.
 
 ## 7. Veille des tendances (à chaque bilan hebdo)
@@ -61,5 +60,5 @@ Après chaque Journal (8h30 et 18h) et chaque Focus :
 1. `python3 -I pipeline/bilan.py 7 > bilans/<AAAA-MM-JJ>.md` (statistiques Buffer des 7 derniers jours) ; ajouter en tête les abonnés par réseau si le connecteur Metricool est disponible (lecture seule : IGEV01, TKEV07, YTEV01, brandId 8562142 ; ne jamais publier avec Metricool).
 2. Comparer avec le bilan précédent : réseau, format, créneau, top/flop, expérience en cours.
 3. **Appliquer seul** les ajustements d'emballage et de diffusion, uniquement dans la partie « Réglages appliqués » (§ 2) et, si besoin, §§ 3 à 7 de ce fichier : accroches, titres, légendes, hashtags, réseau d'une vidéo, story, une nouvelle expérience par semaine au plus. Pousser sur main (commit « Bilan hebdo du <date> »).
-4. **Ne jamais changer seul** la charte ni CONSIGNES.md (rubriques, ordre, durée, DA, musique, voix, validation du Journal de 8h30, rythme de publication) : si les chiffres montrent un vrai problème, le proposer à Yohann dans le résumé.
+4. **Ne jamais changer seul** la charte ni CONSIGNES.md (formule 20 s, durées, DA, musique, voix, rythme de publication) : si les chiffres montrent un vrai problème, le proposer à Yohann dans le résumé.
 5. Résumé court pour Yohann : abonnés (évolution), 3 chiffres clés, ce qui a changé, l'expérience de la semaine, posts à épingler, réponses aux commentaires préparées, propositions éventuelles.
