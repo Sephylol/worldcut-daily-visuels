@@ -36,6 +36,7 @@ Un média structuré, plus un fil d'infos en vrac. Chaque Journal couvre **6 rub
 - **Run de l'après-midi** (tâche « récap », lun-ven) : **18h00 — Le Journal du soir (vidéo)** (plus de carrousel), kicker `"Le Journal · 18h"`. Infos du jour, de préférence tombées après 8h ; reprendre un sujet du matin seulement s'il y a une vraie suite.
 - **Run du week-end** (tâche « chiffre », sam-dim) : **10h00 — L'hebdo (vidéo)** (plus de carrousel), kicker `"L'hebdo"` : l'info marquante de la semaine dans chaque rubrique (le samedi) ou les infos du week-end (le dimanche).
 - **Grosse actu** : le Focus de 12h30 la traite. Si elle tombe hors planning, la veille (pipeline/VEILLE.md, tâche désactivée par Yohann le 8/12, ne pas la réactiver sans lui) publie un Focus d'alerte.
+- **Buzz** (Yohann, 21/12/2026) : la veille peut publier une fois par jour un clip viral du moment, repris en court extrait avec notre contexte (pipeline/BUZZ.md, rendu pipeline/buzz.py), sur Instagram + TikTok.
 - Les anciens formats (Brief, Récap, Chiffre du week-end, Flash isolés à 8h/12h30/18h) ne sont plus publiés.
 
 ## Le Journal : UN fichier `journal.json` pour le carrousel et la vidéo
@@ -77,6 +78,6 @@ UN fichier `focus.json` pour le carrousel et la vidéo (modèle : **pipeline/exe
 
 ## Interdits
 - Jamais d'info non vérifiée ni inventée. Une rubrique vide vaut mieux qu'une info douteuse.
-- Aucune photo de presse ni image protégée : seulement les visuels de render.py et les photos libres Wikimedia Commons créditées à l'écran.
+- Aucune photo de presse ni image protégée : seulement les visuels de render.py et les photos libres Wikimedia Commons créditées à l'écran. Seule exception : l'extrait vidéo d'un Buzz (pipeline/BUZZ.md), crédité à l'écran.
 - Ne pas modifier ni supprimer les posts programmés par quelqu'un d'autre.
 - Musique : **ambiance de plateau d'info télé (style `tv` de music.py), choisie par Yohann le 12/12/2026 pour toutes les vidéos.** Douce et basse, jamais agressive ni triste. Les autres styles (pop, tropical, funk, lofi, acoustique, hiphop, jt) restent disponibles via le champ `"musique"` du JSON, seulement si Yohann le demande. La ligne `[musique]` du log indique le style utilisé.
