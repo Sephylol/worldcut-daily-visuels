@@ -1,0 +1,22 @@
+{
+ "format": "flash",
+ "tag": "Divertissement",
+ "experience": "question",
+ "hook": "Xbox : panne mondiale avant Noël",
+ "titre": "Panne Xbox : des joueurs bloqués dans le monde entier",
+ "source": "actu.fr / Anadolu",
+ "phrases": [
+  "Xbox a subi une panne mondiale ce mardi, à 3 jours de Noël.",
+  "De nombreux joueurs n'arrivaient plus à se connecter à leur compte, même en France.",
+  "Des problèmes ont aussi été signalés sur Minecraft, Fortnite, Roblox et GTA 6.",
+  "Le réseau Xbox avait déjà eu des pannes en juin, juillet et septembre.",
+  "Microsoft annonce un retour progressif, mais certains joueurs peuvent encore être bloqués."
+ ],
+ "voix_fin": "Et toi, tu as pu jouer aujourd'hui ?",
+ "photos": [98185121, 97561820, 116477303, 98185322, 97003659],
+ "sources": [
+  {"media": "actu.fr", "url": "https://actu.fr/sciences-technologie/gta-vi-minecraft-impossible-de-jouer-a-la-xbox-une-panne-mondiale-majeure-en-cours-la-france-touchee_65211810.html"},
+  {"media": "Anadolu", "url": "https://www.aa.com.tr/en/world/major-xbox-live-outage-disrupts-access-to-games-and-apps/4167562"},
+  {"media": "Phonandroid", "url": "https://www.phonandroid.com/panne-xbox-fortnite-minecraft-roblox-et-dautres-jeux-ne-fonctionnent-plus.html"}
+ ]
+}

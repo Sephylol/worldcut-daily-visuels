@@ -1,0 +1,22 @@
+{
+ "format": "flash",
+ "tag": "Société",
+ "experience": "question",
+ "hook": "157 millions cachés dans la crèche",
+ "titre": "Euromillions : 157 millions cachés dans la crèche",
+ "source": "franceinfo / TF1 Info",
+ "phrases": [
+  "Une famille des Deux-Sèvres a gagné 157 millions d'euros à l'Euromillions.",
+  "Le ticket gagnant, elle l'a caché dans la crèche, au pied du sapin.",
+  "Le père joue presque chaque semaine. Il a découvert son gain au petit-déjeuner.",
+  "Il a dit : j'ai toujours pensé que je gagnerais un jour.",
+  "Leurs projets : un beau voyage en famille et une nouvelle maison."
+ ],
+ "voix_fin": "Et toi, tu ferais quoi avec 157 millions ?",
+ "photos": [124561268, 51448006, 52257646, 24523896, 53022487],
+ "sources": [
+  {"media": "franceinfo", "url": "https://www.franceinfo.fr/culture/c-est-une-famille-des-deux-sevres-qui-a-remporte-les-157-millions-d-euros-de-l-euromillions-le-plus-gros-gain-de-l-annee-en-france_8339195.html"},
+  {"media": "TF1 Info", "url": "https://www.tf1info.fr/societe/j-ai-toujours-pense-que-je-gagnerai-un-jour-le-jackpot-de-157-millions-d-euros-a-l-euromillions-remporte-par-un-couple-des-deux-sevres-2484149.html"},
+  {"media": "FDJ United", "url": "https://www.fdjunited.com/fr/presse/le-pere-noel-passe-avant-lheure-dans-les-deux-sevres/"}
+ ]
+}
