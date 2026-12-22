@@ -1,0 +1,10 @@
+{"format": "buzz", "rubrique": "Vu sur le web", "hook": "Une fusée géante rattrapée en plein vol",
+ "titre": "Starship : SpaceX rattrape sa fusée géante en plein vol",
+ "clip_url": "https://x.com/SpaceX/status/2135123539711697034", "credit": "@SpaceX sur X",
+ "debut": 8.0, "fin": 26.0, "recadrage": [900, 0, 1930, 1786], "avertissement": false, "son_original": 0.35,
+ "phrases": ["Regarde bien : deux bras géants rattrapent une fusée en plein vol.",
+             "C'était lundi au Texas : le premier étage de Starship est revenu 6 minutes après le décollage.",
+             "Le vaisseau, lui, tourne encore autour de la Terre.",
+             "SpaceX veut le rattraper ce soir. Récupérer la fusée entière serait une première."],
+ "source": "Le Monde avec AFP / Space.com",
+ "urls": ["https://www.lemonde.fr/sciences/article/2026/12/22/spacex-franchit-une-etape-historique-en-recuperant-le-premier-etage-de-sa-fusee-dont-elle-attend-a-present-le-retour_6824470_1650684.html", "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-21-2026-starship-launch-double-landing-attempt"]}
