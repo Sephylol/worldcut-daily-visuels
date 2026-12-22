@@ -1,0 +1,22 @@
+{
+ "format": "flash",
+ "tag": "Société",
+ "experience": "question",
+ "hook": "Garde du cash chez toi, dit la BCE",
+ "titre": "Argent liquide : la BCE conseille d'en garder chez soi",
+ "source": "franceinfo / Sud Ouest / RTS",
+ "phrases": [
+  "Garde un peu d'argent liquide chez toi, conseille une responsable de la Banque centrale européenne.",
+  "La raison : les cyberattaques contre les banques se multiplient.",
+  "Les incidents signalés ont doublé en 2026, passant de 45 à 90.",
+  "Ton argent ne va pas disparaître, dit-elle, mais des services bancaires peuvent fermer temporairement.",
+  "Au Crédit Mutuel Arkéa, une attaque a coûté au moins 100 millions d'euros."
+ ],
+ "voix_fin": "Et toi, tu as du liquide chez toi ?",
+ "photos": [124561268, 143175160, 167417834, 9678025, 124561268],
+ "sources": [
+  {"media": "franceinfo", "url": "https://www.franceinfo.fr/economie/suffisamment-d-argent-liquide-pour-les-urgences-face-a-la-hausse-des-cyberattaques-bancaires-la-bce-conseille-de-garder-des-especes-chez-soi_8339150.html"},
+  {"media": "Sud Ouest", "url": "https://www.sudouest.fr/economie/cybersecurite/cyberattaques-la-banque-centrale-europeenne-conseille-de-conserver-de-l-argent-liquide-chez-soi-32001460.php"},
+  {"media": "RTS", "url": "https://www.rts.ch/info/economie/2026/article/cybersecurite-la-bce-conseille-de-garder-de-l-argent-liquide-29455926.html"}
+ ]
+}
