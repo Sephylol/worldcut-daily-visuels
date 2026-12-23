@@ -1,0 +1,21 @@
+{
+ "format": "flash",
+ "tag": "Divertissement",
+ "experience": "abonne",
+ "hook": "Clint Eastwood est mort à 96 ans",
+ "titre": "Clint Eastwood est mort à 96 ans",
+ "source": "franceinfo / ABC News / Le Monde",
+ "phrases": [
+  "Clint Eastwood est mort mardi, à l'âge de 96 ans.",
+  "Il s'est éteint paisiblement dans son ranch de Carmel, en Californie.",
+  "Le monde l'a découvert en cow-boy, dans les westerns de Sergio Leone.",
+  "Il a ensuite incarné l'inspecteur Harry, son autre rôle culte.",
+  "Derrière la caméra, il a remporté 4 Oscars, avec Impitoyable et Million Dollar Baby."
+ ],
+ "voix_fin": "Abonne-toi pour l'actu en 20 secondes.",
+ "sources": [
+  {"media": "franceinfo", "url": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/clint-eastwood-legende-du-cinema-americain-est-mort-a-l-age-de-96-ans_4074195.html"},
+  {"media": "ABC News", "url": "https://abc7ny.com/story/clint-eastwood-oscar-winning-actor-director-dies-96/20189344/"},
+  {"media": "Le Monde", "url": "https://www.lemonde.fr/en/obituaries/article/2026/12/23/hollywood-icon-clint-eastwood-dies-at-96_6810789_15.html"}
+ ]
+}
