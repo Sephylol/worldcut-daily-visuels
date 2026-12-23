@@ -1,0 +1,26 @@
+{
+ "format": "focus",
+ "rubrique": "Société",
+ "experience": "question",
+ "hook": "Licencié ? Gare à l'impôt surprise",
+ "titre": "Indemnités de licenciement 2026 : l'impôt qui arrive",
+ "source": "franceinfo / Capital / Notre Temps",
+ "phrases": [
+  "Si tu as quitté ton entreprise en 2026, le fisc peut te réclamer de l'argent.",
+  "Le budget 2027 taxe les grosses indemnités de licenciement et de rupture conventionnelle.",
+  "Tout ce qui dépasse 48 060 euros devient imposable, même si c'est déjà versé.",
+  "Exemple : avec 100 000 euros d'indemnité, 51 940 euros peuvent être imposés.",
+  "Selon le gouvernement, 95 pour cent des indemnités restent sous le seuil.",
+  "Mais la mesure est rétroactive, et le Conseil constitutionnel a été saisi.",
+  "Les Sages doivent trancher dans les prochains jours."
+ ],
+ "chiffres": {"2": {"valeur": 48060, "unite": "€", "label": "le plafond sans impôt en 2026"}},
+ "photos": [113544448, 32065265, 124561268, 143175160, 167417834, 10560352, 10560352],
+ "voix_fin": "Et toi, tu trouves ça normal ?",
+
+ "sources": [
+  {"media": "franceinfo", "url": "https://www.franceinfo.fr/economie/budget/pourquoi-plusieurs-mesures-du-budget-2027-risquent-d-etre-retoquees_8338586.html"},
+  {"media": "Capital", "url": "https://www.capital.fr/votre-carriere/impot-sur-vos-indemnites-de-rupture-david-amiel-repond-a-la-colere-et-admet-que-la-mesure-est-reversible-1532769"},
+  {"media": "Notre Temps", "url": "https://www.notretemps.com/droit-argent/emploi/fin-de-carriere/vous-avez-touche-des-indemnites-de-depart-en-2026-attention-vous-pourriez-payer-plus-d-impots-que-prevu-145138"}
+ ]
+}
