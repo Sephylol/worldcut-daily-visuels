@@ -1,0 +1,21 @@
+{
+ "format": "flash",
+ "tag": "Société",
+ "experience": "abonne",
+ "hook": "Certains virements bloqués à Noël",
+ "titre": "Virements bloqués à Noël 2026 : les dates à connaître",
+ "source": "franceinfo / Tout sur mes finances",
+ "phrases": [
+  "Les virements classiques entre banques seront bloqués du 25 au 27 décembre.",
+  "Même chose pour le Nouvel An, du 1er au 3 janvier.",
+  "En cause : le système de paiement européen ferme ces jours-là.",
+  "Ton argent n'arrivera que le lundi 28 décembre, ou le lundi 4 janvier.",
+  "Pour payer sans attendre, le virement instantané marche toujours, même à Noël."
+ ],
+ "voix_fin": "Abonne-toi pour l'actu en 20 secondes.",
+ "photos": [143175160, 124561268, 186696784, 167417834, 24519301],
+ "sources": [
+  {"media": "franceinfo", "url": "https://www.franceinfo.fr/economie/les-virements-entre-les-banques-seront-bloques-entre-le-25-et-le-28-decembre-puis-entre-le-1er-et-le-4-janvier_8341646.html"},
+  {"media": "Tout sur mes finances", "url": "https://www.toutsurmesfinances.com/actualites/a/certains-virements-bancaires-a-larret-six-jours-a-noel-et-au-nouvel-an"}
+ ]
+}
