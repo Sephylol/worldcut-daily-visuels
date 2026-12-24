@@ -1,0 +1,21 @@
+{
+ "format": "flash",
+ "tag": "Vu sur le web",
+ "experience": "question",
+ "hook": "Ce soir, la plus grosse lune de l'année",
+ "titre": "Super lune de Noël 2026 : à quelle heure la voir ce soir",
+ "source": "L'Indépendant / Le Soir",
+ "phrases": [
+  "La plus grosse pleine lune de l'année brille ce soir, pour le réveillon.",
+  "À Paris, elle se lève vers 17 heures 15, juste après le coucher du soleil.",
+  "Ce jeudi, elle passe à moins de 357 000 kilomètres de nous, au plus près de l'année.",
+  "Elle paraît 8 pour cent plus grande et 16 pour cent plus lumineuse que la moyenne.",
+  "Pour la voir, regarde vers le nord-est, si les nuages le permettent."
+ ],
+ "photos": [38246744, 120510935, 38246745, 98881048, 179769846],
+ "voix_fin": "Et toi, tu la verras de chez toi ?",
+ "sources": [
+  {"media": "L'Indépendant", "url": "https://www.lindependant.fr/2026/12/23/un-cadeau-de-noel-astronomique-la-super-lune-du-24-decembre-2026-sera-la-plus-proche-de-la-terre-de-toute-lannee-2026-13717853.php"},
+  {"media": "Le Soir", "url": "https://www.lesoir.be/790099/article/2026-12-23/la-derniere-super-lune-de-lannee-commence-ce-soir-voici-quand-et-comment"}
+ ]
+}
