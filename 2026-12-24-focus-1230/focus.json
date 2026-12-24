@@ -1,0 +1,26 @@
+{
+ "format": "focus",
+ "rubrique": "Sport",
+ "experience": "abonne",
+ "hook": "Doumbè contre Jake Paul, c'est ce soir",
+ "titre": "Jake Paul - Doumbè : heure, chaîne, tout savoir sur le combat",
+ "source": "RMC Sport / Ouest-France / CNews",
+ "phrases": [
+  "Ce soir, le Français Cédric Doumbè affronte Jake Paul sur un ring de boxe à Dubaï.",
+  "Hier, leur dernier face-à-face a dégénéré : Jake Paul a poussé son adversaire.",
+  "Doumbè a voulu répliquer, avant d'être retenu.",
+  "Jake Paul, c'est l'ancien youtubeur devenu boxeur, avec 12 victoires et 2 défaites.",
+  "Doumbè, ex-champion du monde de kickboxing, n'a plus combattu depuis mai 2024.",
+  "Selon les estimations, il pourrait toucher jusqu'à 2 millions de dollars.",
+  "Entrée sur le ring vers 23 heures, en direct sur DAZN, mais c'est payant."
+ ],
+ "chiffres": {"5": {"valeur": 2, "unite": "millions de $", "label": "estimation haute pour Doumbè"}},
+ "photos": [84132119, 3469305, 19278297, 41927143, 7805690, 78941463, 86512838],
+ "voix_fin": "Abonne-toi pour l'actu en 20 secondes.",
+ "sources": [
+  {"media": "RMC Sport", "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/un-dernier-face-off-chaotique-jake-paul-et-cedric-doumbe-en-viennent-aux-mains-avant-leur-combat-tant-attendu_AV-202612230502.html"},
+  {"media": "Ouest-France", "url": "https://www.ouest-france.fr/sport/boxe/jake-paul-cedric-doumbe-horaire-diffusion-tv-prize-money-tout-savoir-du-combat-de-boxe-qui-enflamme-les-reseaux-sociaux-058fde24-fd45-11f1-ac39-07ca3283b1bc"},
+  {"media": "CNews", "url": "https://www.cnews.fr/sport/2026-12-23/boxe-le-dernier-face-face-tres-tendu-entre-cedric-doumbe-et-jake-paul-la-veille-de"},
+  {"media": "DAZN", "url": "https://www.dazn.com/fr-FR/news/boxe/jake-paul-vs-cedric-doumbe-comment-regarder-le-combat/hatlypn13zgx1gbfbpydn5uhd"}
+ ]
+}
