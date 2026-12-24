@@ -1,0 +1,21 @@
+{
+ "format": "flash",
+ "tag": "Société",
+ "experience": "abonne",
+ "hook": "Cancer du pancréas : l'espoir dès janvier",
+ "titre": "Cancer du pancréas : le Rasonque bientôt disponible en France",
+ "source": "franceinfo / 20 Minutes",
+ "phrases": [
+  "Un nouveau traitement du cancer du pancréas pourrait arriver en France dès janvier.",
+  "Emmanuel Macron annonce un accord avec le laboratoire américain qui le fabrique.",
+  "Dans les essais, ce comprimé a doublé la durée médiane de survie des patients.",
+  "Il vise les cancers déjà étendus, après l'échec d'un premier traitement.",
+  "Dernière étape : l'avis de la Haute Autorité de santé, attendu le 30 décembre."
+ ],
+ "voix_fin": "Abonne-toi pour l'actu en 20 secondes.",
+ "photos": [149149115, 167961452, 3711276, 149149117, 31574089],
+ "sources": [
+  {"media": "franceinfo", "url": "https://www.franceinfo.fr/sante/cancer/emmanuel-macron-annonce-que-le-rasonque-nouveau-traitement-contre-le-cancer-du-pancreas-pourrait-etre-disponible-des-janvier-apres-l-engagement-du-laboratoire-pour-un-acces-accelere_8343161.html"},
+  {"media": "20 Minutes", "url": "https://fr.news.yahoo.com/cancer-pancr%C3%A9as-mise-%C3%A0-disposition-150057295.html"}
+ ]
+}

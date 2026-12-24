@@ -1,0 +1,21 @@
+{
+ "format": "flash",
+ "tag": "Société",
+ "experience": "question",
+ "hook": "Intermarché stoppe des produits Danone",
+ "titre": "Intermarché : des produits Danone et Magnum bientôt retirés",
+ "source": "Sud Ouest / actu.fr",
+ "phrases": [
+  "Intermarché arrête de commander certains produits de grandes marques.",
+  "Danone, Magnum, Kronenbourg et Mondelez seraient concernés, selon le média La Lettre.",
+  "En cause : aucun accord sur les prix entre le distributeur et ces géants.",
+  "Ces produits pourraient bientôt disparaître des rayons d'Intermarché et de Netto.",
+  "Les négociations entre supermarchés et fournisseurs durent jusqu'en mars."
+ ],
+ "voix_fin": "Et toi, tu changerais de magasin pour ta marque préférée ?",
+ "photos": [184247093, 12445185, 143175160, 47287415, 153397530],
+ "sources": [
+  {"media": "Sud Ouest", "url": "https://www.sudouest.fr/economie/achat/danone-magnum-mondelez-et-kronenbourg-pourquoi-ces-produits-ne-seront-bientot-plus-disponibles-en-rayons-chez-intermarche-32018246.php"},
+  {"media": "actu.fr", "url": "https://actu.fr/economie/danone-kronenbourg-mondelez-voici-pourquoi-vous-ne-trouverez-plus-ces-nombreux-produits-chez-intermarche-et-netto_65217481.html"}
+ ]
+}
