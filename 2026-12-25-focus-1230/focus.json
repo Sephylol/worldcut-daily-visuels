@@ -1,0 +1,26 @@
+{
+ "format": "focus",
+ "rubrique": "Société",
+ "experience": "abonne",
+ "hook": "Amendes : plus de paiement en ligne",
+ "titre": "Amendes.gouv.fr piraté : comment payer ton amende",
+ "source": "franceinfo / Le Figaro / Ouest-France",
+ "phrases": [
+  "Impossible de payer ton amende en ligne : le site officiel est suspendu.",
+  "Le ministère de l'Intérieur l'a coupé hier, après une suspicion de cyberattaque.",
+  "Un pirate dit avoir volé 2,7 millions de références d'amendes.",
+  "Selon le site FrenchBreaches, il y a aussi des numéros partiels de cartes bancaires.",
+  "Le ministère, lui, affirme qu'aucune donnée personnelle n'est concernée.",
+  "Mais attention, tu dois quand même payer : par chèque, par téléphone ou chez un buraliste.",
+  "Et méfie-toi des faux SMS d'amende : ne clique sur aucun lien."
+ ],
+ "liste": {"phrases": [5], "titre": "Pour payer quand même", "items": ["Par chèque", "Par téléphone", "Chez un buraliste"]},
+ "photos": [182137295, 51345716, 50850953, 71648881, 25065513, 3023720, 30159888],
+ "voix_fin": "Abonne-toi pour l'actu en 20 secondes.",
+ "sources": [
+  {"media": "franceinfo", "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html"},
+  {"media": "Le Figaro avec AFP", "url": "https://www.lefigaro.fr/secteur/high-tech/le-systeme-de-telepaiement-des-contraventions-probablement-victime-de-cyberattaque-l-acces-au-site-suspendu-20261224"},
+  {"media": "Ouest-France", "url": "https://www.ouest-france.fr/societe/cyberattaque/des-millions-de-contraventions-exposees-basee-a-rennes-lagence-nationale-qui-gere-les-amendes-victime-dune-cyberattaque-ecba1f9e-ffcf-11f1-83ca-55352d6cd7ec"},
+  {"media": "FrenchBreaches", "url": "https://frenchbreaches.com/blog/piratage-antai-amendes-gouv-fuite-donnees-bancaires"}
+ ]
+}

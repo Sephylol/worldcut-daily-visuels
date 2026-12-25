@@ -1,0 +1,14 @@
+Amendes.gouv.fr piraté : comment payer ton amende
+Le paiement en ligne des amendes est suspendu depuis jeudi 24 décembre 2026, après une suspicion de cyberattaque contre le service de télépaiement de l'Antai. Un pirate revendique le vol de 2,7 millions de références d'amendes.
+Pour payer ton amende ou ta contravention quand même : par chèque, par téléphone (serveur vocal), chez un buraliste ou sur un terminal de la Française des Jeux. Le ministère de l'Intérieur affirme qu'aucune donnée personnelle n'est concernée.
+
+Sources :
+1. franceinfo : https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html
+2. Le Figaro avec AFP : https://www.lefigaro.fr/secteur/high-tech/le-systeme-de-telepaiement-des-contraventions-probablement-victime-de-cyberattaque-l-acces-au-site-suspendu-20261224
+3. Ouest-France : https://www.ouest-france.fr/societe/cyberattaque/des-millions-de-contraventions-exposees-basee-a-rennes-lagence-nationale-qui-gere-les-amendes-victime-dune-cyberattaque-ecba1f9e-ffcf-11f1-83ca-55352d6cd7ec
+4. FrenchBreaches : https://frenchbreaches.com/blog/piratage-antai-amendes-gouv-fuite-donnees-bancaires
+
+Photos d'illustration : Wikimedia Commons.
+Tu as une amende à payer en ce moment ?
+
+#actu #infos #amendes #antai #cyberattaque
