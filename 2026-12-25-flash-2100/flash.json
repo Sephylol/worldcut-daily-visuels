@@ -1,0 +1,37 @@
+{
+ "format": "flash",
+ "tag": "Société",
+ "experience": "abonne",
+ "hook": "Peux-tu rendre ton cadeau de Noël ?",
+ "titre": "Cadeau de Noël : échange, remboursement, quels sont tes droits",
+ "source": "franceinfo / Que Choisir",
+ "phrases": [
+  "Un cadeau acheté en ligne peut être renvoyé pendant 14 jours, et remboursé.",
+  "Le délai démarre à la réception du colis, pas le jour de Noël.",
+  "En magasin, rien n'oblige la boutique à reprendre un cadeau qui déplaît.",
+  "Mais beaucoup d'enseignes acceptent un échange ou un avoir, avec le ticket de caisse.",
+  "Et si le cadeau est défectueux, le vendeur doit le réparer ou l'échanger."
+ ],
+ "voix_fin": "Abonne-toi pour l'actu en 20 secondes.",
+ "photos": [
+  37624995,
+  138536950,
+  123600068,
+  71648881,
+  75359799
+ ],
+ "sources": [
+  {
+   "media": "franceinfo",
+   "url": "https://www.franceinfo.fr/decouverte/noel/achat-en-ligne-ou-en-magasin-produits-specifiques-pouvez-vous-toujours-faire-rembourser-un-cadeau_8343395.html"
+  },
+  {
+   "media": "Que Choisir",
+   "url": "https://www.quechoisir.org/actualite-cadeaux-de-noel-echange-sous-conditions-n3905/"
+  },
+  {
+   "media": "economie.gouv.fr",
+   "url": "https://www.economie.gouv.fr/particuliers/vente-distance-droit-retractation"
+  }
+ ]
+}
