@@ -1,0 +1,21 @@
+{
+ "format": "flash",
+ "tag": "Sport",
+ "experience": "question",
+ "hook": "Doumbè met Jake Paul KO",
+ "titre": "Doumbè - Jake Paul : le résultat, KO au 6e round",
+ "source": "RMC Sport / ESPN",
+ "phrases": [
+  "Cédric Doumbè a mis Jake Paul KO hier soir, à Dubaï.",
+  "Au sixième round, un crochet du gauche à la mâchoire éteint l'Américain.",
+  "Cette mâchoire, Anthony Joshua l'avait déjà fracturée il y a un an.",
+  "Pour le Français, c'était seulement son deuxième combat de boxe professionnel.",
+  "Jake Paul avait promis d'arrêter, mais son équipe parle déjà d'un combat contre KSI."
+ ],
+ "photos": [7805690, 19278297, 78941463, 3469305, 84132119],
+ "voix_fin": "Et toi, tu l'avais vu venir ?",
+ "sources": [
+  {"media": "RMC Sport", "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/donnez-un-bonus-a-doumbe-au-nom-de-toute-la-commu-mma-retourne-a-ta-boxe-d-influenceurs-le-monde-du-combat-choque-par-le-ko-de-cedric-doumbe-face-a-jake-paul_AN-202612250021.html"},
+  {"media": "ESPN", "url": "https://www.espn.com/boxing/story/_/id/50875440/jake-paul-knocked-cedric-doumbe-second-straight-ko-loss"}
+ ]
+}
