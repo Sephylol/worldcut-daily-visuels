@@ -1,0 +1,21 @@
+{
+ "format": "flash",
+ "tag": "Monde",
+ "experience": "question",
+ "hook": "Trump s'attaque à nos fromages",
+ "titre": "Camembert, brie : la loi de Trump qui menace nos fromages",
+ "source": "franceinfo / AFP",
+ "phrases": [
+  "Une loi signée par Donald Trump menace le nom de nos fromages.",
+  "Camembert, brie, parmesan : elle défend l'usage d'au moins 53 noms par les producteurs américains.",
+  "Dans certains pays, un brie américain pourrait côtoyer notre brie de Meaux.",
+  "Les producteurs de lait français dénoncent un vol et réclament une surtaxe.",
+  "La France veut que l'Europe défende pleinement ses appellations."
+ ],
+ "voix_fin": "Et toi, tu goûterais un camembert américain ?",
+ "photos": [51059132, 18755273, 24478377, 35669416, 18755264],
+ "sources": [
+  {"media": "franceinfo", "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/ils-sont-en-train-d-essayer-de-voler-notre-gastronomie-la-federation-francaise-des-producteurs-de-lait-accuse-les-etats-unis-de-vouloir-rayer-la-france-aux-mille-fromages_8344208.html"},
+  {"media": "AFP / Boursorama", "url": "https://www.boursorama.com/actualite-economique/actualites/aop-les-etats-unis-accuses-de-voler-la-france-aux-mille-fromages-appel-a-surtaxer-les-produits-americains-4bf4f76c2596ab2a3e3f204c8d7c862f"}
+ ]
+}
