@@ -1,0 +1,29 @@
+{
+ "format": "buzz",
+ "rubrique": "Vu sur le web",
+ "hook": "Les Belges se moquent des États-Unis à Noël",
+ "titre": "Diables rouges : la vidéo de Noël qui se moque des États-Unis",
+ "clip_url": "https://x.com/BelRedDevils/status/2136130317333250196",
+ "credit": "@BelRedDevils sur X",
+ "debut": 15.88,
+ "fin": 33.64,
+ "recadrage": [
+  0,
+  230,
+  720,
+  820
+ ],
+ "avertissement": false,
+ "son_original": 0.2,
+ "phrases": [
+  "À Noël, les footballeurs belges se moquent des États-Unis.",
+  "Au Mondial, l'Américain Balogun, exclu au match d'avant, joue contre eux grâce à un sursis de la FIFA.",
+  "Donald Trump avait contacté le patron de la FIFA, mais il nie toute pression.",
+  "Et les Belges ont gagné 4 à 1."
+ ],
+ "source": "Goal / FootIledeFrance",
+ "urls": [
+  "https://www.goal.com/fr/news/les-cadeaux-c-est-seulement-a-noel-la-belgique-raille-les-etats-unis-et-donald-trump-dans-une-video-sur-la-polemique-balogun/blt5f1d3b874ab7fbf8",
+  "https://www.footiledefrance.fr/coupe-du-monde-2026-la-belgique-chambre-les-etats-unis-et-donald-trump-dans-sa-video-de-c15/"
+ ]
+}
