@@ -1,0 +1,21 @@
+{
+ "format": "flash",
+ "tag": "Société",
+ "experience": "question",
+ "hook": "Route du ski : 35 € si t'es mal équipé",
+ "titre": "Pneus neige : 35 € d'amende en Savoie et Hautes-Alpes",
+ "source": "franceinfo / Le Dauphiné Libéré",
+ "phrases": [
+  "Sur la route du ski, mal équipé, tu risques maintenant 35 euros d'amende.",
+  "C'est une première, en Savoie et dans les Hautes-Alpes.",
+  "Il te faut des pneus neige, des pneus 4 saisons, ou des chaînes dans le coffre.",
+  "Sinon, on peut aussi t'imposer un demi-tour, voire la fourrière.",
+  "Les contrôles se multiplient, et ça dure jusqu'au 31 mars."
+ ],
+ "voix_fin": "Et toi, tu as des chaînes dans ton coffre ?",
+ "photos": [128441887, 179553217, 31176644, 141741031, 157801022],
+ "sources": [
+  {"media": "franceinfo", "url": "https://www.franceinfo.fr/environnement/meteo/neige/pneus-neige-pour-la-premiere-fois-des-automobilistes-mal-equipes-peuvent-etre-verbalises-dans-deux-departements-des-alpes_8344976.html"},
+  {"media": "Le Dauphiné Libéré", "url": "https://www.ledauphine.com/montagne/2026/12/22/pneus-neige-amende-mise-en-fourriere-ce-que-risquent-les-automobilistes-mal-equipes-dans-ces-deux-departements-des-alpes"}
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "format": "flash",
+ "tag": "Société",
+ "experience": "abonne",
+ "hook": "Risque d'incendie : ces Alpine à l'arrêt",
+ "titre": "Alpine A390 : 1 152 voitures immobilisées, risque d'incendie",
+ "source": "TF1 Info / Corse Matin avec AFP",
+ "phrases": [
+  "Alpine demande à 1 152 clients de ne plus rouler avec leur voiture.",
+  "Le modèle concerné, c'est l'A390, un SUV électrique à plus de 67 000 euros.",
+  "Une pièce du moteur arrière peut surchauffer, et le risque d'incendie n'est pas exclu.",
+  "Voyant rouge STOP, odeur de brûlé, fumée : voilà les signes qui doivent alerter.",
+  "La marque du groupe Renault promet de dédommager chaque client."
+ ],
+ "voix_fin": "Abonne-toi pour l'actu en 20 secondes.",
+ "photos": [184812919, 184213267, 188824659, 188824632, 183717766],
+ "sources": [
+  {"media": "TF1 Info", "url": "https://www.tf1info.fr/economie/l-alpine-a390-immobilisee-et-rappelee-pour-un-risque-d-incendie-pres-de-1-800-vehicules-electriques-concernes-2484856.html"},
+  {"media": "Corse Matin avec AFP", "url": "https://www.corsematin.com/article/francemonde/6798724667431914/renault-demande-limmobilisation-de-plus-de-1-100-alpine-a390-en-raison-dun-risque-dincendie"},
+  {"media": "Le Monde avec AFP", "url": "https://www.lemonde.fr/economie/article/2026/12/26/renault-immobilise-plus-de-1-100-alpine-a390-un-defaut-faisant-courir-un-risque-d-incendie-du-moteur_6825497_3234.html"}
+ ]
+}
