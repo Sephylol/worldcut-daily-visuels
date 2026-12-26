@@ -1,0 +1,25 @@
+{
+ "format": "buzz",
+ "rubrique": "Vu sur le web",
+ "hook": "Teddy Riner sépare une bagarre à Saint-Ouen",
+ "titre": "Teddy Riner sépare une bagarre à Saint-Ouen",
+ "clip_url": "https://x.com/aqababe/status/2136457495610581348",
+ "credit": "@aqababe sur X (extraits, visages floutés)",
+ "note": "source.mp4 = montage de 4 extraits du post (24,5-28,9 s ; 38,0-39,4 s ; 86,9-88,8 s ; 91,15-99,9 s), visages des autres personnes floutés",
+ "debut": 0,
+ "fin": 16.45,
+ "recadrage": [0, 0, 1080, 1230],
+ "avertissement": true,
+ "son_original": 0.25,
+ "phrases": [
+  "Le jour de Noël, Teddy Riner, candidat à la présidentielle, sépare deux hommes en pleine rue, à Saint-Ouen.",
+  "Des internautes soupçonnent une mise en scène.",
+  "Lui dément : la vidéo est bien réelle, et il ne savait pas qu'il était filmé."
+ ],
+ "source": "Le Parisien / RMC Sport / TF1 Info",
+ "urls": [
+  "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-teddy-riner-est-filme-en-train-de-sinterposer-dans-une-bagarre-a-saint-ouen-et-dement-toute-mise-en-scene-25-12-2026-FFWOLPFKEBHLDMFCQSPW2KJ5BI.php",
+  "https://rmcsport.bfmtv.com/judo/la-video-de-la-bagarre-que-teddy-riner-assure-avoir-arretee-en-pleine-rue-entre-deux-hommes_AV-202612250232.html",
+  "https://www.tf1info.fr/politique/elections/presidentielle/election-presidentielle-2027-teddy-riner-s-interpose-lors-d-une-bagarre-et-dement-toute-mise-en-scene-2484864.html"
+ ]
+}
