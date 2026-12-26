@@ -1,0 +1,23 @@
+{
+ "format": "flash",
+ "tag": "Société",
+ "experience": "question",
+ "hook": "Ton Livret A pourrait passer à 2,5 %",
+ "titre": "Livret A : vers un taux à 2,5 % en février 2027",
+ "source": "TF1 Info / Charente Libre",
+ "phrases": [
+  "Le taux du Livret A pourrait passer à environ 2,5 pour cent en février.",
+  "C'est l'estimation du gouverneur de la Banque de France, contre 1,7 aujourd'hui.",
+  "Avec 10 000 euros placés, ça ferait 80 euros de plus par an.",
+  "La décision est attendue à la mi-janvier.",
+  "Et pour retirer de l'argent, attends le 1er janvier : tu gardes tes derniers intérêts."
+ ],
+ "voix_fin": "Et toi, tu as encore un Livret A ?",
+ "photos": [124561268, 157928194, 167417834, 143175160, 9678025],
+ "sources": [
+  {"media": "TF1 Info", "url": "https://www.tf1info.fr/economie/plutot-sur-une-augmentation-a-quoi-pourrait-ressembler-le-taux-du-livret-a-au-1-fevrier-2027-2483596.html"},
+  {"media": "Charente Libre", "url": "https://www.charentelibre.fr/societe/vie-quotidienne/livret-a-vers-un-taux-a-2-5-des-fevrier-2027-voici-combien-vous-pourriez-gagner-en-plus-32032068.php"},
+  {"media": "MySweetImmo", "url": "https://www.mysweetimmo.com/2026/12/25/livret-a-taux-fevrier-2027/"},
+  {"media": "Service-public.gouv.fr", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2365"}
+ ]
+}
