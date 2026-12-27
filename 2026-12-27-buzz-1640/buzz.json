@@ -1,0 +1,24 @@
+{
+ "format": "buzz",
+ "rubrique": "Vu sur le web",
+ "hook": "Un Noël avec la statue de Thierry Henry",
+ "titre": "Thierry Henry : un fan d'Arsenal fête Noël avec sa statue",
+ "clip_url": "https://x.com/ArsenalN7/status/2136683761207238770",
+ "credit": "@ArsenalN7 sur X",
+ "debut": 0.0,
+ "fin": 19.4,
+ "recadrage": [0, 150, 1080, 1290],
+ "avertissement": false,
+ "son_original": 0,
+ "phrases": [
+  "Un fan d'Arsenal dîne pour Noël avec la statue de Thierry Henry.",
+  "La scène se passe à Londres, devant le stade du club.",
+  "Guirlande, bonnet, assiette : la légende française a même son couvert.",
+  "Pour Le Parisien, c'est vraisemblablement une mise en scène."
+ ],
+ "source": "Le Parisien / CNEWS",
+ "urls": [
+  "https://www.leparisien.fr/sports/football/un-fan-darsenal-passe-son-reveillon-de-noel-avec-la-statue-de-thierry-henry-devant-lemirates-stadium-27-12-2026-IK6IUDRYHJD55AV6UECAK2T2CQ.php",
+  "https://www.cnews.fr/sport/2026-12-26/une-supportrice-darsenal-celebre-noel-en-tete-tete-avec-la-statue-de-thierry-henry"
+ ]
+}
