@@ -1,0 +1,23 @@
+{
+ "format": "flash",
+ "tag": "Société",
+ "experience": "question",
+ "hook": "Le BHV ferme ce soir, après 170 ans",
+ "titre": "BHV : le grand magasin parisien ferme définitivement ce soir",
+ "source": "franceinfo / 20 Minutes / AFP",
+ "phrases": [
+  "À Paris, le BHV Marais ferme définitivement ses portes ce soir, à 19 heures.",
+  "Ouvert en 1856, ce grand magasin vendait de tout, du bricolage à la mode.",
+  "Aucune offre de reprise n'a rempli les conditions pour le sauver.",
+  "Au moins 650 salariés vont perdre leur emploi.",
+  "Les derniers articles partent à moins 70 pour cent, dans des rayons presque vides."
+ ],
+ "voix_fin": "Et toi, tu as des souvenirs au BHV ?",
+ "photos": [33245015, 38408754, 149134019, 30042450, 19756156],
+ "sources": [
+  {"media": "franceinfo", "url": "https://www.franceinfo.fr/economie/commerce/reportage-c-est-la-chute-totale-on-est-tous-tristes-apres-170-ans-d-existence-le-bhv-vit-ses-dernieres-heures_8345768.html"},
+  {"media": "franceinfo avec AFP", "url": "https://www.franceinfo.fr/economie/commerce/le-bhv-emblematique-grand-magasin-de-paris-fermera-definitivement-ses-portes-le-27-decembre-au-soir_8343392.html"},
+  {"media": "20 Minutes", "url": "https://www.20minutes.fr/economie/4272058-20261224-paris-direction-annonce-fermeture-definitive-bhv-27-decembre-soir"},
+  {"media": "Le Monde", "url": "https://www.lemonde.fr/economie/article/2026/12/24/le-bhv-marais-et-son-antenne-de-parly-2-vont-definitivement-fermer-leurs-portes-le-27-decembre-au-soir_6825127_3234.html"}
+ ]
+}
