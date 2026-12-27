@@ -1,0 +1,22 @@
+{
+ "format": "flash",
+ "tag": "Sport",
+ "experience": "question",
+ "hook": "Dernier à Noël, Manchester United gagne",
+ "titre": "Manchester United : dernier à Noël, il gagne enfin (2-0)",
+ "source": "Le Monde / RTBF / Maxifoot",
+ "phrases": [
+  "Dernier du championnat anglais à Noël, Manchester United vient enfin de gagner.",
+  "Ce soir, les Red Devils ont battu Nottingham Forest, 2 à 0.",
+  "Une dernière place à Noël, ça ne leur était plus arrivé depuis 90 ans.",
+  "Marcus Rashford a marqué son premier but pour le club depuis 756 jours.",
+  "Manchester sort provisoirement de la zone de relégation, avec seulement 3 victoires en 17 matchs."
+ ],
+ "voix_fin": "Et toi, tu penses qu'ils vont se sauver ?",
+ "photos": [141998012, 175960047, 148115727, 144369302, 136178298],
+ "sources": [
+  {"media": "Le Monde", "url": "https://www.lemonde.fr/sport/article/2026/12/27/les-red-devils-sont-dans-un-deni-total-le-declassement-historique-de-manchester-united-vu-d-angleterre_6825878_3242.html"},
+  {"media": "RTBF", "url": "https://www.rtbf.be/article/le-miracle-de-noel-a-eu-lieu-victoire-de-manchester-united-face-a-nottingham-forest-youri-tielemans-buteur-11835143"},
+  {"media": "Maxifoot", "url": "https://news.maxifoot.fr/angleterre/manchester-united-sort-de-la-zone-rouge-foot-470335.htm"}
+ ]
+}
