@@ -1,0 +1,21 @@
+{
+ "format": "flash",
+ "tag": "Monde",
+ "experience": "abonne",
+ "hook": "21 morts avant un concert de Tiakola",
+ "titre": "Tiakola : 21 morts dans une bousculade avant son concert au Cameroun",
+ "source": "franceinfo / Le Monde / AFP",
+ "phrases": [
+  "Au moins 21 personnes sont mortes avant un concert du rappeur Tiakola, au Cameroun.",
+  "Samedi soir, une bousculade a éclaté à l'entrée d'un stade militaire de Yaoundé.",
+  "Les victimes sont surtout des jeunes, et 31 personnes sont blessées.",
+  "Environ 15 000 spectateurs étaient attendus, mais la foule a dépassé les prévisions.",
+  "Le rappeur français n'est finalement pas monté sur scène."
+ ],
+ "voix_fin": "Abonne-toi pour l'actu en 20 secondes.",
+ "sources": [
+  {"media": "franceinfo avec AFP", "url": "https://www.franceinfo.fr/culture/musique/rap/au-moins-neuf-morts-au-cameroun-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola_8345810.html"},
+  {"media": "Le Monde avec AFP", "url": "https://www.lemonde.fr/afrique/article/2026/12/27/au-cameroun-une-bousculade-avant-un-concert-de-tiakola-provoque-la-mort-d-au-moins-21-personnes_6825862_3213.html"},
+  {"media": "24 heures", "url": "https://www.24heures.ch/cameroun-21-morts-avant-le-concert-de-tiakola-864499726275"}
+ ]
+}
