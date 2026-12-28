@@ -1,0 +1,22 @@
+{
+ "format": "flash",
+ "tag": "Monde",
+ "experience": "nom",
+ "hook": "Poutine trahi par l'appli de ses gardes",
+ "titre": "Poutine : ses déplacements privés trahis par Strava",
+ "source": "Le Monde / The Daily Beast / Demócrata",
+ "phrases": [
+  "Des déplacements privés de Poutine ont été repérés grâce à l'appli de sport Strava.",
+  "Un de ses gardes du corps y publiait ses footings, visibles par tous.",
+  "Le Monde l'a ainsi localisé près de villas de luxe, au bord d'un lac.",
+  "Le Kremlin a toujours nié que ces villas soient liées au président russe.",
+  "En 2024, le journal avait déjà trouvé la même faille chez les gardes de Macron."
+ ],
+ "voix_fin": "Et toi, ton compte Strava est public ?",
+ "photos": [53032303, 104663341, 181419891, 192060799, 20483418],
+ "sources": [
+  {"media": "Le Monde", "url": "https://www.lemonde.fr/international/article/2026/12/27/stravaleaks-les-deplacements-prives-de-vladimir-poutine-localisables-grace-aux-donnees-sportives-de-ses-gardes-du-corps_6825869_3210.html"},
+  {"media": "The Daily Beast", "url": "https://www.thedailybeast.com/putins-bodyguard-unwittingly-reveals-his-secret-hideout"},
+  {"media": "Demócrata", "url": "https://www.democrata.es/en/current-events/putin-s-bodyguards-training-reveals-their-private-movements/"}
+ ]
+}

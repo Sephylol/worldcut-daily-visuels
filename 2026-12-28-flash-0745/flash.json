@@ -1,0 +1,22 @@
+{
+ "format": "flash",
+ "tag": "Société",
+ "experience": "toi",
+ "hook": "Ton Nouvel An, peut-être sous la neige",
+ "titre": "Neige au Nouvel An 2027 : les régions concernées",
+ "source": "franceinfo / Le Parisien / Météo-France",
+ "phrases": [
+  "Pour le Nouvel An, la neige pourrait tomber jusqu'en plaine dans le Nord.",
+  "Et près des côtes, le vent pourrait souffler jusqu'à 120 kilomètres heure.",
+  "Les plus exposés : la Bretagne, la Normandie et les Hauts-de-France, jeudi et vendredi.",
+  "Météo-France n'attend pas de grosses quantités, plutôt des giboulées de neige.",
+  "Prudence sur la route du réveillon : elle pourrait être glissante."
+ ],
+ "voix_fin": "Et toi, tu la veux, la neige au réveillon ?",
+ "photos": [23955812, 157795391, 23955000, 23955256, 141741031],
+ "sources": [
+  {"media": "franceinfo", "url": "https://www.franceinfo.fr/environnement/meteo/de-la-neige-s-apparentant-a-des-giboulees-quelles-regions-pourront-etre-concernees-par-des-chutes-de-neige-autour-du-nouvel-an_8345984.html"},
+  {"media": "Le Parisien", "url": "https://www.leparisien.fr/meteo/neige-en-plaine-baisse-des-temperatures-et-vent-fort-le-reveillon-du-nouvel-an-et-le-1er-janvier-sannoncent-agites-27-12-2026-3D73MUAHDBGH3AXQT3CUWVDCZI.php"},
+  {"media": "La Chaîne Météo", "url": "https://actualite.lachainemeteo.com/actualite-meteo/2026-12-27/quelle-meteo-pour-le-reveillon-de-la-saint-sylvestre-et-du-jour-de-l-an-95542"}
+ ]
+}
