@@ -1,0 +1,25 @@
+{
+ "format": "buzz",
+ "rubrique": "Vu sur le web",
+ "hook": "BHV : la cohue devant les portes closes",
+ "titre": "BHV Marais : la cohue devant les portes closes le dernier jour",
+ "clip_url": "https://x.com/DlndO1604/status/2137214784416150008",
+ "clip_url_2": "https://x.com/Bigot44408011/status/2137219290721845684",
+ "credit": "@DlndO1604 et @Bigot44408011 sur X",
+ "debut": 0.0,
+ "fin": 16.0,
+ "avertissement": false,
+ "son_original": 0,
+ "phrases": [
+  "Dernier jour du BHV à Paris, et la foule se heurte à des portes fermées.",
+  "Le magasin a baissé le rideau dès 16 heures 30, au lieu de 19 heures.",
+  "En cause : des vols à répétition. La police a dû intervenir.",
+  "Après 170 ans d'histoire, environ 650 salariés vont être licenciés."
+ ],
+ "source": "Le Parisien / franceinfo / CNEWS",
+ "urls": [
+  "https://www.leparisien.fr/paris-75/les-gens-se-servent-et-sen-vont-sans-payer-le-bhv-contraint-de-fermer-definitivement-plus-tot-que-prevu-pour-des-raisons-de-securite-27-12-2026-AN3TBA2C3JDUNHTPYZPJ4S4PNQ.php",
+  "https://www.cnews.fr/france/2026-12-27/bhv-marais-incidents-vols-intervention-policiere-lemblematique-magasin-parisien",
+  "https://www.franceinfo.fr/en-direct/"
+ ]
+}
