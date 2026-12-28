@@ -1,0 +1,37 @@
+{
+ "format": "flash",
+ "tag": "Société",
+ "experience": "toi",
+ "hook": "Ta retraite de base va monter de 1,8 %",
+ "titre": "Retraite 2027 : la hausse de 1,8 % visible en février",
+ "source": "Le Revenu / Notre Temps / La Provence",
+ "phrases": [
+  "Les retraites de base augmentent de 1,8 pour cent au 1er janvier.",
+  "Mais pour la plupart des anciens salariés du privé, rien ne bouge avant le 9 février.",
+  "La raison : la pension de janvier est versée le mois suivant.",
+  "Pour 1 200 euros brut par mois, ça fait presque 22 euros de plus.",
+  "La retraite complémentaire, elle, n'augmente pas en janvier."
+ ],
+ "voix_fin": "Abonne-toi pour l'actu en 20 secondes.",
+ "photos": [
+  48620937,
+  9678025,
+  72659631,
+  124561268,
+  143175160
+ ],
+ "sources": [
+  {
+   "media": "Le Revenu",
+   "url": "https://www.lerevenu.com/diversifier-placements/epargne-retraite/augmentation-retraite-2027-quand-toucherez-vous-votre-premiere-pension-revalorisee/"
+  },
+  {
+   "media": "Notre Temps",
+   "url": "https://www.notretemps.com/retraite/ma-pension/retraites-a-quelle-date-votre-pension-sera-t-elle-versee-en-janvier-2027-voici-le-calendrier-a-connaitre-144692"
+  },
+  {
+   "media": "La Provence",
+   "url": "https://www.laprovence.com/article/societe/16246496586219/des-le-1er-janvier-2027-ces-changements-vont-concerner-des-millions-de-retraites-francais"
+  }
+ ]
+}

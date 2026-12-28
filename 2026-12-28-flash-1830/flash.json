@@ -1,0 +1,37 @@
+{
+ "format": "flash",
+ "tag": "Société",
+ "experience": "nom",
+ "hook": "Le Doliprane au paracétamol français",
+ "titre": "Doliprane : du paracétamol made in France dès juillet 2027",
+ "source": "Le Monde / TF1 Info",
+ "phrases": [
+  "Doliprane, Efferalgan, Dafalgan : leur paracétamol sera bientôt fabriqué en France.",
+  "Les premières boîtes arrivent en pharmacie en juillet, sans hausse de prix, promet le gouvernement.",
+  "Aujourd'hui, la molécule vient surtout de Chine et d'Inde.",
+  "Elle sera produite en Isère, sur le site où tout s'était arrêté en 2008.",
+  "Objectif : 80 pour cent du paracétamol vendu en France d'ici 2028."
+ ],
+ "voix_fin": "Et toi, tu regardes d'où viennent tes médicaments ?",
+ "photos": [
+  3238474,
+  149149115,
+  3711276,
+  167961452,
+  31574089
+ ],
+ "sources": [
+  {
+   "media": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/28/paracetamol-les-premieres-boites-du-medicament-fabrique-en-france-arriveront-dans-les-pharmacies-en-juillet-2027_6826043_3234.html"
+  },
+  {
+   "media": "TF1 Info",
+   "url": "https://www.tf1info.fr/sante/on-connait-la-date-de-l-arrivee-du-paracetamol-made-in-france-dans-les-pharmacies-2485179.html"
+  },
+  {
+   "media": "Ministère de l'Économie",
+   "url": "https://presse.economie.gouv.fr/accord-sur-le-paracetamol-dici-2028-80-du-paracetamol-vendu-en-france-contiendra-un-principe-actif-produit-sur-le-territoire-national/"
+  }
+ ]
+}
