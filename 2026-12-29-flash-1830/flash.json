@@ -1,0 +1,22 @@
+{
+ "format": "flash",
+ "tag": "Société",
+ "experience": "toi",
+ "hook": "135 € même sur une place tracée",
+ "titre": "Passage piéton : 135 € d'amende si tu te gares trop près",
+ "source": "franceinfo / Planet / mesinfos",
+ "phrases": [
+  "Se garer juste avant un passage piéton pourra te coûter 135 euros dès vendredi.",
+  "Même si la place est encore dessinée au sol, tu risques l'amende.",
+  "La règle : aucune voiture dans les 5 mètres avant le passage.",
+  "Les villes devaient effacer ces places, mais beaucoup sont en retard.",
+  "Le but : que les conducteurs voient mieux les piétons."
+ ],
+ "voix_fin": "Et toi, tu trouves ça normal ?",
+ "photos": [95481133, 154279359, 76424234, 185014143, 163465523],
+ "sources": [
+  {"media": "franceinfo", "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/le-stationnement-devient-interdit-a-proximite-des-passages-pietons_8348669.html"},
+  {"media": "Planet", "url": "https://www.planet.fr/stationnement-se-garer-sur-ces-places-vous-coutera-135-euros-des-le-1er-janvier-2027.3001039.817032.html"},
+  {"media": "mesinfos", "url": "https://mesinfos.fr/stationnement-ces-places-pres-des-passages-pietons-bientot-interdites-346093.html"}
+ ]
+}
