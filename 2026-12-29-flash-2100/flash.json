@@ -1,0 +1,21 @@
+{
+ "format": "flash",
+ "tag": "Société",
+ "experience": "nom",
+ "hook": "SNCF : une nuit bloqués dans un TGV",
+ "titre": "TGV Paris-Toulon : bloqués toute la nuit dans le train",
+ "source": "franceinfo / Ouest-France",
+ "phrases": [
+  "Les passagers d'un TGV Paris-Toulon sont restés bloqués une grande partie de la nuit.",
+  "Électricité coupée, toilettes hors service : l'un d'eux raconte une galère interminable.",
+  "Leur train est tombé en panne lundi soir, en Saône-et-Loire.",
+  "Les pompiers ont aidé à les transférer vers une autre rame, en pleine nuit.",
+  "Arrivée à 6 heures du matin, avec 8 heures de retard."
+ ],
+ "voix_fin": "Et toi, c'est quoi ton pire retard en train ?",
+ "photos": [75808781, 81591656, 110468789, 63280853, 73394247],
+ "sources": [
+  {"media": "franceinfo", "url": "https://www.franceinfo.fr/economie/transports/sncf/des-voyageurs-bloques-toute-la-nuit-dans-un-tgv-de-la-sncf-trafic-perturbe-mardi-sur-la-ligne-sud-est_8348327.html"},
+  {"media": "Ouest-France", "url": "https://www.ouest-france.fr/economie/transports/sncf/des-voyageurs-bloques-toute-la-nuit-dans-un-tgv-entre-paris-et-toulon-le-trafic-toujours-perturbe-ce-mardi-sur-la-ligne-sud-est-493d1c5a-036b-11f2-9efb-48a3d252f214"}
+ ]
+}
