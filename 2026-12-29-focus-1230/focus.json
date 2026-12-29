@@ -1,0 +1,25 @@
+{
+ "format": "focus",
+ "rubrique": "Société",
+ "experience": "toi",
+ "hook": "Ton APL pourrait sauter à la rentrée",
+ "titre": "APL étudiant 2027 : 173 000 jeunes devront choisir",
+ "source": "France Inter / franceinfo / La Croix",
+ "phrases": [
+  "173 000 étudiants vont devoir choisir : leur APL, ou l'avantage fiscal de leurs parents.",
+  "Selon le gouvernement, seule la moitié d'entre eux garderait l'aide au logement.",
+  "Sont concernées les familles qui ont au moins 30 000 euros de revenu par part.",
+  "Par exemple, un couple avec deux enfants qui gagne plus de 88 000 euros par an.",
+  "Aujourd'hui, l'APL d'un étudiant ne dépend pas des revenus de ses parents.",
+  "En moyenne, un boursier touche 215 euros, un non-boursier 180 euros.",
+  "Et maintenant ? La règle est dans le budget 2027, et s'appliquera le 1er septembre."
+ ],
+ "chiffres": {"3": {"valeur": 88000, "unite": "€ par an", "label": "couple avec 2 enfants"}},
+ "voix_fin": "Et toi, tu trouves ça juste ?",
+ "photos": [59054839, 127555052, 143175160, 124561268, 36860817, 59054838, 32065265],
+ "sources": [
+  {"media": "France Inter", "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/apl-reglementation-5024549"},
+  {"media": "franceinfo", "url": "https://www.franceinfo.fr/societe/education/avec-l-adoption-du-budget-173-000-etudiants-vont-devoir-choisir-entre-les-aides-au-logement-ou-un-avantage-fiscal-pour-leurs-parents-a-la-rentree-2027_8347499.html"},
+  {"media": "La Croix", "url": "https://www.la-croix.com/economie/budget-2027-les-familles-aisees-devront-choisir-entre-les-apl-et-le-rattachement-fiscal-de-leurs-enfants-etudiants-20261228"}
+ ]
+}

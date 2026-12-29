@@ -1,0 +1,22 @@
+{
+ "format": "flash",
+ "tag": "Société",
+ "experience": "nom",
+ "hook": "Airbnb bloque les fêtes du Nouvel An",
+ "titre": "Airbnb Nouvel An : ta réservation peut être bloquée",
+ "source": "franceinfo / Nice-Matin / La Dépêche",
+ "phrases": [
+  "Airbnb peut bloquer ta réservation pour le réveillon du Nouvel An.",
+  "L'an dernier, 12 000 réservations jugées à risque ont été bloquées en France.",
+  "La cible : les logements entiers, loués pour y faire une fête non autorisée.",
+  "Si tu es bloqué, Airbnb peut te proposer une chambre chez l'habitant.",
+  "Et si tu ne respectes pas les règles, ton compte peut être suspendu."
+ ],
+ "voix_fin": "Et toi, tu trouves ça normal ?",
+ "photos": [49438051, 65253643, 187101720, 71465172, 40687981],
+ "sources": [
+  {"media": "franceinfo", "url": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/a-l-approche-du-reveillon-2027-airbnb-relance-son-dispositif-anti-fetes-pour-ses-locations-en-france_8347478.html"},
+  {"media": "Nice-Matin", "url": "https://www.nicematin.com/societe/vie-locale/festivites-du-nouvel-an-plus-de-400-locations-airbnb-bloquees-a-nice-et-cannes-par-la-plateforme-en-2026-le-dispositif-anti-fetes-reconduit-cette-annee-10783198"},
+  {"media": "La Dépêche", "url": "https://www.ladepeche.fr/2026/12/22/dispositif-anti-fetes-dans-des-logements-de-toulouse-comment-airbnb-traque-les-soirees-clandestines-deja-160-reservations-ont-ete-bloquees-dans-la-13716044.php"}
+ ]
+}
