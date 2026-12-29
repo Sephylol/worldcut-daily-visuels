@@ -1,0 +1,22 @@
+{
+ "format": "buzz",
+ "rubrique": "Vu sur le web",
+ "hook": "Un drapeau américain brûlé à Paris",
+ "titre": "Paris : un drapeau américain brûlé place de la République",
+ "clip_url": "https://x.com/JeremBenhaim/status/2137606094642204966",
+ "credit": "@JeremBenhaim sur X",
+ "debut": 0.0,
+ "fin": 18.9,
+ "avertissement": false,
+ "son_original": 0,
+ "phrases": [
+  "Un drapeau américain a été brûlé lundi soir à Paris, place de la République.",
+  "La scène s'est passée pendant un rassemblement de soutien à Cuba.",
+  "Communistes et Insoumis avaient appelé à manifester, après les frappes américaines sur La Havane."
+ ],
+ "source": "franceinfo / Le Parisien",
+ "urls": [
+  "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/un-drapeau-americain-brule-lors-d-un-rassemblement-a-paris-en-soutien-a-cuba_8347685.html",
+  "https://www.leparisien.fr/international/cuba/frappes-americaines-sur-cuba-plusieurs-centaines-de-manifestants-a-paris-en-soutien-a-la-resistance-de-la-havane-28-12-2026-ESTSSD3C5ZC7LGKNNBWICJJP3U.php"
+ ]
+}
