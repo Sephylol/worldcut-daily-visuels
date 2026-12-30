@@ -1,0 +1,15 @@
+Cyberattaque du cadastre : 35 millions d'identifiants revendiqués
+Le site cadastre.gouv.fr a été piraté dans la nuit du 23 au 24 décembre 2026. Bercy confirme un vol de données : comptes utilisateurs, parcelles, locaux et propriétaires des biens.
+Selon le site spécialisé FrenchBreaches, un pirate revendique 81 millions d'enregistrements, dont plus de 35 millions d'identifiants de particuliers. Le nombre réel de personnes touchées n'est pas connu, et le ministère n'a pas confirmé ces chiffres. Les espaces personnels sur impots.gouv.fr ne sont pas concernés.
+Le bon réflexe : se méfier des messages et des appels qui citent ton logement ou ton terrain, les autorités alertent sur de possibles arnaques.
+
+Sources :
+1. franceinfo / AFP : https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/apres-la-cyberattaque-du-cadastre-35-millions-de-proprietaires-potentiellement-pirates-selon-un-site-specialise_8349053.html
+2. 20 Minutes / AFP : https://www.20minutes.fr/societe/4272655-20261229-cyberattaque-plus-35-millions-identifiants-proprietaires-potentiellement-voles-cadastre
+3. L'Indépendant / AFP : https://www.lindependant.fr/2026/12/29/cyberattaque-du-cadastre-35-millions-de-proprietaires-potentiellement-pirates-quels-risques-pour-les-personnes-touchees-13724376.php
+4. Ministère de l'Économie : https://presse.economie.gouv.fr/acces-illegitimes-au-service-de-consultation-du-plan-cadastral-de-la-direction-generale-des-finances-publiques/
+
+Photos d'illustration : Wikimedia Commons.
+Tu as déjà reçu un faux message des impôts ?
+
+#actu #infos #cadastre #cyberattaque #impots

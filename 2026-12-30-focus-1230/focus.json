@@ -1,0 +1,26 @@
+{
+ "format": "focus",
+ "rubrique": "Société",
+ "experience": "toi",
+ "hook": "Tes données de proprio ont pu fuiter",
+ "titre": "Cyberattaque du cadastre : 35 millions d'identifiants revendiqués",
+ "source": "franceinfo / 20 Minutes / L'Indépendant",
+ "phrases": [
+  "Le site du cadastre a été piraté, et des données de propriétaires ont été volées.",
+  "Un pirate revendique plus de 35 millions d'identifiants de particuliers, selon un site spécialisé.",
+  "Ça ne veut pas dire 35 millions de personnes : une même personne peut être comptée plusieurs fois.",
+  "Dans ces fichiers, il y a les parcelles, les logements, et leurs propriétaires.",
+  "Le risque, ce sont des arnaques plus crédibles, par message ou par téléphone.",
+  "Ton espace personnel des impôts, lui, n'est pas concerné, assure le ministère.",
+  "Et maintenant ? Le fisc va porter plainte, et informer les usagers."
+ ],
+ "chiffres": {"1": {"valeur": 35, "unite": "millions", "label": "d'identifiants revendiqués"}},
+ "voix_fin": "Abonne-toi pour l'actu en 20 secondes.",
+ "photos": [16291859, 62117996, 143755121, 159730594, 75146163, 116108917, 120800147],
+ "sources": [
+  {"media": "franceinfo / AFP", "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/apres-la-cyberattaque-du-cadastre-35-millions-de-proprietaires-potentiellement-pirates-selon-un-site-specialise_8349053.html"},
+  {"media": "20 Minutes / AFP", "url": "https://www.20minutes.fr/societe/4272655-20261229-cyberattaque-plus-35-millions-identifiants-proprietaires-potentiellement-voles-cadastre"},
+  {"media": "L'Indépendant / AFP", "url": "https://www.lindependant.fr/2026/12/29/cyberattaque-du-cadastre-35-millions-de-proprietaires-potentiellement-pirates-quels-risques-pour-les-personnes-touchees-13724376.php"},
+  {"media": "Ministère de l'Économie", "url": "https://presse.economie.gouv.fr/acces-illegitimes-au-service-de-consultation-du-plan-cadastral-de-la-direction-generale-des-finances-publiques/"}
+ ]
+}
