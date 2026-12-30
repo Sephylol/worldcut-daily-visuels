@@ -1,0 +1,31 @@
+{
+ "format": "flash",
+ "tag": "Société",
+ "experience": "toi",
+ "hook": "Tes trains menacés par la tempête Éric",
+ "titre": "Tempête Éric : des trains à l'arrêt le 1er janvier 2027",
+ "source": "ici / RTL / Ouest-France",
+ "phrases": [
+  "La tempête Éric va mettre des trains à l'arrêt vendredi, premier janvier.",
+  "En Pays de la Loire, tous les trains régionaux risquent d'être stoppés.",
+  "Dans les Hauts-de-France, plusieurs lignes sont déjà coupées par précaution.",
+  "Sur les côtes, le vent peut atteindre 130 kilomètres heure.",
+  "La SNCF conseille de reporter ton trajet si tu peux."
+ ],
+ "voix_fin": "Et toi, tu prends le train pour le Nouvel An ?",
+ "photos": [3503583, 102600585, 172631194, 157795400, 124503875],
+ "sources": [
+  {
+   "media": "ici",
+   "url": "https://www.ici.fr/infos/meteo/vents-jusqu-a-130-km-h-pluies-soutenues-un-risque-de-tempete-ce-vendredi-1er-janvier-7243811"
+  },
+  {
+   "media": "RTL",
+   "url": "https://www.rtl.fr/actu/meteo/trafic-interrompu-trains-ralentis-ventes-suspendues-la-tempete-eric-va-provoquer-de-fortes-perturbations-sur-le-reseau-sncf-pour-le-nouvel-an-7900711779"
+  },
+  {
+   "media": "Ouest-France",
+   "url": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-aucun-ter-ne-circulera-en-pays-de-la-loire-vendredi-1er-janvier-des-rafales-de-vent-atteignant-les-120-km-h-annoncees-006c3032-044d-11f2-9efb-48a3d252f214"
+  }
+ ]
+}

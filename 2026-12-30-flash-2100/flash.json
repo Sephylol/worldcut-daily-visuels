@@ -1,0 +1,27 @@
+{
+ "format": "flash",
+ "tag": "Société",
+ "experience": "nom",
+ "hook": "Vinted : l'Urssaf peut avoir ton numéro",
+ "titre": "Vinted, Leboncoin : l'Urssaf peut obtenir ton numéro",
+ "source": "franceinfo / TF1 Info",
+ "phrases": [
+  "L'Urssaf peut maintenant obtenir le numéro de téléphone de certains vendeurs Vinted.",
+  "Mais aussi leur adresse mail et leur numéro de Sécurité sociale.",
+  "Ça vise les vendeurs signalés au fisc : 30 ventes ou 2 000 euros par an.",
+  "Le but : repérer les professionnels qui ne déclarent pas leur activité.",
+  "Si tu vides juste tes placards, rien ne change pour toi."
+ ],
+ "voix_fin": "Et toi, tu vends sur Vinted ou Leboncoin ?",
+ "photos": [132252455, 181564116, 76601145, 195582595, 67080996],
+ "sources": [
+  {
+   "media": "franceinfo",
+   "url": "https://www.franceinfo.fr/economie/impots/leboncoin-vinted-pourquoi-l-urssaf-peut-desormais-obtenir-plus-de-donnees-sur-les-vendeurs_8349923.html"
+  },
+  {
+   "media": "TF1 Info",
+   "url": "https://www.tf1info.fr/economie/echanges-urssaf-fisc-cotisations-sociales-directement-prelevees-tour-de-vis-pour-les-vendeurs-sur-les-plateformes-2485424.html"
+  }
+ ]
+}
