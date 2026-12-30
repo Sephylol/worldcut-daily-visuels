@@ -1,0 +1,23 @@
+{
+ "format": "flash",
+ "tag": "Société",
+ "experience": "nom",
+ "hook": "Intermarché rappelle du saumon fumé",
+ "titre": "Saumon fumé Intermarché : un lot rappelé dans toute la France",
+ "source": "20 Minutes / Le Figaro / actu.fr",
+ "phrases": [
+  "Intermarché rappelle un lot de saumon fumé vendu dans toute la France.",
+  "On y a trouvé la listeria, une bactérie qui peut provoquer une maladie grave.",
+  "C'est la marque Capitaine Cook, en paquets de 2 tranches, vendus du 2 au 18 décembre.",
+  "Si tu l'as mangé, les symptômes peuvent apparaître jusqu'à 8 semaines après.",
+  "En cas de fièvre ou de courbatures, consulte un médecin et parle-lui du saumon."
+ ],
+ "voix_fin": "Et toi, tu en as mangé à Noël ?",
+ "photos": [172285717, 8822615, 99236026, 80967883, 149149115],
+ "sources": [
+  {"media": "20 Minutes / AFP", "url": "https://www.20minutes.fr/consommation/4272674-20261230-listeria-intermarche-rappelle-lot-saumon-fume-vendu-toute-france"},
+  {"media": "Le Figaro", "url": "https://www.lefigaro.fr/conso/un-lot-de-saumon-fume-vendu-par-intermarche-rappele-dans-toute-la-france-en-raison-d-un-risque-de-listeriose-20261229"},
+  {"media": "actu.fr", "url": "https://actu.fr/societe/du-saumon-fume-vendu-partout-en-france-rappele-apres-un-controle-microbiologique_65230892.html"},
+  {"media": "Rappel Conso", "url": "https://rappel.conso.gouv.fr/fiche-rappel/24509/Interne"}
+ ]
+}
