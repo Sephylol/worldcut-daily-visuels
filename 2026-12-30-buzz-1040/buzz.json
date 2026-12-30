@@ -1,0 +1,24 @@
+{
+ "format": "buzz",
+ "rubrique": "Vu sur le web",
+ "hook": "Il saute de la tour de Pise en parachute",
+ "titre": "Tour de Pise : il saute en parachute devant les touristes",
+ "clip_url": "https://x.com/popgiornale/status/2137939536990863804",
+ "credit": "davidesanfilippo2138 (YouTube)",
+ "debut": 0.0,
+ "fin": 14.0,
+ "recadrage": [0, 280, 720, 760],
+ "avertissement": false,
+ "son_original": 0.25,
+ "phrases": [
+  "Un homme saute en parachute de la tour de Pise, devant les touristes.",
+  "Il s'élance du septième étage, à environ 50 mètres de haut.",
+  "Il s'enfuit, mais la police le retrouve dans sa camionnette.",
+  "Il risque jusqu'à 10 000 euros d'amende."
+ ],
+ "source": "L'Indépendant / ANSA",
+ "urls": [
+  "https://www.lindependant.fr/2026/12/30/video-il-saute-en-parachute-du-7e-etage-de-la-tour-de-pise-devant-des-touristes-ebahis-et-risque-une-amende-de-10-000-euros-13724858.php",
+  "https://www.ilgiornaledivicenza.it/news/italia/si-lancia-con-mini-paracadute-dalla-torre-di-pisa-e-atterra-incolume-1.13224305"
+ ]
+}
