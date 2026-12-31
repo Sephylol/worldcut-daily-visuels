@@ -1,0 +1,24 @@
+{
+ "format": "buzz",
+ "rubrique": "Vu sur le web",
+ "hook": "136 000 faux Kinder saisis à Marseille",
+ "titre": "Kittop : 136 000 faux Kinder saisis à Marseille",
+ "clip_url": "https://x.com/fabienbinacchi/status/2137926922608775199",
+ "credit": "Douane, via @fabienbinacchi sur X",
+ "debut": 15.6,
+ "fin": 31.2,
+ "recadrage": [0, 480, 720, 760],
+ "avertissement": false,
+ "son_original": 0.2,
+ "phrases": [
+  "À Marseille, la douane a saisi 136 000 biscuits Kittop, venus d'Algérie.",
+  "Pour elle, l'emballage copie celui de Kinder, et la marque confirme.",
+  "Sur les réseaux, beaucoup contestent : c'est écrit Kittop, pas Kinder.",
+  "Les gâteaux pourraient être détruits."
+ ],
+ "source": "Le Parisien / actu Marseille",
+ "urls": [
+  "https://www.leparisien.fr/faits-divers/kittop-la-douane-intercepte-136-000-biscuits-kinder-de-contrefacon-dans-le-port-de-marseille-30-12-2026-CVNXUJUXYNH65BKNZXQURAATFY.php",
+  "https://actu.fr/provence-alpes-cote-d-azur/marseille_13055/saisie-de-136-000-faux-kinder-a-marseille-pourquoi-les-douanes-parlent-de-contrefacon_65233590.html"
+ ]
+}
