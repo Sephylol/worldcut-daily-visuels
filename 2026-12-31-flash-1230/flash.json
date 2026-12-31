@@ -1,0 +1,22 @@
+{
+ "format": "flash",
+ "tag": "Politique",
+ "experience": "nom",
+ "hook": "Teddy Riner chute de 57 places",
+ "titre": "Teddy Riner sort des personnalités préférées des Français",
+ "source": "franceinfo / Ifop / Le JDD",
+ "phrases": [
+  "Teddy Riner sort du classement des personnalités préférées des Français.",
+  "Il était 11e l'an dernier. Il perd 57 places d'un coup, selon l'Ifop.",
+  "La cause, d'après l'institut : sa candidature à l'élection présidentielle.",
+  "Un autre sondage, de l'institut CSA, le fait tomber de la 10e à la 85e place.",
+  "Le numéro 1, lui, ne change pas : c'est Jean-Jacques Goldman."
+ ],
+ "voix_fin": "Et toi, un sportif candidat, tu en penses quoi ?",
+ "photos": [137708433, 118097566, 20483418, 116808614, 30970588],
+ "sources": [
+  {"media": "franceinfo / France Inter", "url": "https://www.franceinfo.fr/sports/judo/teddy-riner/teddy-riner-fait-une-chute-spectaculaire-dans-le-classement-des-personnalites-preferees-des-francais-selon-le-directeur-general-de-l-ifop_8350460.html"},
+  {"media": "Ifop pour TF1-LCI et Paris Match", "url": "https://www.ifopgroup.com/article/les-personnalites-preferees-des-francais-edition-2026/"},
+  {"media": "Le JDD / Institut CSA", "url": "https://www.lejdd.fr/Societe/exclusif-decouvrez-le-top-50-2026-des-personnalites-preferees-des-francais-192225"}
+ ]
+}
