@@ -1,0 +1,22 @@
+{
+ "format": "flash",
+ "tag": "Société",
+ "experience": "toi",
+ "hook": "Chèque énergie : tu as jusqu'à midi",
+ "titre": "Chèque énergie 2026 : dernier jour, le site ferme à midi",
+ "source": "RMC Conso / MoneyVox / chequeenergie.gouv.fr",
+ "phrases": [
+  "Tu as jusqu'à midi pour demander en ligne le chèque énergie, si tu ne l'as pas reçu.",
+  "Cette aide va de 48 à 277 euros, pour payer tes factures d'énergie.",
+  "À midi, le site ferme. Et dès demain, toute demande pour 2026 sera rejetée.",
+  "Le plafond : 11 000 euros de revenu fiscal pour une personne seule, 16 500 pour un couple.",
+  "Prépare ton numéro fiscal, et une attestation de ton contrat d'électricité."
+ ],
+ "voix_fin": "Abonne-toi pour l'actu en 20 secondes.",
+ "photos": [67779744, 124561268, 62117996, 48620937, 85133435],
+ "sources": [
+  {"media": "RMC Conso", "url": "https://rmc.bfmtv.com/conso/maison/cheque-energie-plus-que-quelques-jours-pour-en-faire-la-demande-voici-la-marche-a-suivre_AN-202612290202.html"},
+  {"media": "MoneyVox", "url": "https://www.moneyvox.fr/energie/actualites/111866/cheque-energie-31-decembre-4-janvier-et-14-janvier-trois-dates-a-retenir-en-2026-et-2027"},
+  {"media": "Site officiel du chèque énergie", "url": "https://chequeenergie.gouv.fr/"}
+ ]
+}
