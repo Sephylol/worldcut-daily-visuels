@@ -1,0 +1,37 @@
+{
+ "format": "flash",
+ "tag": "Société",
+ "experience": "nom",
+ "hook": "Tempête Éric : 3 régions sans train",
+ "titre": "Tempête Éric : trains et RER coupés le 1er janvier 2027",
+ "source": "Le Monde / franceinfo / Europe 1",
+ "phrases": [
+  "Vendredi premier janvier, aucun train en Bretagne, en Normandie et en Pays de la Loire.",
+  "En Île-de-France, les RER C et D sont coupés sur une partie de leurs lignes.",
+  "Et la ligne U du Transilien ne roule pas de la journée.",
+  "En cause, la tempête Éric : plus de 60 départements sont en vigilance orange.",
+  "Les trains doivent reprendre petit à petit, à partir de samedi."
+ ],
+ "voix_fin": "Et toi, tu devais prendre le train ?",
+ "photos": [
+  63736725,
+  159885147,
+  158418549,
+  157795424,
+  88130772
+ ],
+ "sources": [
+  {
+   "media": "Le Monde",
+   "url": "https://www.lemonde.fr/planete/article/2026/12/31/tempete-eric-des-trains-a-l-arret-et-d-importantes-perturbations-previent-le-ministre-des-transports-philippe-tabarot_6826983_3244.html"
+  },
+  {
+   "media": "franceinfo",
+   "url": "https://www.franceinfo.fr/economie/transports/sncf/tempete-eric-la-circulation-des-trains-interrompue-en-normandie-vendredi-et-le-trafic-perturbe-dans-d-autres-regions_8350259.html"
+  },
+  {
+   "media": "Europe 1",
+   "url": "https://www.europe1.fr/societe/tempete-eric-trains-a-larret-routes-sous-surveillances-a-quoi-sattendre-dans-les-transports-ce-1er-janvier-1266760"
+  }
+ ]
+}

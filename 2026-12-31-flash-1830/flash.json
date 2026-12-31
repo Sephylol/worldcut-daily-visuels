@@ -1,0 +1,37 @@
+{
+ "format": "flash",
+ "tag": "Société",
+ "experience": "toi",
+ "hook": "Tes données de permis peut-être volées",
+ "titre": "France Titres (ANTS) piraté : le site des permis et passeports coupé",
+ "source": "Le Monde / franceinfo",
+ "phrases": [
+  "Le site des permis, des cartes d'identité et des passeports est coupé, après un piratage.",
+  "Des données personnelles ont pu être volées, confirme le ministère de l'Intérieur.",
+  "Le pirate présumé a déjà publié des dizaines de copies de pièces d'identité.",
+  "Tu n'as rien à faire, mais méfie-toi des SMS et des mails au nom de France Titres.",
+  "Pour l'instant, aucune date de réouverture n'est annoncée."
+ ],
+ "voix_fin": "Et toi, tu avais une demande en cours ?",
+ "photos": [
+  79857030,
+  51345716,
+  120800147,
+  75146163,
+  20348432
+ ],
+ "sources": [
+  {
+   "media": "Le Monde",
+   "url": "https://www.lemonde.fr/pixels/article/2026/12/31/france-titres-la-plateforme-suspendue-apres-avoir-ete-visee-par-un-nouveau-piratage-le-ministere-de-l-interieur-enquete-sur-une-fuite-de-donnees_6826994_4408996.html"
+  },
+  {
+   "media": "franceinfo",
+   "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-interieur-confirme-que-des-donnees-a-caractere-personnel-ont-pu-etre-derobees-apres-la-cyberattaque-de-france-titres_8351525.html"
+  },
+  {
+   "media": "La Nouvelle République",
+   "url": "https://www.lanouvellerepublique.fr/a-la-une/cyberattaque-les-services-de-france-titres-suspendus-en-raison-d-une-compromission-de-donnees-caracterisee-1798729635"
+  }
+ ]
+}

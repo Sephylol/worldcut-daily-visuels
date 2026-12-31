@@ -1,0 +1,13 @@
+France Titres (ANTS) piraté : le site des permis et passeports coupé
+Le site France Titres (ex-ANTS), qui gère les permis de conduire, les cartes d'identité, les passeports et les cartes grises, est suspendu depuis ce jeudi 31 décembre 2026 après une cyberattaque. Le ministère de l'Intérieur confirme que des données personnelles ont pu être dérobées.
+Un échantillon publié par le pirate présumé contient des dizaines de copies de pièces d'identité et des données de candidats au permis, selon Le Monde et franceinfo. L'ampleur totale n'est pas établie. Le ministère ne demande aucune démarche, mais appelle à se méfier des SMS, appels et mails qui se présentent au nom de France Titres.
+
+Sources :
+1. Le Monde : https://www.lemonde.fr/pixels/article/2026/12/31/france-titres-la-plateforme-suspendue-apres-avoir-ete-visee-par-un-nouveau-piratage-le-ministere-de-l-interieur-enquete-sur-une-fuite-de-donnees_6826994_4408996.html
+2. franceinfo : https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-interieur-confirme-que-des-donnees-a-caractere-personnel-ont-pu-etre-derobees-apres-la-cyberattaque-de-france-titres_8351525.html
+3. La Nouvelle République : https://www.lanouvellerepublique.fr/a-la-une/cyberattaque-les-services-de-france-titres-suspendus-en-raison-d-une-compromission-de-donnees-caracterisee-1798729635
+
+Photos d'illustration : Wikimedia Commons.
+Et toi, tu avais une demande en cours ?
+
+#actu #infos #francetitres #ants #permisdeconduire
