@@ -1,0 +1,21 @@
+{
+ "format": "flash",
+ "tag": "Société",
+ "hook": "400 000 foyers privés d'électricité",
+ "titre": "Tempête Éric : 400 000 foyers sans électricité en France",
+ "source": "franceinfo / Reuters / Midi Libre",
+ "phrases": [
+  "Cet après-midi, 400 000 foyers étaient privés d'électricité à cause de la tempête Éric.",
+  "C'est presque 8 fois plus qu'à 11 heures, quand ils étaient 52 000.",
+  "La Bretagne est la plus touchée, avec 90 000 foyers sans courant.",
+  "1 500 techniciens sont mobilisés. Et surtout, ne touche jamais un fil tombé au sol.",
+  "La Gironde et les Landes sont en vigilance rouge jusqu'à samedi, 8 heures."
+ ],
+ "voix_fin": "Abonne-toi pour l'actu en 20 secondes.",
+ "photos": [157795400, 67779744, 157795403, 27858598, 157795424],
+ "sources": [
+  {"media": "franceinfo", "url": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-le-lot-place-en-vigilance-orange-pluie-inondation-pour-la-journee-de-vendredi-64-departements-en-alerte-au-total_8352206.html"},
+  {"media": "Reuters (Boursorama)", "url": "https://www.boursorama.com/actualite-economique/actualites/tempete-sur-la-france-400-000-foyers-prives-d-electricite-da7285c4c3829a199fa538ee5ebd83bb"},
+  {"media": "Midi Libre / AFP", "url": "https://www.midilibre.fr/2027/01/01/tempete-eric-400-000-foyers-prives-delectricite-un-blesse-grave-et-deux-departements-qui-sappretent-a-basculer-en-vigilance-rouge-13727415.php"}
+ ]
+}

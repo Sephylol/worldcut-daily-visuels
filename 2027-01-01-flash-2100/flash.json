@@ -1,0 +1,21 @@
+{
+ "format": "flash",
+ "tag": "Société",
+ "experience": "nom",
+ "hook": "Marlboro passe à 14 euros le paquet",
+ "titre": "Prix du tabac 2027 : le paquet de Marlboro passe à 14 euros",
+ "source": "RMC Conso / ICI / Douanes",
+ "phrases": [
+  "Le paquet de Marlboro coûte 14 euros depuis ce vendredi premier janvier.",
+  "C'est 50 centimes de plus, et une marque prend même 1 euro 40.",
+  "Pour un paquet par jour, ça fait environ 180 euros de plus par an.",
+  "Camel augmente aussi, de 30 centimes, et Philip Morris, de 50.",
+  "Le tabac tue environ 68 000 personnes par an en France."
+ ],
+ "voix_fin": "Et toi, ça te ferait arrêter de fumer ?",
+ "photos": [3023720, 48620937, 32937741, 19073097, 95896968],
+ "sources": [
+  {"media": "RMC Conso", "url": "https://rmc.bfmtv.com/conso/impots/tabac-marlboro-camel-winston-les-prix-des-paquets-de-cigarettes-augmentent-des-ce-1er-janvier_AN-202701010032.html"},
+  {"media": "ICI", "url": "https://www.ici.fr/infos/economie-social/le-prix-des-cigarettes-va-de-nouveau-augmenter-au-1er-janvier-5747732"}
+ ]
+}
