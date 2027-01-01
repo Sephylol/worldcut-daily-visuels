@@ -1,0 +1,21 @@
+{
+ "format": "flash",
+ "tag": "Société",
+ "experience": "nom",
+ "hook": "Intermarché rappelle ces chips d'apéro",
+ "titre": "Rappel de chips Intermarché et Netto : ne les mange pas",
+ "source": "Le Figaro / RMC Conso",
+ "phrases": [
+  "Intermarché rappelle des chips qui peuvent te rendre malade, partout en France.",
+  "En cause, des toxines de la pomme de terre, qui peuvent provoquer vomissements et maux de ventre.",
+  "Ce sont les chips au sel de mer Les Créations, en sachet de 120 grammes.",
+  "Elles ont été vendues chez Intermarché et Netto, du 21 septembre au 24 décembre.",
+  "Ne les mange pas : rapporte le sachet au magasin pour être remboursé."
+ ],
+ "voix_fin": "Et toi, tu en as servi au réveillon ?",
+ "photos": [28034528, 92653085, 99236026, 172285717, 184247093],
+ "sources": [
+  {"media": "Le Figaro", "url": "https://www.lefigaro.fr/flash-eco/vomissements-maux-de-ventre-rappel-de-chips-vendues-chez-intermarche-et-netto-dans-toute-la-france-20261231"},
+  {"media": "RMC Conso", "url": "https://rmc.bfmtv.com/conso/alimentation/rappels-de-lots/ces-chips-vendues-chez-intermarche-peuvent-vous-provoquer-vomissements-et-diarrhees-ne-les-mangez-pas_AN-202612310019.html"}
+ ]
+}

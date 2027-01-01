@@ -1,0 +1,25 @@
+{
+ "format": "focus",
+ "rubrique": "Société",
+ "experience": "toi",
+ "hook": "Tes démarches impôts et permis bloquées",
+ "titre": "Cyberattaques : impôts, permis, amendes, les sites fermés",
+ "source": "Le Monde / franceinfo",
+ "phrases": [
+  "Le site des impôts est fermé jusqu'à lundi, et ce n'est pas le seul.",
+  "Permis, carte d'identité, passeport, amendes : les sites du ministère de l'Intérieur ferment trois jours.",
+  "En cause, une vague de cyberattaques sans précédent, selon le Premier ministre.",
+  "Le cadastre, l'Assemblée nationale, le site des permis et celui d'information de Parcoursup ont été visés.",
+  "La justice soupçonne un même pirate derrière ces quatre attaques.",
+  "Un paiement bloqué aux impôts ? Le fisc prévoit des mesures de tolérance.",
+  "Et maintenant ? Le gouvernement tient une réunion de crise lundi."
+ ],
+ "liste": {"phrases": [1], "titre": "Fermés trois jours", "items": ["Permis de conduire", "Carte d'identité", "Passeport", "Amendes"]},
+ "voix_fin": "Et toi, tu es bloqué dans une démarche ?",
+ "photos": [17765233, 25065513, 62117996, 32065265, 163568762, 167417834, 120800147],
+ "sources": [
+  {"media": "Le Monde / AFP", "url": "https://www.lemonde.fr/pixels/article/2027/01/01/cyberattaques-en-serie-contre-les-services-publics-le-gouvernement-annonce-une-reunion-de-crise-lundi_6827110_4408996.html"},
+  {"media": "Le Monde", "url": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaques-le-site-des-impots-ferme-jusqu-au-4-janvier-a-titre-preventif_6826975_4408996.html"},
+  {"media": "franceinfo", "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-interieur-confirme-que-des-donnees-a-caractere-personnel-ont-pu-etre-derobees-apres-la-cyberattaque-de-france-titres_8351525.html"}
+ ]
+}

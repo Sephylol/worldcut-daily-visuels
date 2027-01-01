@@ -1,0 +1,13 @@
+Cyberattaques : impôts, permis, amendes, les sites fermés
+Ce vendredi 1er janvier 2027, le site impots.gouv.fr est fermé par précaution jusqu'au lundi 4 janvier, et le ministère de l'Intérieur a suspendu pour trois jours tous ses sites ouverts au public : France Titres (ANTS) pour le permis, la carte d'identité et le passeport, et l'Antai pour payer ses amendes. La réouverture sera progressive.
+Le parquet de Paris soupçonne un « même acteur malveillant » derrière les piratages du cadastre, de l'Assemblée nationale, de France Titres et du site d'information de Parcoursup. Pour les impôts, des mesures de tolérance sont prévues pour les démarches et paiements bloqués. Réunion de crise du gouvernement lundi.
+
+Sources :
+1. Le Monde / AFP : https://www.lemonde.fr/pixels/article/2027/01/01/cyberattaques-en-serie-contre-les-services-publics-le-gouvernement-annonce-une-reunion-de-crise-lundi_6827110_4408996.html
+2. Le Monde : https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaques-le-site-des-impots-ferme-jusqu-au-4-janvier-a-titre-preventif_6826975_4408996.html
+3. franceinfo : https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-interieur-confirme-que-des-donnees-a-caractere-personnel-ont-pu-etre-derobees-apres-la-cyberattaque-de-france-titres_8351525.html
+
+Photos d'illustration : Wikimedia Commons.
+Et toi, tu es bloqué dans une démarche ?
+
+#actu #infos #impots #cyberattaque #permisdeconduire
