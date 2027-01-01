@@ -1,0 +1,23 @@
+{
+ "format": "buzz",
+ "rubrique": "Vu sur le web",
+ "hook": "Un tram percute un fourgon de CRS",
+ "titre": "Nouvel An : un tram percute un fourgon de CRS à Vénissieux",
+ "clip_url": "https://x.com/medaveprod/status/2138782887163973824",
+ "credit": "@medaveprod sur X",
+ "debut": 0,
+ "fin": 14.1,
+ "avertissement": false,
+ "son_original": 0,
+ "phrases": [
+  "À Vénissieux, près de Lyon, un tramway percute un fourgon de CRS.",
+  "C'était vers minuit et quart, la nuit du Nouvel An.",
+  "Un premier véhicule de police passe, mais pas le second.",
+  "Deux policiers légèrement blessés selon actu Lyon, aucun blessé selon Le Progrès."
+ ],
+ "source": "Le Progrès / actu Lyon",
+ "urls": [
+  "https://www.leprogres.fr/faits-divers-justice/2027/01/01/en-pleine-intervention-un-fourgon-crs-entre-en-collision-avec-un-tram-la-nuit-du-reveillon",
+  "https://actu.fr/auvergne-rhone-alpes/lyon_69123/nuit-du-nouvel-an-un-tram-et-un-vehicule-de-crs-entrent-en-collision-pres-de-lyon-deux-policiers-blesses_65239784.html"
+ ]
+}
