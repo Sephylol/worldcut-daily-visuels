@@ -1,0 +1,23 @@
+{
+ "format": "focus",
+ "rubrique": "Société",
+ "hook": "Vigilance rouge en Gironde et Landes",
+ "titre": "Tempête Éric : vigilance rouge en Gironde et dans les Landes",
+ "source": "Météo-France / franceinfo / ICI / BFMTV",
+ "phrases": [
+  "La Gironde et les Landes passent en vigilance rouge ce soir, à 18 heures.",
+  "Météo-France attend jusqu'à 150 millimètres de pluie par endroits.",
+  "En Gironde, c'est l'équivalent d'un mois de pluie en 24 heures.",
+  "L'alerte rouge dure au moins jusqu'à samedi, 8 heures du matin.",
+  "En Bretagne, la tempête Éric souffle déjà à 140 kilomètres heure.",
+  "À 11 heures, 52 000 foyers étaient privés d'électricité en France.",
+  "Le ministre de l'Intérieur demande d'éviter à tout prix les déplacements."
+ ],
+ "chiffres": {"1": {"valeur": 150, "unite": "mm", "label": "de pluie par endroits"}},
+ "voix_fin": "Abonne-toi pour suivre l'actu en quelques secondes.",
+ "sources": [
+  {"media": "franceinfo", "url": "https://www.franceinfo.fr/environnement/meteo/les-departements-des-landes-et-de-la-gironde-places-en-vigilance-rouge-pour-pluie-inondation-a-partir-de-18-heures-en-raison-du-passage-de-la-tempete-eric_8352362.html"},
+  {"media": "ICI", "url": "https://www.ici.fr/infos/meteo/direct-tempete-eric-la-gironde-et-les-landes-en-vigilance-rouge-des-rafales-de-vent-a-plus-de-140-km-h-suivez-la-situation-8812219"},
+  {"media": "BFMTV", "url": "https://www.bfmtv.com/meteo/intemperies/rafales-a-plus-de-140-km-h-vigilance-rouge-inondation-la-france-balayee-par-la-tempete-eric-pour-la-premiere-journee-de-l-annee-2027_AV-202701010192.html"}
+ ]
+}
