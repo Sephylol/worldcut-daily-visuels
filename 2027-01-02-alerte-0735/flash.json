@@ -1,0 +1,22 @@
+{
+ "format": "focus",
+ "rubrique": "Monde",
+ "hook": "Les USA et Israël bombardent l'Iran",
+ "titre": "Les États-Unis et Israël bombardent l'Iran, Téhéran riposte",
+ "source": "Le Monde / BFMTV / BBC",
+ "phrases": [
+  "Les États-Unis et Israël ont bombardé l'Iran cette nuit, et l'Iran a riposté.",
+  "Des explosions ont retenti à Téhéran, à Machhad et à Ispahan.",
+  "L'armée américaine dit avoir largué sa plus puissante bombe non nucléaire.",
+  "L'Iran a tiré des missiles vers Israël et vers plusieurs pays du Golfe.",
+  "À Bandar Abbas, la télévision d'État iranienne annonce 4 morts, un bilan provisoire.",
+  "À Dubaï, des débris ont tué 1 personne.",
+  "Donald Trump dit avoir visé le guide suprême iranien. Son sort reste inconnu."
+ ],
+ "voix_fin": "Abonne-toi pour suivre l'actu en quelques secondes.",
+ "sources": [
+  {"media": "Le Monde", "url": "https://www.lemonde.fr/international/article/2027/01/02/les-etats-unis-et-israel-lancent-une-nouvelle-serie-de-bombardements-contre-l-iran_6827459_3210.html"},
+  {"media": "BFMTV", "url": "https://www.bfmtv.com/international/moyen-orient/iran/direct-guerre-en-iran-les-etats-unis-et-israel-lancent-de-nouveaux-bombardements-massifs-contre-l-iran_LN-202701020045.html"},
+  {"media": "BBC", "url": "https://www.bbc.com/news/articles/ck9ddqxx042do"}
+ ]
+}
