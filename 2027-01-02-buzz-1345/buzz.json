@@ -1,0 +1,23 @@
+{
+ "format": "buzz",
+ "rubrique": "Vu sur le web",
+ "hook": "Un avion se pose sur le nez en Floride",
+ "titre": "Floride : un avion avec 141 personnes à bord se pose sur le nez",
+ "clip_url": "https://x.com/flightdrama/status/2139147743108972598",
+ "credit": "@bigdflyz sur TikTok",
+ "debut": 0,
+ "fin": 16.4,
+ "avertissement": false,
+ "son_original": 0,
+ "phrases": [
+  "En Floride, un avion de ligne s'est posé sur le nez, avec 141 personnes à bord.",
+  "Son train d'atterrissage avant n'est pas sorti.",
+  "5 passagers ont été conduits à l'hôpital.",
+  "En 2005, ce même avion avait déjà atterri en urgence, roues avant bloquées de travers."
+ ],
+ "source": "AP / Reuters",
+ "urls": [
+  "https://apnews.com/article/jetblue-florida-landing-failure-fort-lauderdale-airport-96dd96c595ef5ec8664e4c79d938bd27",
+  "https://www.boursorama.com/bourse/actualites/un-avion-de-la-compagnie-jetblue-atterrit-en-floride-avec-le-train-avant-rentre-selon-la-faa-americaine-2a97b3dc32a705ed793e9456079345b2"
+ ]
+}
