@@ -1,0 +1,22 @@
+{
+ "format": "flash",
+ "tag": "Société",
+ "experience": "toi",
+ "hook": "450 € de loyer impayé et tu es signalé",
+ "titre": "Loyer impayé et APL 2027 : signalé à la Caf dès 450 euros",
+ "source": "Service Public / BFMTV / Le Figaro",
+ "phrases": [
+  "Si tu touches l'APL, 450 euros de loyer impayé suffisent pour être signalé à la Caf.",
+  "Avant le 1er janvier, il fallait l'équivalent de 2 mois de loyer.",
+  "Autre cas : 3 mois de retard, même pour une petite somme.",
+  "Mais en principe, tu gardes ton aide au logement malgré la dette.",
+  "La Caf peut proposer de la verser directement à ton propriétaire."
+ ],
+ "voix_fin": "Et toi, tu trouves ça juste ?",
+ "photos": [167417834, 97711462, 48620937, 187101720, 124561268],
+ "sources": [
+  {"media": "Service Public", "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18832"},
+  {"media": "BFMTV", "url": "https://www.bfmtv.com/immobilier/location/les-locataires-qui-ne-parviennent-plus-a-payer-leur-loyer-pourront-toujours-beneficier-d-aides-au-logement-qu-est-ce-qui-change-au-1er-janvier-pour-les-impayes_AN-202612290243.html"},
+  {"media": "Le Figaro Immobilier", "url": "https://immobilier.lefigaro.fr/article/impayes-de-loyer-les-regles-se-durcissent-pour-les-locataires-au-1er-janvier-20270102"}
+ ]
+}
