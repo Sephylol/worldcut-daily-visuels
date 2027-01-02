@@ -1,0 +1,22 @@
+{
+ "format": "focus",
+ "rubrique": "Monde",
+ "hook": "Trump annonce la mort de Khamenei",
+ "titre": "Iran : Trump annonce la mort de Mojtaba Khamenei",
+ "source": "franceinfo / BFMTV / Le Monde",
+ "phrases": [
+  "Donald Trump annonce la mort du guide suprême iranien, Mojtaba Khamenei.",
+  "Israël dit la même chose : il aurait été tué cette nuit, dans la première frappe.",
+  "Cette frappe visait Machhad, la deuxième ville du pays.",
+  "Mais l'Iran n'a pas confirmé sa mort.",
+  "Plus tôt aujourd'hui, le ministre iranien des Affaires étrangères le disait vivant.",
+  "Mojtaba Khamenei dirigeait l'Iran depuis mars, après la mort de son père, tué lui aussi dans une frappe.",
+  "Les bombardements ont fait au moins 161 morts en Iran, selon les autorités du pays."
+ ],
+ "voix_fin": "Abonne-toi pour suivre l'actu en quelques secondes.",
+ "sources": [
+  {"media": "franceinfo", "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html"},
+  {"media": "BFMTV", "url": "https://www.bfmtv.com/international/moyen-orient/iran/frappes-americano-israeliennes-donald-trump-annonce-la-mort-du-guide-supreme-iranien-mojtaba-khamenei_AN-202701020263.html"},
+  {"media": "Le Monde", "url": "https://www.lemonde.fr/en/international/article/2027/01/02/trump-says-iran-s-supreme-leader-is-dead-after-bombings_6816899_5.html"}
+ ]
+}
