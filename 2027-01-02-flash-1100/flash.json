@@ -1,0 +1,22 @@
+{
+ "format": "flash",
+ "tag": "Société",
+ "experience": "nom",
+ "hook": "Loué sur Booking, saccagé en 3 heures",
+ "titre": "Jouy-en-Josas : 150 fêtards saccagent sa location Booking",
+ "source": "franceinfo / TF1 Info / Europe 1",
+ "phrases": [
+  "Près de 150 fêtards ont saccagé trois appartements loués dans les Yvelines.",
+  "La propriétaire estime les dégâts entre 30 000 et 40 000 euros.",
+  "Elle décrit des radiateurs arrachés et des meubles jetés par les fenêtres.",
+  "C'était une soirée de réveillon payante, à 20 euros l'entrée, avec des vigiles.",
+  "Elle a porté plainte, mais dit que l'assurance refuse de payer pour l'instant."
+ ],
+ "voix_fin": "Et toi, tu louerais ton logement pour le réveillon ?",
+ "photos": [1334810, 124561268, 145517590, 204296728, 187101720],
+ "sources": [
+  {"media": "franceinfo", "url": "https://www.franceinfo.fr/monde/nouvel-an-2026/temoignage-ils-ont-tout-detruit-en-trois-heures-denonce-une-proprietaire-des-yvelines-apres-le-saccage-de-ses-logements-loues-pour-le-nouvel-an_8352836.html"},
+  {"media": "TF1 Info", "url": "https://www.tf1info.fr/justice-faits-divers/ils-ont-arrache-les-portes-les-radiateurs-une-maison-dans-les-yvelines-saccagee-par-150-fetards-lors-du-nouvel-an-2486039.html"},
+  {"media": "Europe 1", "url": "https://www.europe1.fr/police-justice/info-europe-1-yvelines-une-maison-louee-pour-le-nouvel-an-saccagee-par-une-centaine-de-personnes-1267258"}
+ ]
+}
